@@ -1,0 +1,136 @@
+{
+  "practicas": [
+    {
+      "id": "pvp-001",
+      "titulo": "Series numéricas",
+      "curso": "Razonamiento Matemático",
+      "tema": "Razonamiento numérico",
+      "dificultad": "media",
+      "descripcion": "Práctica de series aritméticas, cuadrados y problemas de edades. 5 alternativas por pregunta y corrección automática.",
+      "preguntas": [
+        {
+          "id": "pvp-001-q1",
+          "enunciado": "¿Qué número continúa la serie?  2, 6, 12, 20, 30, …",
+          "alternativas": ["40", "42", "44", "38", "36"],
+          "correcta": 1,
+          "explicacion": "Las diferencias entre términos son 4, 6, 8 y 10; la siguiente diferencia es 12, por lo tanto 30 + 12 = 42 (los términos siguen la forma n·(n+1)).",
+          "dificultad": "media"
+        },
+        {
+          "id": "pvp-001-q2",
+          "enunciado": "¿Qué número continúa la serie?  1, 4, 9, 16, 25, …",
+          "alternativas": ["30", "35", "36", "49", "64"],
+          "correcta": 2,
+          "explicacion": "La serie está formada por cuadrados perfectos: 1², 2², 3², 4², 5²; el siguiente término es 6² = 36.",
+          "dificultad": "facil"
+        },
+        {
+          "id": "pvp-001-q3",
+          "enunciado": "Juan tiene el triple de la edad de Ana. Dentro de 10 años, Juan tendrá el doble de la edad de Ana. ¿Qué edad tiene Ana actualmente?",
+          "alternativas": ["8", "10", "12", "15", "20"],
+          "correcta": 1,
+          "explicacion": "Sea J = 3A. La condición futura es 3A + 10 = 2(A + 10), de donde 3A + 10 = 2A + 20 y A = 10. Juan tiene 30 años.",
+          "dificultad": "media"
+        }
+      ]
+    },
+    {
+      "id": "pvp-002",
+      "titulo": "Proposiciones y argumentos",
+      "curso": "Razonamiento Lógico",
+      "tema": "Proposiciones y enunciados lógicos",
+      "dificultad": "facil",
+      "descripcion": "Práctica de identificación de proposiciones, negaciones y condicionales.",
+      "preguntas": [
+        {
+          "id": "pvp-002-q1",
+          "enunciado": "¿Cuál de los siguientes enunciados es una proposición?",
+          "alternativas": [
+            "Cierra la puerta, por favor.",
+            "¿Estás listo para el examen?",
+            "Lima es la capital del Perú.",
+            "¡Qué bonito día hace hoy!",
+            "2x + 3"
+          ],
+          "correcta": 2,
+          "explicacion": "Solo 'Lima es la capital del Perú' es una oración declarativa a la que se le puede asignar un valor de verdad (verdadero). Las demás son órdenes, preguntas, exclamaciones o expresiones sin valor de verdad.",
+          "dificultad": "facil"
+        },
+        {
+          "id": "pvp-002-q2",
+          "enunciado": "¿Cuál es la negación correcta de «Todos los planetas giran alrededor del Sol»?",
+          "alternativas": [
+            "Todos los planetas no giran alrededor del Sol.",
+            "Ningún planeta gira alrededor del Sol.",
+            "Algún planeta no gira alrededor del Sol.",
+            "El Sol gira alrededor de todos los planetas.",
+            "Todos los planetas giran alrededor del Sol."
+          ],
+          "correcta": 2,
+          "explicacion": "La negación de un cuantificador universal («todos…») es un existencial negativo: «algún planeta no gira alrededor del Sol».",
+          "dificultad": "media"
+        },
+        {
+          "id": "pvp-002-q3",
+          "enunciado": "Si estudio, entonces apruebo. Estudié. Por lo tanto, …",
+          "alternativas": ["No aprobé.", "Aprobé.", "No estudié.", "Puede que apruebe.", "No se concluye nada."],
+          "correcta": 1,
+          "explicacion": "Es un Modus Ponens: afirmado el antecedente (estudié), se concluye el consecuente (aprobé).",
+          "dificultad": "facil"
+        }
+      ]
+    },
+    {
+      "id": "pvp-003",
+      "titulo": "MCD, MCM y porcentajes",
+      "curso": "Aritmética",
+      "tema": "Divisibilidad en ℕ",
+      "dificultad": "media",
+      "descripcion": "Práctica de divisibilidad y porcentajes aplicados.",
+      "preguntas": [
+        {
+          "id": "pvp-003-q1",
+          "enunciado": "¿Cuál es el MCD de 48 y 60?",
+          "alternativas": ["6", "8", "12", "24", "4"],
+          "correcta": 2,
+          "explicacion": "48 = 2⁴·3 y 60 = 2²·3·5. El MCD toma los factores comunes con el menor exponente: 2²·3 = 12.",
+          "dificultad": "facil"
+        },
+        {
+          "id": "pvp-003-q2",
+          "enunciado": "¿Cuánto es el 20 % de 25 % de 2000?",
+          "alternativas": ["10", "50", "100", "400", "500"],
+          "correcta": 2,
+          "explicacion": "25 % de 2000 = 500; luego el 20 % de 500 = 100. Los porcentajes se aplican de forma encadenada.",
+          "dificultad": "media"
+        }
+      ]
+    },
+    {
+      "id": "pvp-004",
+      "titulo": "La célula",
+      "curso": "Biología",
+      "tema": "La célula como unidad de la vida",
+      "dificultad": "facil",
+      "descripcion": "Práctica de organelas y localización del material genético.",
+      "preguntas": [
+        {
+          "id": "pvp-004-q1",
+          "enunciado": "¿Qué organela se encarga de la respiración celular y aporta el ATP necesario para las actividades de la célula?",
+          "alternativas": ["Ribosoma", "Mitocondria", "Aparato de Golgi", "Lisosoma", "Núcleo"],
+          "correcta": 1,
+          "explicacion": "La mitocondria realiza la respiración celular y obtiene el ATP (energía) a partir de nutrientes; por eso se le llama 'central energética' de la célula.",
+          "dificultad": "facil"
+        },
+        {
+          "id": "pvp-004-q2",
+          "enunciado": "En las células eucariotas, el ADN se localiza principalmente en…",
+          "alternativas": ["el citoplasma", "la membrana celular", "el núcleo", "la vacuola", "la pared celular"],
+          "correcta": 2,
+          "explicacion": "En las células eucariotas el material genético (ADN) está encerrado dentro del núcleo, delimitado por la envoltura nuclear.",
+          "dificultad": "facil"
+        }
+      ]
+    }
+  ]
+}

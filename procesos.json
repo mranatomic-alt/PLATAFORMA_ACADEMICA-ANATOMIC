@@ -1,0 +1,151 @@
+{
+  "universidades": [
+    {
+      "id": "unsa",
+      "nombre": "Universidad Nacional de San Agustín de Arequipa",
+      "siglas": "UNSA",
+      "ciudad": "Arequipa, Perú",
+      "web": "https://www.unsa.edu.pe",
+      "webAdmision": "https://admision.unsa.edu.pe",
+      "tipo": "Nacional"
+    }
+  ],
+  "areas": [
+    { "id": "ingenierias", "nombre": "Ingenierías" },
+    { "id": "biomedicas", "nombre": "Biomédicas" },
+    { "id": "sociales", "nombre": "Sociales" }
+  ],
+  "procesos": [
+    {
+      "id": "ceprunsa",
+      "nombre": "CEPRUNSA",
+      "titulo": "Centro Preuniversitario de la UNSA",
+      "universidad": "unsa",
+      "descripcion": "El Centro Preuniversitario de la UNSA brinda preparación preuniversitaria, orientación y evaluación continua a los postulantes. Sus estudiantes compiten por vacantes en un proceso interno al finalizar cada ciclo. La academia ANATOMIC prepara específicamente para este examen.",
+      "modalidades": ["Ciclo Ordinario CEPRUNSA", "CEPRUNSA I Fase", "CEPRUNSA II Fase", "Ciclo Quintos"],
+      "areas": ["ingenierias", "biomedicas", "sociales"],
+      "requisitos": [
+        "Haber concluido la educación secundaria (o cursar 5.º de secundaria, según el ciclo).",
+        "Documento Nacional de Identidad (DNI) vigente.",
+        "Inscripción y pago según el cronograma oficial publicado por la UNSA.",
+        "Verificar requisitos vigentes en el portal oficial de admisión."
+      ],
+      "anios": [
+        { "anio": 2027, "estado": "por confirmar", "observaciones": "CEPRUNSA I y II Fase; fechas por publicar." }
+      ],
+      "cronograma": [
+        { "etapa": "Inscripciones", "fecha": "Por confirmar — editar desde el panel" },
+        { "etapa": "Inicio de clases", "fecha": "Por confirmar — editar desde el panel" },
+        { "etapa": "Examen final de ciclo", "fecha": "Por confirmar — editar desde el panel" }
+      ],
+      "enlaces": [
+        { "texto": "CEPRUNSA — Portal de Admisión UNSA", "url": "https://admision.unsa.edu.pe/ceprunsa" },
+        { "texto": "UNSA (web oficial)", "url": "https://www.unsa.edu.pe" }
+      ]
+    },
+    {
+      "id": "ordinario",
+      "nombre": "Examen Ordinario",
+      "titulo": "Proceso Ordinario de Admisión UNSA",
+      "universidad": "unsa",
+      "descripcion": "Examen de admisión general de la UNSA, dirigido a egresados de educación secundaria. Se desarrolla por fases y evalúa 80 preguntas distribuidas según la matriz de evaluación del área elegida (Ingenierías, Biomédicas o Sociales).",
+      "modalidades": ["Ordinario I Fase", "Ordinario II Fase"],
+      "areas": ["ingenierias", "biomedicas", "sociales"],
+      "requisitos": [
+        "Haber concluido la educación secundaria.",
+        "DNI vigente y pago del derecho de examen.",
+        "Inscripción en el portal de admisión dentro de las fechas oficiales."
+      ],
+      "anios": [
+        { "anio": 2026, "estado": "referencial", "observaciones": "El Ordinario II Fase 2026 se programó para el 15 de marzo (fuente: UNSA)." },
+        { "anio": 2027, "estado": "por confirmar", "observaciones": "Fechas por publicar." }
+      ],
+      "cronograma": [
+        { "etapa": "Inscripciones", "fecha": "Por confirmar — editar desde el panel" },
+        { "etapa": "Examen de admisión", "fecha": "Por confirmar — editar desde el panel" },
+        { "etapa": "Publicación de resultados", "fecha": "Por confirmar — editar desde el panel" }
+      ],
+      "enlaces": [
+        { "texto": "Admisión UNSA (portal oficial)", "url": "https://admision.unsa.edu.pe" },
+        { "texto": "UNSA (web oficial)", "url": "https://www.unsa.edu.pe" }
+      ]
+    },
+    {
+      "id": "quintos",
+      "nombre": "CEPREQUINTOS",
+      "titulo": "Ciclo Quintos del CEPRUNSA",
+      "universidad": "unsa",
+      "descripcion": "Ciclo del Centro Preuniversitario dirigido exclusivamente a estudiantes que cursan el quinto año de secundaria. Prepara y reserva vacantes para ingresar a la UNSA al concluir la secundaria. Edición referencial 2027: 703 vacantes en 59 carreras profesionales (fuente: noticia oficial de la UNSA).",
+      "modalidades": ["Ciclo Quintos"],
+      "areas": ["ingenierias", "biomedicas", "sociales"],
+      "requisitos": [
+        "Estar cursando el quinto año de secundaria.",
+        "DNI vigente del postulante.",
+        "Inscripción dentro de las fechas oficiales del ciclo."
+      ],
+      "anios": [
+        { "anio": 2025, "estado": "referencial", "observaciones": "Inscripciones del 14 de julio al 15 de agosto; clases iniciaron el 24 de agosto (fuente: UNSA)." },
+        { "anio": 2027, "estado": "por confirmar", "observaciones": "703 vacantes en 59 carreras (fuente oficial UNSA); fechas por confirmar." }
+      ],
+      "cronograma": [
+        { "etapa": "Inscripciones", "fecha": "Por confirmar — editar desde el panel" },
+        { "etapa": "Inicio de clases", "fecha": "Por confirmar — editar desde el panel" },
+        { "etapa": "Examen final", "fecha": "Por confirmar — editar desde el panel" }
+      ],
+      "enlaces": [
+        { "texto": "Ciclo Quintos — UNSA (noticia oficial)", "url": "https://www.unsa.edu.pe/ceprunsa-abre-inscripciones-para-el-ciclo-quintos-2027-con-703-vacantes-en-59-carreras-profesionales" },
+        { "texto": "CEPRUNSA — Portal de Admisión UNSA", "url": "https://admision.unsa.edu.pe/ceprunsa" }
+      ]
+    }
+  ],
+  "carreras": [
+    { "nombre": "Arquitectura", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Civil", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería de Sistemas", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ciencia de la Computación", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería de Telecomunicaciones", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Electrónica", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Eléctrica", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Mecánica", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Industrial", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Química", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería de Minas", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Metalúrgica", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Geológica", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Geofísica", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Ambiental", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería Sanitaria", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería de Materiales", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Ingeniería de Industrias Alimentarias", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Química", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Física", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Matemáticas", "area": "ingenierias", "universidad": "unsa" },
+    { "nombre": "Medicina", "area": "biomedicas", "universidad": "unsa" },
+    { "nombre": "Enfermería", "area": "biomedicas", "universidad": "unsa" },
+    { "nombre": "Farmacia y Bioquímica", "area": "biomedicas", "universidad": "unsa" },
+    { "nombre": "Ciencias de la Nutrición", "area": "biomedicas", "universidad": "unsa" },
+    { "nombre": "Biología", "area": "biomedicas", "universidad": "unsa" },
+    { "nombre": "Estomatología", "area": "biomedicas", "universidad": "unsa" },
+    { "nombre": "Agronomía", "area": "biomedicas", "universidad": "unsa" },
+    { "nombre": "Ingeniería Pesquera", "area": "biomedicas", "universidad": "unsa" },
+    { "nombre": "Derecho", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Economía", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Contabilidad", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Administración", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Finanzas", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Marketing", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Gestión", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Banca y Seguros", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Ciencias de la Comunicación", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Psicología", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Sociología", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Trabajo Social", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Relaciones Industriales", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Historia", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Filosofía", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Literatura y Lingüística", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Artes", "area": "sociales", "universidad": "unsa" },
+    { "nombre": "Educación", "area": "sociales", "universidad": "unsa" }
+  ],
+  "nota": "Catálogo editable desde el panel de administración. Verificar la oferta oficial de carreras en admision.unsa.edu.pe. Cronogramas, montos y vacantes cambian cada año: actualizarlos desde el panel."
+}

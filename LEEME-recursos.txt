@@ -1,0 +1,18 @@
+RECURSOS — assets/docs
+=======================
+
+Coloca aquí los PDF propios o autorizados que quieras servir desde la plataforma:
+
+- Material de la biblioteca (compendios, separatas, antologías).
+- Exámenes anteriores con solucionario (repositorio de exámenes).
+- Plantillas CSV para la carga masiva (plantilla-*.csv), ya incluidas.
+
+REGLAS DE USO
+-------------
+Publica solo documentos propios, autorizados o de distribución permitida.
+No subas libros o exámenes protegidos sin autorización expresa.
+
+CÓMO REGISTRARLOS
+-----------------
+Panel de administración → Biblioteca / Exámenes → campo "enlace":
+usa la ruta relativa del archivo, por ejemplo: assets/docs/compendio-aritmetica.pdf

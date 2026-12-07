@@ -1,0 +1,1769 @@
+{
+  "temarios": [
+    {
+      "id": "unsa-2027",
+      "nombre": "Temario del Proceso de Admisión UNSA 2027",
+      "fuente": "Resolución R.C.U. N.° 0028-2026 — UNSA (documento oficial adjunto por la academia)",
+      "estado": "oficial",
+      "nota": "El temario es común a las áreas de Ingenierías, Biomédicas y Sociales; la diferencia está en la matriz de evaluación (data/matriz-unsa-2027.json).",
+      "procesos": [
+        "ceprunsa",
+        "ordinario",
+        "quintos"
+      ],
+      "ejes": [
+        {
+          "nombre": "Aptitud Académica",
+          "cursos": [
+            {
+              "nombre": "Razonamiento Matemático",
+              "unidades": [
+                {
+                  "titulo": "Razonamiento numérico",
+                  "contenido": "Patrones y regularidades numéricas; regla de formación en series aritméticas, figurativas y mixtas; relaciones entre números; propiedades básicas; estimación y aproximación."
+                },
+                {
+                  "titulo": "Magnitudes y proporcionalidad",
+                  "contenido": "Razones y proporciones; comparación de magnitudes; porcentajes; escalas; variación directa e inversa."
+                },
+                {
+                  "titulo": "Razonamiento algebraico intuitivo",
+                  "contenido": "Letras como símbolos; traducción de enunciados; equivalencias; incógnitas lógicas; problemas de edades."
+                },
+                {
+                  "titulo": "Razonamiento geométrico",
+                  "contenido": "Visualización espacial; elementos angulares; perímetros y áreas no directos; descomposición de figuras; simetrías; conteo de regiones y segmentos."
+                },
+                {
+                  "titulo": "Análisis combinatorio intuitivo",
+                  "contenido": "Principio multiplicativo; número de casos; diagramas de árbol; rutas y elecciones."
+                },
+                {
+                  "titulo": "Probabilidad intuitiva",
+                  "contenido": "Espacio muestral simple; comparación de probabilidades elementales; probabilidad clásica cotidiana."
+                },
+                {
+                  "titulo": "Estadística y análisis de datos",
+                  "contenido": "Tablas de datos; gráficos de barras y circulares; medidas de tendencia central; evaluación crítica de información."
+                }
+              ]
+            },
+            {
+              "nombre": "Razonamiento Lógico",
+              "unidades": [
+                {
+                  "titulo": "Proposiciones y enunciados lógicos",
+                  "contenido": "Identificar proposiciones; verdaderas y falsas; enunciados no proposicionales; afirmaciones simples y compuestas."
+                },
+                {
+                  "titulo": "Conectores lógicos",
+                  "contenido": "Negación, conjunción, disyunción y condicional; efecto del conector en el significado; cambios de sentido."
+                },
+                {
+                  "titulo": "Relaciones lógicas entre proposiciones",
+                  "contenido": "Causa–efecto, condición, consecuencia, contradicción y equivalencia; compatibilidad; coherencia lógica."
+                },
+                {
+                  "titulo": "Inferencias lógicas",
+                  "contenido": "Deducir conclusiones; inferencias válidas e inválidas; conclusiones necesarias; inferencia vs. opinión."
+                },
+                {
+                  "titulo": "Silogismos y razonamiento deductivo básico",
+                  "contenido": "Premisa mayor, premisa menor y conclusión; validez de silogismos simples; errores deductivos."
+                },
+                {
+                  "titulo": "Consistencia y coherencia lógica",
+                  "contenido": "Contradicciones internas; coherencia de afirmaciones; enunciados incompatibles; verdad simultánea."
+                },
+                {
+                  "titulo": "Razonamiento con condicionales",
+                  "contenido": "Si… entonces…; consecuencias lógicas; condiciones necesarias y suficientes; errores frecuentes."
+                },
+                {
+                  "titulo": "Organización y orden lógico",
+                  "contenido": "Ordenar enunciados; orden, ubicación y correspondencia; precedencia y exclusión."
+                },
+                {
+                  "titulo": "Detección de falacias simples",
+                  "contenido": "Generalización indebida, contradicción, falsa causa y ambigüedad; solidez lógica."
+                }
+              ]
+            },
+            {
+              "nombre": "Razonamiento Verbal",
+              "unidades": [
+                {
+                  "titulo": "Relaciones semánticas básicas",
+                  "contenido": "Sinonimia y antonimia contextual; polisemia; adecuación semántica; ambigüedades léxicas."
+                },
+                {
+                  "titulo": "Analogías verbales",
+                  "contenido": "Semánticas, funcionales, causa–efecto, parte–todo, inclusión–exclusión; relación dominante; alternativa equivalente."
+                },
+                {
+                  "titulo": "Series y clasificaciones verbales",
+                  "contenido": "Series verbales por relación lógica; término excluido; clasificación por criterio implícito; jerarquías simples."
+                },
+                {
+                  "titulo": "Lógica de enunciados",
+                  "contenido": "Causa, consecuencia, condición, oposición y secuencia; completado coherente; orden de frases; contradicciones."
+                },
+                {
+                  "titulo": "Razonamiento argumentativo básico",
+                  "contenido": "Premisas y conclusiones; coherencia; generalizaciones indebidas; conclusión no derivada; argumento más consistente."
+                },
+                {
+                  "titulo": "Pragmática en enunciados",
+                  "contenido": "Intención comunicativa; presuposiciones; mensajes implícitos; adecuación a la situación."
+                },
+                {
+                  "titulo": "Corrección por sentido",
+                  "contenido": "Errores de sentido lógico o semántico; enunciados confusos; redacción más clara; corrección de incoherencias."
+                },
+                {
+                  "titulo": "Resolución de problemas verbales",
+                  "contenido": "Análisis de información verbal; datos relevantes; reorganización; evaluación de alternativas; decisiones."
+                }
+              ]
+            },
+            {
+              "nombre": "Comprensión Lectora",
+              "unidades": [
+                {
+                  "titulo": "Comprensión literal",
+                  "contenido": "Información explícita; datos, hechos y detalles; ubicación de información; referencias directas."
+                },
+                {
+                  "titulo": "Comprensión inferencial",
+                  "contenido": "Información no explícita; relaciones implícitas; significados por contexto; causa–efecto implícitos."
+                },
+                {
+                  "titulo": "Comprensión global",
+                  "contenido": "Idea principal; ideas secundarias; tema; organización del texto."
+                },
+                {
+                  "titulo": "Intención y propósito del texto",
+                  "contenido": "Intención comunicativa; propósito; punto de vista del autor; tono general."
+                },
+                {
+                  "titulo": "Evaluación de la información",
+                  "contenido": "Conclusiones desprendidas; hechos vs. opiniones; compatibilidad; contradicciones internas."
+                },
+                {
+                  "titulo": "Vocabulario en contexto",
+                  "contenido": "Significado por contexto; sinonimia contextual; usos figurados; sentido adecuado."
+                },
+                {
+                  "titulo": "Coherencia y cohesión textual",
+                  "contenido": "Relaciones entre partes; conectores y su función; secuencias lógicas; desajustes."
+                },
+                {
+                  "titulo": "Tipos de texto",
+                  "contenido": "Informativo, argumentativo, explicativo e instructivo; interpretación según finalidad."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Matemática",
+          "cursos": [
+            {
+              "nombre": "Aritmética",
+              "unidades": [
+                {
+                  "titulo": "Relaciones lógicas y conjuntos",
+                  "temas": [
+                    "Relaciones lógicas",
+                    "Noción de conjunto",
+                    "Determinación de conjuntos",
+                    "Operaciones entre conjuntos",
+                    "Relaciones entre conjuntos"
+                  ]
+                },
+                {
+                  "titulo": "Sistema de los números naturales (ℕ)",
+                  "temas": [
+                    "Números naturales",
+                    "Operaciones elementales",
+                    "Potenciación",
+                    "Radicación",
+                    "Sistema de numeración decimal"
+                  ]
+                },
+                {
+                  "titulo": "Divisibilidad en ℕ",
+                  "temas": [
+                    "Algoritmo de la división",
+                    "Criterios de divisibilidad",
+                    "Números primos y compuestos",
+                    "Teorema de la factorización única",
+                    "Cantidad de divisores",
+                    "MCD y algoritmo de Euclides",
+                    "Mínimo común múltiplo (MCM)"
+                  ]
+                },
+                {
+                  "titulo": "Sistema de los números enteros (ℤ)",
+                  "temas": [
+                    "Números enteros",
+                    "Operaciones con enteros",
+                    "Relación de orden",
+                    "Valor absoluto"
+                  ]
+                },
+                {
+                  "titulo": "Sistema de los números racionales (ℚ)",
+                  "temas": [
+                    "Números racionales",
+                    "Clases de fracciones",
+                    "Operaciones con fracciones",
+                    "Relación de orden",
+                    "Representación decimal"
+                  ]
+                },
+                {
+                  "titulo": "Razones y proporciones",
+                  "temas": [
+                    "Razones aritméticas",
+                    "Razones geométricas",
+                    "Proporciones",
+                    "Series de razones geométricas iguales"
+                  ]
+                },
+                {
+                  "titulo": "Magnitudes y proporcionalidad",
+                  "temas": [
+                    "Magnitudes directa e inversamente proporcionales",
+                    "Reparto proporcional",
+                    "Regla de tres simple",
+                    "Regla de tres compuesta"
+                  ]
+                },
+                {
+                  "titulo": "Porcentajes",
+                  "temas": [
+                    "Concepto de porcentaje",
+                    "Aumentos y descuentos porcentuales",
+                    "Aplicaciones"
+                  ]
+                },
+                {
+                  "titulo": "Sucesiones y progresiones",
+                  "temas": [
+                    "Sucesiones numéricas",
+                    "Progresión aritmética",
+                    "Progresión geométrica"
+                  ]
+                },
+                {
+                  "titulo": "Sumatorias y aplicaciones",
+                  "temas": [
+                    "Sumatorias",
+                    "Interés, descuento, mezclas y aleaciones"
+                  ]
+                },
+                {
+                  "titulo": "Estadística descriptiva",
+                  "temas": [
+                    "Recolección y organización de datos",
+                    "Tablas estadísticas",
+                    "Gráficos de barras e histogramas",
+                    "Media, moda y mediana",
+                    "Cuartiles, deciles y percentiles",
+                    "Rango, varianza y desviación estándar"
+                  ]
+                },
+                {
+                  "titulo": "Análisis combinatorio",
+                  "temas": [
+                    "Factorial de un número",
+                    "Variaciones",
+                    "Combinaciones",
+                    "Permutaciones"
+                  ]
+                },
+                {
+                  "titulo": "Probabilidad",
+                  "temas": [
+                    "Fenómeno aleatorio y espacio muestral",
+                    "Noción de probabilidad",
+                    "Espacios finitos equiprobables",
+                    "Eventos independientes",
+                    "Probabilidad condicional (básico)"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Álgebra",
+              "unidades": [
+                {
+                  "titulo": "Conjuntos",
+                  "temas": [
+                    "Concepto de conjunto",
+                    "Notación y representación",
+                    "Pertenencia e inclusión",
+                    "Unión, intersección, diferencia y complemento"
+                  ]
+                },
+                {
+                  "titulo": "Números reales",
+                  "temas": [
+                    "Conjuntos numéricos",
+                    "Recta numérica e intervalos",
+                    "Operaciones con números reales",
+                    "Valor absoluto"
+                  ]
+                },
+                {
+                  "titulo": "Potenciación y radicación",
+                  "temas": [
+                    "Propiedades de la potenciación",
+                    "Propiedades de la radicación",
+                    "Racionalización"
+                  ]
+                },
+                {
+                  "titulo": "Expresiones algebraicas",
+                  "temas": [
+                    "Concepto y grado",
+                    "Monomios y polinomios",
+                    "Operaciones con expresiones"
+                  ]
+                },
+                {
+                  "titulo": "Polinomios",
+                  "temas": [
+                    "Adición y multiplicación",
+                    "Productos notables",
+                    "División de polinomios y Ruffini",
+                    "Teorema del residuo",
+                    "Teorema del factor"
+                  ]
+                },
+                {
+                  "titulo": "Factorización",
+                  "temas": [
+                    "Factor común",
+                    "Factor común por agrupación",
+                    "Diferencia de cuadrados",
+                    "Trinomio cuadrado perfecto",
+                    "Trinomio x² + bx + c",
+                    "Trinomio ax² + bx + c (a ≠ 1)",
+                    "Suma y diferencia de cubos"
+                  ]
+                },
+                {
+                  "titulo": "Fracciones algebraicas",
+                  "temas": [
+                    "Simplificación",
+                    "Operaciones"
+                  ]
+                },
+                {
+                  "titulo": "Ecuaciones",
+                  "temas": [
+                    "Concepto",
+                    "Ecuaciones de primer grado",
+                    "Ecuaciones de segundo grado",
+                    "Ecuaciones bicuadradas"
+                  ]
+                },
+                {
+                  "titulo": "Inecuaciones",
+                  "temas": [
+                    "De primer grado",
+                    "De segundo grado"
+                  ]
+                },
+                {
+                  "titulo": "Sistemas de ecuaciones",
+                  "temas": [
+                    "Sistemas lineales 2×2 y 3×3",
+                    "Métodos: sustitución, igualación y reducción"
+                  ]
+                },
+                {
+                  "titulo": "Números complejos",
+                  "temas": [
+                    "Definición y forma binómica",
+                    "Módulo y conjugado",
+                    "Operaciones"
+                  ]
+                },
+                {
+                  "titulo": "Relaciones y funciones",
+                  "temas": [
+                    "Relaciones",
+                    "Función: concepto",
+                    "Dominio y rango",
+                    "Representación tabular y gráfica"
+                  ]
+                },
+                {
+                  "titulo": "Funciones elementales",
+                  "temas": [
+                    "Función lineal",
+                    "Función cuadrática",
+                    "Función raíz cuadrada",
+                    "Función valor absoluto"
+                  ]
+                },
+                {
+                  "titulo": "Función exponencial y logarítmica",
+                  "temas": [
+                    "Función exponencial",
+                    "Función logarítmica",
+                    "Propiedades básicas",
+                    "Ecuaciones exponenciales y logarítmicas"
+                  ]
+                },
+                {
+                  "titulo": "Progresiones",
+                  "temas": [
+                    "Progresión aritmética",
+                    "Progresión geométrica"
+                  ]
+                },
+                {
+                  "titulo": "Aplicaciones y modelación básica",
+                  "temas": [
+                    "Ecuaciones y funciones en el mundo real",
+                    "Interpretación de gráficos",
+                    "Problemas contextualizados"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Geometría",
+              "unidades": [
+                {
+                  "titulo": "Elementos fundamentales de la geometría",
+                  "temas": [
+                    "Punto, recta y plano",
+                    "Segmento de recta",
+                    "Postulados y teoremas",
+                    "Ángulos: definición, clasificación y medida"
+                  ]
+                },
+                {
+                  "titulo": "Rectas en el plano",
+                  "temas": [
+                    "Rectas paralelas",
+                    "Rectas perpendiculares",
+                    "Ángulos entre paralelas y una transversal"
+                  ]
+                },
+                {
+                  "titulo": "Triángulos",
+                  "temas": [
+                    "Definición y clasificación",
+                    "Congruencia de triángulos",
+                    "Desigualdades geométricas",
+                    "Semejanza y sus criterios"
+                  ]
+                },
+                {
+                  "titulo": "Teoremas fundamentales en el triángulo",
+                  "temas": [
+                    "Teorema de Tales",
+                    "Teorema de Pitágoras",
+                    "Teorema de la bisectriz",
+                    "Teorema de la mediana",
+                    "Relaciones métricas"
+                  ]
+                },
+                {
+                  "titulo": "Lugares geométricos y puntos notables",
+                  "temas": [
+                    "Mediatriz",
+                    "Bisectriz",
+                    "Baricentro, circuncentro, ortocentro e incentro"
+                  ]
+                },
+                {
+                  "titulo": "Polígonos",
+                  "temas": [
+                    "Definición y clasificación",
+                    "Paralelogramos y trapecios",
+                    "Suma de ángulos interiores y exteriores"
+                  ]
+                },
+                {
+                  "titulo": "La circunferencia",
+                  "temas": [
+                    "Definición",
+                    "Ángulos en la circunferencia",
+                    "Polígonos inscritos y circunscritos",
+                    "Circunferencias inscritas y circunscritas",
+                    "Relaciones métricas"
+                  ]
+                },
+                {
+                  "titulo": "Perímetros, áreas y longitudes",
+                  "temas": [
+                    "Perímetros de polígonos",
+                    "Áreas de triángulos, cuadriláteros y polígonos",
+                    "Longitud de la circunferencia",
+                    "Área del círculo y del sector"
+                  ]
+                },
+                {
+                  "titulo": "Geometría espacial",
+                  "temas": [
+                    "Poliedros convexos y regulares",
+                    "Prismas y troncos de prisma",
+                    "Pirámides y troncos de pirámide",
+                    "Área lateral y total",
+                    "Volúmenes"
+                  ]
+                },
+                {
+                  "titulo": "Cuerpos de revolución",
+                  "temas": [
+                    "Cilindro y tronco de cilindro",
+                    "Cono y tronco de cono",
+                    "Esfera",
+                    "Áreas de superficie",
+                    "Volúmenes"
+                  ]
+                },
+                {
+                  "titulo": "Geometría analítica",
+                  "temas": [
+                    "Plano cartesiano",
+                    "Distancia entre dos puntos",
+                    "Ecuación de la recta",
+                    "Posición relativa de dos rectas",
+                    "Ángulo entre rectas",
+                    "Ecuaciones de circunferencia, parábola y elipse"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Trigonometría",
+              "unidades": [
+                {
+                  "titulo": "Sistema de medidas angulares",
+                  "temas": [
+                    "Medida de ángulos",
+                    "Sistemas sexagesimal, centesimal y radial",
+                    "Conversión entre sistemas"
+                  ]
+                },
+                {
+                  "titulo": "Longitud y área en la circunferencia",
+                  "temas": [
+                    "Longitud de arco",
+                    "Área de sector circular"
+                  ]
+                },
+                {
+                  "titulo": "Trigonometría del triángulo rectángulo",
+                  "temas": [
+                    "Razones de ángulos agudos",
+                    "Ángulos notables 30°, 45°, 60°, 37° y 53°",
+                    "Ángulos complementarios",
+                    "Resolución de triángulos rectángulos"
+                  ]
+                },
+                {
+                  "titulo": "Ángulo en posición normal y círculo trigonométrico",
+                  "temas": [
+                    "Ángulo en posición normal",
+                    "Círculo trigonométrico",
+                    "Razones en posición normal",
+                    "Reducción al primer cuadrante",
+                    "Razones de ángulos negativos"
+                  ]
+                },
+                {
+                  "titulo": "Identidades trigonométricas",
+                  "temas": [
+                    "Identidades fundamentales",
+                    "Identidades pitagóricas",
+                    "Identidades de cociente y recíprocas"
+                  ]
+                },
+                {
+                  "titulo": "Razones de ángulos compuestos",
+                  "temas": [
+                    "Suma y diferencia de ángulos",
+                    "Ángulo doble",
+                    "Ángulo mitad",
+                    "Transformaciones a producto"
+                  ]
+                },
+                {
+                  "titulo": "Ecuaciones trigonométricas",
+                  "temas": [
+                    "Ecuaciones elementales",
+                    "Ecuaciones no elementales"
+                  ]
+                },
+                {
+                  "titulo": "Trigonometría del triángulo oblicuángulo",
+                  "temas": [
+                    "Resolución de triángulos oblicuángulos",
+                    "Ley de los senos",
+                    "Ley de los cosenos",
+                    "Ley de las tangentes"
+                  ]
+                },
+                {
+                  "titulo": "Aplicaciones geométricas",
+                  "temas": [
+                    "Ángulos de elevación",
+                    "Ángulos de depresión"
+                  ]
+                },
+                {
+                  "titulo": "Funciones trigonométricas",
+                  "temas": [
+                    "Seno, coseno, tangente y recíprocas",
+                    "Dominio y rango",
+                    "Representación gráfica"
+                  ]
+                },
+                {
+                  "titulo": "Funciones trigonométricas inversas",
+                  "temas": [
+                    "Definición",
+                    "Dominio y rango",
+                    "Interpretación gráfica"
+                  ]
+                },
+                {
+                  "titulo": "Aplicaciones de las funciones trigonométricas",
+                  "temas": [
+                    "Problemas geométricos",
+                    "Situaciones reales"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Ciencias Sociales",
+          "cursos": [
+            {
+              "nombre": "Historia",
+              "unidades": [
+                {
+                  "titulo": "Historia Universal",
+                  "temas": [
+                    "La Historia como ciencia",
+                    "La Prehistoria",
+                    "La Edad Antigua",
+                    "La Edad Media",
+                    "La Edad Moderna",
+                    "La Edad Contemporánea"
+                  ]
+                },
+                {
+                  "titulo": "Historia del Perú",
+                  "temas": [
+                    "El Perú prehispánico",
+                    "La Conquista y el Virreinato",
+                    "La Emancipación",
+                    "La República del Perú (siglo XIX)",
+                    "El Perú republicano y contemporáneo"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Geografía",
+              "unidades": [
+                {
+                  "titulo": "La Geografía y el espacio geográfico",
+                  "temas": [
+                    "La Geografía como ciencia",
+                    "Componentes naturales y sociales",
+                    "El geosistema y su dinámica"
+                  ]
+                },
+                {
+                  "titulo": "Representación y localización",
+                  "temas": [
+                    "La Tierra: forma y movimientos",
+                    "Líneas imaginarias",
+                    "Coordenadas geográficas",
+                    "Mapas, planos y cartas"
+                  ]
+                },
+                {
+                  "titulo": "Geografía física: geosfera y relieve",
+                  "temas": [
+                    "Estructura de la geosfera",
+                    "Placas tectónicas",
+                    "Tectonismo y vulcanismo",
+                    "Meteorización, erosión y sedimentación"
+                  ]
+                },
+                {
+                  "titulo": "Relieve del Perú",
+                  "temas": [
+                    "Relieve submarino",
+                    "Relieve de la costa",
+                    "Relieve andino",
+                    "Relieve de la selva"
+                  ]
+                },
+                {
+                  "titulo": "Regiones naturales del Perú",
+                  "temas": [
+                    "Las ocho regiones: Chala, Yunga, Quechua, Suni, Puna, Janca, Rupa-Rupa y Omagua"
+                  ]
+                },
+                {
+                  "titulo": "Clima y cambio climático",
+                  "temas": [
+                    "Factores del clima peruano",
+                    "Clasificación SENAMHI",
+                    "El Niño y La Niña",
+                    "Heladas, friajes y sequías",
+                    "Calentamiento global",
+                    "Kioto y Acuerdo de París"
+                  ]
+                },
+                {
+                  "titulo": "Hidrografía",
+                  "temas": [
+                    "Vertientes hidrográficas",
+                    "El mar peruano y el mar territorial",
+                    "Corriente de Humboldt",
+                    "Glaciares",
+                    "Gestión de cuencas"
+                  ]
+                },
+                {
+                  "titulo": "Biodiversidad y ecosistemas",
+                  "temas": [
+                    "Nociones e importancia",
+                    "Biomas del mundo",
+                    "Amazonía y Antártida",
+                    "Áreas Naturales Protegidas",
+                    "Reservas de biosfera y patrimonio natural"
+                  ]
+                },
+                {
+                  "titulo": "Gestión del riesgo de desastres",
+                  "temas": [
+                    "Peligro, vulnerabilidad y desastre",
+                    "Clasificación de peligros",
+                    "Factores de vulnerabilidad",
+                    "Dimensiones expuestas"
+                  ]
+                },
+                {
+                  "titulo": "Recursos naturales y desarrollo sostenible",
+                  "temas": [
+                    "Uso y aprovechamiento",
+                    "Problemas ambientales",
+                    "Desarrollo sostenible y Agenda 2030"
+                  ]
+                },
+                {
+                  "titulo": "Actividades económicas y desarrollo",
+                  "temas": [
+                    "Agricultura, ganadería y pesca",
+                    "Minería e industria",
+                    "Comercio, transporte y turismo",
+                    "Índice de Desarrollo Humano"
+                  ]
+                },
+                {
+                  "titulo": "Población y organización del espacio",
+                  "temas": [
+                    "Estructura y dinámica poblacional",
+                    "Migraciones",
+                    "Espacio rural y urbano",
+                    "Calidad de vida"
+                  ]
+                },
+                {
+                  "titulo": "Organización política y administrativa",
+                  "temas": [
+                    "Organización política del Perú",
+                    "Descentralización y regionalización",
+                    "Fronteras e integración",
+                    "Defensa del mar territorial"
+                  ]
+                },
+                {
+                  "titulo": "Geografía continental",
+                  "temas": [
+                    "América, Europa, Asia, África y Oceanía",
+                    "Relieve, hidrografía y climas",
+                    "Población"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Ciencia y Tecnología",
+          "cursos": [
+            {
+              "nombre": "Química",
+              "unidades": [
+                {
+                  "titulo": "La Química como ciencia",
+                  "temas": [
+                    "Definición e importancia",
+                    "Ramas de la Química",
+                    "Método científico",
+                    "Sistema Internacional de Unidades"
+                  ]
+                },
+                {
+                  "titulo": "Materia y sus transformaciones",
+                  "temas": [
+                    "Definición de materia",
+                    "Sustancias y mezclas",
+                    "Estados físicos",
+                    "Propiedades físicas y químicas",
+                    "Fenómenos físicos, químicos y nucleares"
+                  ]
+                },
+                {
+                  "titulo": "Energía y cambios físicos",
+                  "temas": [
+                    "Transferencia de calor",
+                    "Cambios de estado",
+                    "Relación masa–energía"
+                  ]
+                },
+                {
+                  "titulo": "Estructura atómica",
+                  "temas": [
+                    "Partículas fundamentales",
+                    "Notación de núclidos e isótopos",
+                    "Teorías atómicas: Dalton a Bohr",
+                    "Modelo mecánico-cuántico"
+                  ]
+                },
+                {
+                  "titulo": "Estructura electrónica y Tabla Periódica",
+                  "temas": [
+                    "Números cuánticos",
+                    "Principios Aufbau, Hund y Pauli",
+                    "Configuración electrónica",
+                    "Períodos, grupos y familias",
+                    "Propiedades periódicas"
+                  ]
+                },
+                {
+                  "titulo": "Enlace químico y estructura",
+                  "temas": [
+                    "Enlace iónico, covalente y metálico",
+                    "Fuerzas intermoleculares",
+                    "Estados de agregación",
+                    "Representación de Lewis"
+                  ]
+                },
+                {
+                  "titulo": "Nomenclatura inorgánica",
+                  "temas": [
+                    "Número de oxidación",
+                    "Nomenclatura tradicional, Stock y sistemática",
+                    "Óxidos, hidruros, ácidos, bases y sales"
+                  ]
+                },
+                {
+                  "titulo": "Reacciones químicas",
+                  "temas": [
+                    "Concepto y clasificación",
+                    "Ecuaciones y balanceo",
+                    "Reacciones redox",
+                    "Importancia ambiental y biológica"
+                  ]
+                },
+                {
+                  "titulo": "Estequiometría",
+                  "temas": [
+                    "Mol y número de Avogadro",
+                    "Masa molar y leyes ponderales",
+                    "Fórmula empírica y molecular",
+                    "Cálculos masa–masa y mol–mol",
+                    "Reactivo limitante",
+                    "Rendimiento y pureza"
+                  ]
+                },
+                {
+                  "titulo": "Estados físicos de la materia",
+                  "temas": [
+                    "Estado gaseoso y leyes de los gases",
+                    "Teoría cinético-molecular",
+                    "Leyes de Dalton y Graham",
+                    "Estado líquido",
+                    "Estado sólido"
+                  ]
+                },
+                {
+                  "titulo": "Sistemas dispersos y soluciones",
+                  "temas": [
+                    "Soluciones, coloides y suspensiones",
+                    "Solubilidad",
+                    "Unidades de concentración",
+                    "Diluciones"
+                  ]
+                },
+                {
+                  "titulo": "Ácidos, bases y equilibrio químico",
+                  "temas": [
+                    "Teorías ácido–base",
+                    "Neutralización, pH y pOH",
+                    "Cinética química",
+                    "Equilibrio y constante",
+                    "Principio de Le Châtelier"
+                  ]
+                },
+                {
+                  "titulo": "Electroquímica",
+                  "temas": [
+                    "Celdas galvánicas",
+                    "Potencial estándar de reducción",
+                    "Electrólisis",
+                    "Leyes de Faraday"
+                  ]
+                },
+                {
+                  "titulo": "Química orgánica",
+                  "temas": [
+                    "El átomo de carbono e hibridación",
+                    "Tipos de cadenas y reacciones",
+                    "Hidrocarburos y nomenclatura",
+                    "Isomería",
+                    "Compuestos orgánicos",
+                    "Biomoléculas"
+                  ]
+                },
+                {
+                  "titulo": "Química ambiental",
+                  "temas": [
+                    "Atmósfera, hidrósfera y litósfera",
+                    "Recursos minerales y energéticos",
+                    "Contaminación del aire, agua y suelo",
+                    "Efecto invernadero y capa de ozono",
+                    "Potabilización del agua"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Biología",
+              "unidades": [
+                {
+                  "titulo": "La Biología como ciencia",
+                  "temas": [
+                    "Concepto e importancia",
+                    "Método científico",
+                    "Áreas de estudio"
+                  ]
+                },
+                {
+                  "titulo": "Seres vivos y niveles de organización",
+                  "temas": [
+                    "Características de los seres vivos",
+                    "Niveles de organización",
+                    "Virus como entidades acelulares"
+                  ]
+                },
+                {
+                  "titulo": "Base química de la vida",
+                  "temas": [
+                    "Bioelementos",
+                    "Biomoléculas inorgánicas",
+                    "Carbohidratos, lípidos y proteínas",
+                    "Ácidos nucleicos y vitaminas"
+                  ]
+                },
+                {
+                  "titulo": "La célula como unidad de la vida",
+                  "temas": [
+                    "Teoría celular",
+                    "Célula procariota y eucariota",
+                    "Membranas y organelas",
+                    "Núcleo, ADN y código genético",
+                    "Síntesis de proteínas"
+                  ]
+                },
+                {
+                  "titulo": "Metabolismo celular",
+                  "temas": [
+                    "Nutrición autótrofa y heterótrofa",
+                    "Fotosíntesis: fase luminosa y oscura",
+                    "Respiración aerobia y anaerobia",
+                    "Balance energético"
+                  ]
+                },
+                {
+                  "titulo": "Organización tisular",
+                  "temas": [
+                    "Tejidos vegetales",
+                    "Tejidos animales: epitelial, conectivo, muscular y nervioso"
+                  ]
+                },
+                {
+                  "titulo": "Sistemas en los seres vivos",
+                  "temas": [
+                    "Sistemas en vegetales",
+                    "Sistemas en animales",
+                    "Sistemas del cuerpo humano"
+                  ]
+                },
+                {
+                  "titulo": "Coordinación y regulación",
+                  "temas": [
+                    "Coordinación química",
+                    "Fitohormonas",
+                    "Regulación nerviosa y hormonal"
+                  ]
+                },
+                {
+                  "titulo": "Reproducción y desarrollo",
+                  "temas": [
+                    "Ciclo celular: mitosis y meiosis",
+                    "Reproducción asexual y sexual",
+                    "Reproducción en plantas y animales",
+                    "Sistema reproductor humano",
+                    "Desarrollo embrionario"
+                  ]
+                },
+                {
+                  "titulo": "Genética y continuidad de la vida",
+                  "temas": [
+                    "Experimentos y leyes de Mendel",
+                    "Tipos de dominancia",
+                    "Alelos múltiples y herencia ligada al sexo",
+                    "Genética humana y mutaciones",
+                    "Bioética"
+                  ]
+                },
+                {
+                  "titulo": "Evolución y diversidad",
+                  "temas": [
+                    "Teorías sobre el origen de la vida",
+                    "Teorías evolutivas y evidencias",
+                    "Evolución humana"
+                  ]
+                },
+                {
+                  "titulo": "Clasificación y biodiversidad",
+                  "temas": [
+                    "Sistemas de clasificación",
+                    "Reino Animal",
+                    "Reino Plantae",
+                    "Especies amenazadas"
+                  ]
+                },
+                {
+                  "titulo": "Ecología y sostenibilidad",
+                  "temas": [
+                    "Ecosistemas",
+                    "Flujo de energía y ciclos biogeoquímicos",
+                    "Relaciones ecológicas",
+                    "Contaminación y cambio climático",
+                    "Áreas Naturales Protegidas del Perú"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Física",
+              "unidades": [
+                {
+                  "titulo": "La Física y las magnitudes físicas",
+                  "temas": [
+                    "Magnitudes escalares y vectoriales",
+                    "Sistemas de unidades",
+                    "Análisis dimensional",
+                    "Suma y resta de vectores"
+                  ]
+                },
+                {
+                  "titulo": "Cinemática",
+                  "temas": [
+                    "Sistema de referencia",
+                    "Velocidad y aceleración",
+                    "MRU y MRUV",
+                    "Caída libre",
+                    "Proyectiles",
+                    "Movimiento circular"
+                  ]
+                },
+                {
+                  "titulo": "Dinámica",
+                  "temas": [
+                    "Fuerza, masa, peso e inercia",
+                    "Leyes de Newton",
+                    "Rozamiento",
+                    "Dinámica rectilínea y circular"
+                  ]
+                },
+                {
+                  "titulo": "Estática",
+                  "temas": [
+                    "Fuerzas concurrentes",
+                    "Fuerza elástica",
+                    "Torque",
+                    "Condiciones de equilibrio"
+                  ]
+                },
+                {
+                  "titulo": "Cantidad de movimiento y gravitación",
+                  "temas": [
+                    "Impulso y cantidad de movimiento",
+                    "Conservación",
+                    "Colisiones",
+                    "Gravitación universal",
+                    "Leyes de Kepler"
+                  ]
+                },
+                {
+                  "titulo": "Trabajo, energía y potencia",
+                  "temas": [
+                    "Trabajo mecánico y potencia",
+                    "Energía cinética y potencial",
+                    "Conservación de la energía"
+                  ]
+                },
+                {
+                  "titulo": "Fenómenos térmicos",
+                  "temas": [
+                    "Temperatura y equilibrio térmico",
+                    "Escalas termométricas",
+                    "Dilatación",
+                    "Calor y calor específico",
+                    "Calor latente"
+                  ]
+                },
+                {
+                  "titulo": "Mecánica de fluidos",
+                  "temas": [
+                    "Hidrostática: densidad y presión",
+                    "Principios de Pascal y Arquímedes",
+                    "Flotación",
+                    "Principio de Bernoulli",
+                    "Viscosidad"
+                  ]
+                },
+                {
+                  "titulo": "Electricidad",
+                  "temas": [
+                    "Electrostática y ley de Coulomb",
+                    "Campo y potencial eléctrico",
+                    "Condensadores",
+                    "Corriente y ley de Ohm",
+                    "Circuitos y potencia"
+                  ]
+                },
+                {
+                  "titulo": "Magnetismo y electromagnetismo",
+                  "temas": [
+                    "Campo y fuerza magnética",
+                    "Experimento de Oersted",
+                    "Ley de Biot–Savart",
+                    "Inducción: Faraday y Lenz",
+                    "Generadores y transformadores"
+                  ]
+                },
+                {
+                  "titulo": "Oscilaciones, ondas y óptica",
+                  "temas": [
+                    "Movimiento armónico simple",
+                    "Péndulo simple",
+                    "Ondas y sonido",
+                    "Reflexión y refracción",
+                    "Espejos y lentes",
+                    "Espectro electromagnético"
+                  ]
+                },
+                {
+                  "titulo": "Física moderna",
+                  "temas": [
+                    "Hipótesis de Planck y efecto fotoeléctrico",
+                    "Principio de incertidumbre",
+                    "Radiactividad",
+                    "Relatividad especial"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Persona y Familia",
+          "cursos": [
+            {
+              "nombre": "Psicología",
+              "unidades": [
+                {
+                  "titulo": "La Psicología como ciencia",
+                  "temas": [
+                    "Definición y objeto de estudio",
+                    "Métodos de la psicología"
+                  ]
+                },
+                {
+                  "titulo": "Proyecto de vida",
+                  "temas": [
+                    "Elaboración del proyecto de vida",
+                    "Análisis FODA",
+                    "Estrategias para objetivos",
+                    "Proyecto colectivo"
+                  ]
+                },
+                {
+                  "titulo": "Orientación vocacional",
+                  "temas": [
+                    "Aspectos a considerar",
+                    "Aptitudes, intereses y personalidad"
+                  ]
+                },
+                {
+                  "titulo": "Hábitos de estudio",
+                  "temas": [
+                    "Planificación y organización",
+                    "Técnicas de estudio"
+                  ]
+                },
+                {
+                  "titulo": "Búsqueda de identidad",
+                  "temas": [
+                    "Identidad personal y social",
+                    "Autoconcepto, autoestima y autoaceptación"
+                  ]
+                },
+                {
+                  "titulo": "Motivación y afectividad",
+                  "temas": [
+                    "Concepto y tipos de motivación",
+                    "Emociones y sentimientos",
+                    "Necesidades humanas (Maslow)",
+                    "Conflictos emocionales"
+                  ]
+                },
+                {
+                  "titulo": "Inteligencia emocional",
+                  "temas": [
+                    "Componentes",
+                    "Inteligencia intrapersonal e interpersonal"
+                  ]
+                },
+                {
+                  "titulo": "Personalidad",
+                  "temas": [
+                    "Definición y tipos",
+                    "Temperamento y carácter"
+                  ]
+                },
+                {
+                  "titulo": "Aprendizaje",
+                  "temas": [
+                    "Concepto y características",
+                    "Teorías del aprendizaje",
+                    "Estilos de aprendizaje"
+                  ]
+                },
+                {
+                  "titulo": "Procesos psicológicos básicos",
+                  "temas": [
+                    "Sensación y percepción",
+                    "Atención y memoria",
+                    "Pensamiento y lenguaje"
+                  ]
+                },
+                {
+                  "titulo": "Inteligencia",
+                  "temas": [
+                    "Definición y tipos",
+                    "Inteligencias múltiples"
+                  ]
+                },
+                {
+                  "titulo": "Factores de protección",
+                  "temas": [
+                    "Familia, escuela y entorno social"
+                  ]
+                },
+                {
+                  "titulo": "Factores de riesgo",
+                  "temas": [
+                    "Violencia y conductas delictivas",
+                    "Consumo de sustancias psicoactivas",
+                    "Conductas de riesgo"
+                  ]
+                },
+                {
+                  "titulo": "Salud sexual y reproductiva",
+                  "temas": [
+                    "Etapas del desarrollo sexual",
+                    "Embarazo adolescente",
+                    "Infecciones de transmisión sexual"
+                  ]
+                },
+                {
+                  "titulo": "Crecimiento, maduración y desarrollo",
+                  "temas": [
+                    "Desarrollo físico, cognitivo, emocional y social",
+                    "Etapas del desarrollo humano"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Filosofía",
+              "unidades": [
+                {
+                  "titulo": "Nociones preliminares de filosofía",
+                  "temas": [
+                    "Etimología y definición",
+                    "Origen histórico",
+                    "Características del pensar filosófico",
+                    "Filosofía, mito, religión y ciencia"
+                  ]
+                },
+                {
+                  "titulo": "Disciplinas filosóficas",
+                  "temas": [
+                    "Metafísica y ontología",
+                    "Gnoseología y epistemología",
+                    "Lógica, ética, estética y axiología"
+                  ]
+                },
+                {
+                  "titulo": "Problemas fundamentales",
+                  "temas": [
+                    "El ser, el conocimiento y la verdad",
+                    "El valor y la libertad"
+                  ]
+                },
+                {
+                  "titulo": "Lógica y teoría de la argumentación",
+                  "temas": [
+                    "Principios lógicos",
+                    "Razonamiento deductivo e inductivo",
+                    "Premisas y conclusiones",
+                    "Falacias y paradojas",
+                    "Pensamiento crítico"
+                  ]
+                },
+                {
+                  "titulo": "Conocimiento, ciencia y verdad",
+                  "temas": [
+                    "Tipos de conocimiento",
+                    "Método científico",
+                    "Ciencia, tecnología y sociedad",
+                    "Lenguaje, ciencia, verdad y política"
+                  ]
+                },
+                {
+                  "titulo": "La filosofía a lo largo de la historia",
+                  "temas": [
+                    "Filosofía antigua",
+                    "Filosofía medieval",
+                    "Filosofía moderna",
+                    "Filosofía contemporánea"
+                  ]
+                },
+                {
+                  "titulo": "Filosofía en Latinoamérica y el Perú",
+                  "temas": [
+                    "Posibilidad de la filosofía latinoamericana",
+                    "Etapas del pensamiento latinoamericano",
+                    "Reflexión en el contexto peruano"
+                  ]
+                },
+                {
+                  "titulo": "Pensamiento contemporáneo y sociedad",
+                  "temas": [
+                    "Identidad, subjetividad y alteridad",
+                    "Individuo y sociedad",
+                    "Igualdad, justicia y derechos humanos",
+                    "Análisis crítico de valores"
+                  ]
+                },
+                {
+                  "titulo": "Estética y filosofía del arte",
+                  "temas": [
+                    "La experiencia estética",
+                    "Arte, cultura y sociedad",
+                    "Valoración estética"
+                  ]
+                },
+                {
+                  "titulo": "Ética",
+                  "temas": [
+                    "Ética y moral",
+                    "Acto moral",
+                    "Valores y antivalores",
+                    "Dilemas éticos"
+                  ]
+                },
+                {
+                  "titulo": "Axiología",
+                  "temas": [
+                    "Concepto",
+                    "Clasificación de los valores",
+                    "Antivalores"
+                  ]
+                },
+                {
+                  "titulo": "Filosofía política",
+                  "temas": [
+                    "Estado y poder político",
+                    "Sociedad y justicia",
+                    "Democracia"
+                  ]
+                },
+                {
+                  "titulo": "Filosofía del ser humano",
+                  "temas": [
+                    "El ser humano: racional, social y libre",
+                    "Persona y dignidad humana"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Cívica",
+              "unidades": [
+                {
+                  "titulo": "La persona y la vida en sociedad",
+                  "temas": [
+                    "Dignidad, derechos y deberes",
+                    "Convivencia social: normas y valores",
+                    "Ética y comportamiento ciudadano"
+                  ]
+                },
+                {
+                  "titulo": "Ciudadanía",
+                  "temas": [
+                    "Concepto de ciudadanía",
+                    "Derechos y deberes del ciudadano",
+                    "Participación ciudadana",
+                    "Identidad nacional, regional y cultural"
+                  ]
+                },
+                {
+                  "titulo": "Estado y nación",
+                  "temas": [
+                    "Concepto y elementos del Estado",
+                    "Nación y nacionalidad",
+                    "Fines del Estado peruano"
+                  ]
+                },
+                {
+                  "titulo": "Organización del Estado peruano",
+                  "temas": [
+                    "La Constitución Política del Perú",
+                    "Poderes del Estado",
+                    "Organismos constitucionales autónomos"
+                  ]
+                },
+                {
+                  "titulo": "Democracia y sistema político",
+                  "temas": [
+                    "Concepto y características",
+                    "Sistema democrático peruano",
+                    "Elecciones y sistema electoral"
+                  ]
+                },
+                {
+                  "titulo": "Derechos humanos",
+                  "temas": [
+                    "Concepto y características",
+                    "Clasificación",
+                    "Derechos fundamentales en el Perú",
+                    "Garantías constitucionales"
+                  ]
+                },
+                {
+                  "titulo": "Constitución y orden jurídico",
+                  "temas": [
+                    "Principios constitucionales",
+                    "Estado de derecho",
+                    "Supremacía constitucional"
+                  ]
+                },
+                {
+                  "titulo": "Participación ciudadana y vida democrática",
+                  "temas": [
+                    "Mecanismos de participación",
+                    "Organizaciones sociales",
+                    "Control ciudadano y cultura de legalidad"
+                  ]
+                },
+                {
+                  "titulo": "Gobierno regional y local",
+                  "temas": [
+                    "Gobiernos regionales",
+                    "Municipalidades",
+                    "Participación local"
+                  ]
+                },
+                {
+                  "titulo": "Desarrollo, convivencia y cultura cívica",
+                  "temas": [
+                    "Desarrollo humano y bien común",
+                    "Cultura de paz",
+                    "Responsabilidad social",
+                    "Lucha contra la corrupción"
+                  ]
+                },
+                {
+                  "titulo": "Derecho universitario",
+                  "temas": [
+                    "La universidad como institución social",
+                    "Autonomía universitaria",
+                    "Fines de la universidad",
+                    "Comunidad universitaria",
+                    "Derechos y deberes del estudiante",
+                    "La universidad y el desarrollo regional"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Comunicación",
+          "cursos": [
+            {
+              "nombre": "Lenguaje",
+              "unidades": [
+                {
+                  "titulo": "Comunicación y lenguaje",
+                  "temas": [
+                    "Elementos de la comunicación",
+                    "Lenguaje: definición, propiedades y funciones"
+                  ]
+                },
+                {
+                  "titulo": "Lengua, habla y realidad lingüística",
+                  "temas": [
+                    "Lengua y habla",
+                    "Variedades de la lengua",
+                    "El español en el Perú",
+                    "Lenguas andinas y amazónicas"
+                  ]
+                },
+                {
+                  "titulo": "Fonología y ortografía",
+                  "temas": [
+                    "Fonema y sílaba",
+                    "Diptongo, triptongo e hiato",
+                    "Acentuación general y especial",
+                    "Silabeo ortográfico"
+                  ]
+                },
+                {
+                  "titulo": "Morfología de la lengua española",
+                  "temas": [
+                    "El morfema y la alomorfía",
+                    "Flexión y derivación",
+                    "Composición, parasíntesis y acronimia"
+                  ]
+                },
+                {
+                  "titulo": "Sintaxis",
+                  "temas": [
+                    "Frase nominal",
+                    "Frase verbal",
+                    "Categorías gramaticales",
+                    "Concordancia y funciones"
+                  ]
+                },
+                {
+                  "titulo": "Oración gramatical",
+                  "temas": [
+                    "Estructura oracional",
+                    "Clases según la actitud del hablante",
+                    "Oraciones simples y compuestas"
+                  ]
+                },
+                {
+                  "titulo": "Discurso escrito y normativa",
+                  "temas": [
+                    "Coherencia y cohesión",
+                    "Signos de puntuación",
+                    "Uso de mayúsculas y minúsculas"
+                  ]
+                },
+                {
+                  "titulo": "Semántica y lexicología",
+                  "temas": [
+                    "El signo lingüístico",
+                    "Significado, contexto y situación",
+                    "Sinonimia, antonimia y polisemia",
+                    "Hiperonimia, hiponimia y paronimia"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Literatura",
+              "unidades": [
+                {
+                  "titulo": "Conceptos fundamentales",
+                  "temas": [
+                    "Función estética, social y cultural",
+                    "Géneros narrativo, lírico y dramático",
+                    "Figuras literarias"
+                  ]
+                },
+                {
+                  "titulo": "Literatura universal",
+                  "temas": [
+                    "Épica y tragedia griega",
+                    "Teatro isabelino",
+                    "Romanticismo y realismo",
+                    "Narrativa existencial"
+                  ]
+                },
+                {
+                  "titulo": "Literatura española",
+                  "temas": [
+                    "Edad Media",
+                    "Siglo de Oro",
+                    "Siglo XIX"
+                  ]
+                },
+                {
+                  "titulo": "Literatura hispanoamericana",
+                  "temas": [
+                    "Modernismo",
+                    "Narrativa y poesía del siglo XX"
+                  ]
+                },
+                {
+                  "titulo": "Literatura peruana",
+                  "temas": [
+                    "De la Conquista al Romanticismo",
+                    "Siglo XIX e inicios del XX",
+                    "Realismo e indigenismo",
+                    "Vanguardismo",
+                    "Generación del 50"
+                  ]
+                },
+                {
+                  "titulo": "Literatura regional del sur andino",
+                  "temas": [
+                    "Arequipa: Melgar, Aguirre, Gibson y Reynoso",
+                    "Sur andino: Churata, Ayala y Kilku Warak'a"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Idioma Extranjero",
+          "cursos": [
+            {
+              "nombre": "Lectura",
+              "unidades": [
+                {
+                  "titulo": "Comprensión de textos escritos",
+                  "temas": [
+                    "Sentido general",
+                    "Información explícita",
+                    "Detalles específicos",
+                    "Inferencia por contexto",
+                    "Intención comunicativa",
+                    "Causa y consecuencia"
+                  ]
+                },
+                {
+                  "titulo": "Tipos de textos",
+                  "temas": [
+                    "Avisos y anuncios",
+                    "Mensajes y correos simples",
+                    "Descripciones",
+                    "Textos informativos breves"
+                  ]
+                },
+                {
+                  "titulo": "Temáticas frecuentes",
+                  "temas": [
+                    "Información personal y familiar",
+                    "Rutinas diarias",
+                    "Estudios y profesiones",
+                    "Lugares y direcciones",
+                    "Tiempo libre",
+                    "Salud y cuerpo",
+                    "Compras y alimentos"
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Gramática",
+              "unidades": [
+                {
+                  "titulo": "Vocabulario funcional",
+                  "temas": [
+                    "Información personal y familiar",
+                    "Actividades diarias",
+                    "Profesiones y estudios",
+                    "Lugares y direcciones",
+                    "Tiempo libre y rutinas",
+                    "Salud",
+                    "Compras y alimentos"
+                  ]
+                },
+                {
+                  "titulo": "Estructuras gramaticales básicas",
+                  "temas": [
+                    "Present Simple y Continuous",
+                    "Past Simple (regulares e irregulares)",
+                    "Future forms (going to / will)",
+                    "Modales: can, must, should",
+                    "There is / There are",
+                    "Comparatives and superlatives"
+                  ]
+                },
+                {
+                  "titulo": "Función comunicativa del idioma",
+                  "temas": [
+                    "Descripciones simples",
+                    "Gustos y preferencias",
+                    "Solicitudes e instrucciones",
+                    "Posibilidad, obligación y permiso",
+                    "Secuencia de hechos (before / after)"
+                  ]
+                },
+                {
+                  "titulo": "Elementos gramaticales de soporte",
+                  "temas": [
+                    "Pronombres personales y posesivos",
+                    "Adjetivos y adverbios frecuentes",
+                    "Preposiciones de lugar, tiempo y movimiento",
+                    "Conectores: and, but, because, so"
+                  ]
+                },
+                {
+                  "titulo": "Transformación y reconocimiento de enunciados",
+                  "temas": [
+                    "Significado correcto de oraciones",
+                    "Completar enunciados",
+                    "Equivalencias básicas",
+                    "Errores simples de uso"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

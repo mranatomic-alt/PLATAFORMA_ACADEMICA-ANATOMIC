@@ -1,0 +1,74 @@
+{
+  "biblioteca": [
+    {
+      "id": "libro-001",
+      "titulo": "Aritmética — Compendio de práctica ANATOMIC",
+      "editorial": "ANATOMIC",
+      "curso": "Aritmética",
+      "tipo": "Compendio",
+      "anio": 2026,
+      "descripcion": "Compendio de ejercicios por temas: operaciones con naturales y enteros, divisibilidad, MCD y MCM, fracciones, regla de tres y porcentajes.",
+      "portada": "assets/img/portada-aritmetica.png",
+      "enlace": "#",
+      "nota": "Material de ejemplo: reemplaza el enlace por un PDF propio o autorizado (assets/docs) desde el panel.",
+      "etiquetas": ["aritmética", "ejercicios", "compendio"],
+      "fechaRegistro": "2026-11-02"
+    },
+    {
+      "id": "libro-002",
+      "titulo": "Álgebra de Baldor",
+      "editorial": "Cultural",
+      "curso": "Álgebra",
+      "tipo": "Libro",
+      "anio": 2020,
+      "descripcion": "Texto clásico de referencia para el repaso de productos notables, factorización, ecuaciones y funciones. Entrada de catálogo de ejemplo.",
+      "portada": "assets/img/portada-algebra.png",
+      "enlace": "#",
+      "nota": "Entrada de catálogo de demostración: registra el enlace de una edición autorizada desde el panel antes de publicarla.",
+      "etiquetas": ["álgebra", "baldor", "referencia"],
+      "fechaRegistro": "2026-11-02"
+    },
+    {
+      "id": "libro-003",
+      "titulo": "Geometría — Separata de ejercicios",
+      "editorial": "ANATOMIC",
+      "curso": "Geometría",
+      "tipo": "Separata",
+      "anio": 2026,
+      "descripcion": "Separata con teoría resumida y problemas de ángulos, triángulos, cuadriláteros, circunferencia, áreas y volúmenes.",
+      "portada": "assets/img/portada-geometria.png",
+      "enlace": "#",
+      "nota": "Material de ejemplo: reemplaza el enlace por un PDF propio o autorizado desde el panel.",
+      "etiquetas": ["geometría", "separata"],
+      "fechaRegistro": "2026-11-05"
+    },
+    {
+      "id": "libro-004",
+      "titulo": "Razonamiento Verbal — Antología de lecturas",
+      "editorial": "ANATOMIC",
+      "curso": "Razonamiento Verbal",
+      "tipo": "Antología",
+      "anio": 2026,
+      "descripcion": "Antología de textos de diversa tipología con ejercicios de comprensión literal, inferencial y crítica, además de vocabulario en contexto.",
+      "portada": "assets/img/portada-verbal.png",
+      "enlace": "#",
+      "nota": "Material de ejemplo: reemplaza el enlace por un PDF propio o autorizado desde el panel.",
+      "etiquetas": ["verbal", "lecturas", "comprensión"],
+      "fechaRegistro": "2026-11-08"
+    },
+    {
+      "id": "libro-005",
+      "titulo": "Biología — Colección admisión UNSA 2027",
+      "editorial": "ANATOMIC",
+      "curso": "Biología",
+      "tipo": "Compendio",
+      "anio": 2026,
+      "descripcion": "Compendio alineado al temario oficial: célula, metabolismo, genética, evolución, ecología y sistemas del cuerpo humano.",
+      "portada": "assets/img/portada-biologia.png",
+      "enlace": "#",
+      "nota": "Material de ejemplo: reemplaza el enlace por un PDF propio o autorizado desde el panel.",
+      "etiquetas": ["biología", "temario", "2027"],
+      "fechaRegistro": "2026-11-10"
+    }
+  ]
+}

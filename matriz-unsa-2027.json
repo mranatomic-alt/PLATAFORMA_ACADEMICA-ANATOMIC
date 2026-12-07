@@ -1,0 +1,266 @@
+{
+  "id": "matriz-unsa-2027",
+  "nombre": "Matriz de Evaluación — Proceso de Admisión UNSA 2027",
+  "fuente": "Resolución R.C.U. N.° 0028-2026 — UNSA (documento adjunto por la academia)",
+  "estado": "PROVISIONAL – verificar con la resolución oficial",
+  "nota": "Valores transcritos de la matriz publicada en el documento adjunto. Edítalos desde el panel de administración o en este JSON si la resolución oficial los ajusta. El puntaje por pregunta corresponde a la respuesta correcta.",
+  "penalizacion": {
+    "respuestaIncorrecta": 0,
+    "respuestaEnBlanco": 0,
+    "nota": "La tabla oficial publicada solo consigna puntaje por respuesta correcta; la penalización se mantiene en 0 mientras la resolución no indique lo contrario (PROVISIONAL)."
+  },
+  "areas": [
+    {
+      "id": "ingenierias",
+      "nombre": "Ingenierías",
+      "ejes": [
+        {
+          "nombre": "Aptitud Académica",
+          "peso": "20 %",
+          "asignaturas": [
+            { "nombre": "Razonamiento Lógico", "preguntas": 4, "puntajePorPregunta": 1.124150000, "puntajeTotal": 4.496600 },
+            { "nombre": "Razonamiento Matemático", "preguntas": 5, "puntajePorPregunta": 1.100680000, "puntajeTotal": 5.503400 },
+            { "nombre": "Razonamiento Verbal", "preguntas": 4, "puntajePorPregunta": 1.124150000, "puntajeTotal": 4.496600 },
+            { "nombre": "Comprensión Lectora", "preguntas": 5, "puntajePorPregunta": 1.100680000, "puntajeTotal": 5.503400 }
+          ],
+          "totalPreguntas": 18,
+          "puntajeTotal": 20.000000
+        },
+        {
+          "nombre": "Matemática",
+          "peso": "25 %",
+          "asignaturas": [
+            { "nombre": "Álgebra", "preguntas": 4, "puntajePorPregunta": 1.658337400, "puntajeTotal": 6.633350 },
+            { "nombre": "Aritmética", "preguntas": 4, "puntajePorPregunta": 1.658267400, "puntajeTotal": 6.633070 },
+            { "nombre": "Geometría", "preguntas": 4, "puntajePorPregunta": 1.658787450, "puntajeTotal": 6.635150 },
+            { "nombre": "Trigonometría", "preguntas": 3, "puntajePorPregunta": 1.699477000, "puntajeTotal": 5.098431 }
+          ],
+          "totalPreguntas": 15,
+          "puntajeTotal": 25.000000
+        },
+        {
+          "nombre": "Ciencias Sociales",
+          "peso": "10 %",
+          "asignaturas": [
+            { "nombre": "Historia", "preguntas": 4, "puntajePorPregunta": 1.289859000, "puntajeTotal": 5.159436 },
+            { "nombre": "Geografía", "preguntas": 4, "puntajePorPregunta": 1.210141000, "puntajeTotal": 4.840564 }
+          ],
+          "totalPreguntas": 8,
+          "puntajeTotal": 10.000000
+        },
+        {
+          "nombre": "Ciencia y Tecnología",
+          "peso": "25 %",
+          "asignaturas": [
+            { "nombre": "Química", "preguntas": 6, "puntajePorPregunta": 1.425411425, "puntajeTotal": 8.552469 },
+            { "nombre": "Biología", "preguntas": 5, "puntajePorPregunta": 1.154748700, "puntajeTotal": 5.773744 },
+            { "nombre": "Física", "preguntas": 7, "puntajePorPregunta": 1.524826950, "puntajeTotal": 10.673788 }
+          ],
+          "totalPreguntas": 18,
+          "puntajeTotal": 25.000000
+        },
+        {
+          "nombre": "Persona y Familia",
+          "peso": "8 %",
+          "asignaturas": [
+            { "nombre": "Filosofía", "preguntas": 3, "puntajePorPregunta": 0.798740000, "puntajeTotal": 2.396220 },
+            { "nombre": "Psicología", "preguntas": 4, "puntajePorPregunta": 0.801890000, "puntajeTotal": 3.207560 },
+            { "nombre": "Educación Cívica", "preguntas": 3, "puntajePorPregunta": 0.798740000, "puntajeTotal": 2.396220 }
+          ],
+          "totalPreguntas": 10,
+          "puntajeTotal": 8.000000
+        },
+        {
+          "nombre": "Comunicación",
+          "peso": "7 %",
+          "asignaturas": [
+            { "nombre": "Lenguaje", "preguntas": 4, "puntajePorPregunta": 1.021414000, "puntajeTotal": 4.085656 },
+            { "nombre": "Literatura", "preguntas": 3, "puntajePorPregunta": 0.971448000, "puntajeTotal": 2.914344 }
+          ],
+          "totalPreguntas": 7,
+          "puntajeTotal": 7.000000
+        },
+        {
+          "nombre": "Idioma Extranjero",
+          "peso": "5 %",
+          "asignaturas": [
+            { "nombre": "Lectura", "preguntas": 2, "puntajePorPregunta": 1.258700000, "puntajeTotal": 2.517400 },
+            { "nombre": "Gramática", "preguntas": 2, "puntajePorPregunta": 1.241300000, "puntajeTotal": 2.482600 }
+          ],
+          "totalPreguntas": 4,
+          "puntajeTotal": 5.000000
+        }
+      ],
+      "totalPreguntas": 80,
+      "puntajeMaximo": 100.000000
+    },
+    {
+      "id": "biomedicas",
+      "nombre": "Biomédicas",
+      "ejes": [
+        {
+          "nombre": "Aptitud Académica",
+          "peso": "20 %",
+          "asignaturas": [
+            { "nombre": "Razonamiento Lógico", "preguntas": 4, "puntajePorPregunta": 1.124150000, "puntajeTotal": 4.496600 },
+            { "nombre": "Razonamiento Matemático", "preguntas": 5, "puntajePorPregunta": 1.100680000, "puntajeTotal": 5.503400 },
+            { "nombre": "Razonamiento Verbal", "preguntas": 4, "puntajePorPregunta": 1.124150000, "puntajeTotal": 4.496600 },
+            { "nombre": "Comprensión Lectora", "preguntas": 5, "puntajePorPregunta": 1.100680000, "puntajeTotal": 5.503400 }
+          ],
+          "totalPreguntas": 18,
+          "puntajeTotal": 20.000000
+        },
+        {
+          "nombre": "Matemática",
+          "peso": "15 %",
+          "asignaturas": [
+            { "nombre": "Álgebra", "preguntas": 3, "puntajePorPregunta": 1.265447400, "puntajeTotal": 3.796342 },
+            { "nombre": "Aritmética", "preguntas": 3, "puntajePorPregunta": 1.265447400, "puntajeTotal": 3.796342 },
+            { "nombre": "Geometría", "preguntas": 3, "puntajePorPregunta": 1.265447400, "puntajeTotal": 3.796342 },
+            { "nombre": "Trigonometría", "preguntas": 3, "puntajePorPregunta": 1.203657800, "puntajeTotal": 3.610973 }
+          ],
+          "totalPreguntas": 12,
+          "puntajeTotal": 15.000000
+        },
+        {
+          "nombre": "Ciencias Sociales",
+          "peso": "10 %",
+          "asignaturas": [
+            { "nombre": "Historia", "preguntas": 5, "puntajePorPregunta": 1.123540000, "puntajeTotal": 5.617700 },
+            { "nombre": "Geografía", "preguntas": 4, "puntajePorPregunta": 1.095575000, "puntajeTotal": 4.382300 }
+          ],
+          "totalPreguntas": 9,
+          "puntajeTotal": 10.000000
+        },
+        {
+          "nombre": "Ciencia y Tecnología",
+          "peso": "35 %",
+          "asignaturas": [
+            { "nombre": "Química", "preguntas": 6, "puntajePorPregunta": 1.684740000, "puntajeTotal": 10.108440 },
+            { "nombre": "Biología", "preguntas": 9, "puntajePorPregunta": 1.945140000, "puntajeTotal": 17.506260 },
+            { "nombre": "Física", "preguntas": 5, "puntajePorPregunta": 1.477069000, "puntajeTotal": 7.385300 }
+          ],
+          "totalPreguntas": 20,
+          "puntajeTotal": 35.000000
+        },
+        {
+          "nombre": "Persona y Familia",
+          "peso": "8 %",
+          "asignaturas": [
+            { "nombre": "Filosofía", "preguntas": 3, "puntajePorPregunta": 0.798740000, "puntajeTotal": 2.396220 },
+            { "nombre": "Psicología", "preguntas": 4, "puntajePorPregunta": 0.801890000, "puntajeTotal": 3.207560 },
+            { "nombre": "Educación Cívica", "preguntas": 3, "puntajePorPregunta": 0.798740000, "puntajeTotal": 2.396220 }
+          ],
+          "totalPreguntas": 10,
+          "puntajeTotal": 8.000000
+        },
+        {
+          "nombre": "Comunicación",
+          "peso": "7 %",
+          "asignaturas": [
+            { "nombre": "Lenguaje", "preguntas": 4, "puntajePorPregunta": 1.021414000, "puntajeTotal": 4.085656 },
+            { "nombre": "Literatura", "preguntas": 3, "puntajePorPregunta": 0.971448000, "puntajeTotal": 2.914344 }
+          ],
+          "totalPreguntas": 7,
+          "puntajeTotal": 7.000000
+        },
+        {
+          "nombre": "Idioma Extranjero",
+          "peso": "5 %",
+          "asignaturas": [
+            { "nombre": "Lectura", "preguntas": 2, "puntajePorPregunta": 1.258700000, "puntajeTotal": 2.517400 },
+            { "nombre": "Gramática", "preguntas": 2, "puntajePorPregunta": 1.241300000, "puntajeTotal": 2.482600 }
+          ],
+          "totalPreguntas": 4,
+          "puntajeTotal": 5.000000
+        }
+      ],
+      "totalPreguntas": 80,
+      "puntajeMaximo": 100.000000
+    },
+    {
+      "id": "sociales",
+      "nombre": "Sociales",
+      "ejes": [
+        {
+          "nombre": "Aptitud Académica",
+          "peso": "20 %",
+          "asignaturas": [
+            { "nombre": "Razonamiento Lógico", "preguntas": 4, "puntajePorPregunta": 1.124150000, "puntajeTotal": 4.496600 },
+            { "nombre": "Razonamiento Matemático", "preguntas": 5, "puntajePorPregunta": 1.100680000, "puntajeTotal": 5.503400 },
+            { "nombre": "Razonamiento Verbal", "preguntas": 4, "puntajePorPregunta": 1.124150000, "puntajeTotal": 4.496600 },
+            { "nombre": "Comprensión Lectora", "preguntas": 5, "puntajePorPregunta": 1.100680000, "puntajeTotal": 5.503400 }
+          ],
+          "totalPreguntas": 18,
+          "puntajeTotal": 20.000000
+        },
+        {
+          "nombre": "Matemática",
+          "peso": "10 %",
+          "asignaturas": [
+            { "nombre": "Álgebra", "preguntas": 3, "puntajePorPregunta": 0.824574000, "puntajeTotal": 2.473722 },
+            { "nombre": "Aritmética", "preguntas": 3, "puntajePorPregunta": 0.824134300, "puntajeTotal": 2.472403 },
+            { "nombre": "Geometría", "preguntas": 3, "puntajePorPregunta": 0.825011534, "puntajeTotal": 2.475035 },
+            { "nombre": "Trigonometría", "preguntas": 3, "puntajePorPregunta": 0.859613500, "puntajeTotal": 2.578841 }
+          ],
+          "totalPreguntas": 12,
+          "puntajeTotal": 10.000000
+        },
+        {
+          "nombre": "Ciencias Sociales",
+          "peso": "23 %",
+          "asignaturas": [
+            { "nombre": "Historia", "preguntas": 8, "puntajePorPregunta": 1.774740000, "puntajeTotal": 14.197920 },
+            { "nombre": "Geografía", "preguntas": 5, "puntajePorPregunta": 1.760416000, "puntajeTotal": 8.802080 }
+          ],
+          "totalPreguntas": 13,
+          "puntajeTotal": 23.000000
+        },
+        {
+          "nombre": "Ciencia y Tecnología",
+          "peso": "10 %",
+          "asignaturas": [
+            { "nombre": "Química", "preguntas": 3, "puntajePorPregunta": 1.109300781, "puntajeTotal": 3.327902 },
+            { "nombre": "Biología", "preguntas": 3, "puntajePorPregunta": 1.146903383, "puntajeTotal": 3.440710 },
+            { "nombre": "Física", "preguntas": 3, "puntajePorPregunta": 1.077129189, "puntajeTotal": 3.231388 }
+          ],
+          "totalPreguntas": 9,
+          "puntajeTotal": 10.000000
+        },
+        {
+          "nombre": "Persona y Familia",
+          "peso": "10 %",
+          "asignaturas": [
+            { "nombre": "Filosofía", "preguntas": 3, "puntajePorPregunta": 0.887877000, "puntajeTotal": 2.663631 },
+            { "nombre": "Psicología", "preguntas": 5, "puntajePorPregunta": 0.934547600, "puntajeTotal": 4.672738 },
+            { "nombre": "Educación Cívica", "preguntas": 3, "puntajePorPregunta": 0.887877000, "puntajeTotal": 2.663631 }
+          ],
+          "totalPreguntas": 11,
+          "puntajeTotal": 10.000000
+        },
+        {
+          "nombre": "Comunicación",
+          "peso": "22 %",
+          "asignaturas": [
+            { "nombre": "Lenguaje", "preguntas": 8, "puntajePorPregunta": 1.701541000, "puntajeTotal": 13.612328 },
+            { "nombre": "Literatura", "preguntas": 5, "puntajePorPregunta": 1.677534400, "puntajeTotal": 8.387672 }
+          ],
+          "totalPreguntas": 13,
+          "puntajeTotal": 22.000000
+        },
+        {
+          "nombre": "Idioma Extranjero",
+          "peso": "5 %",
+          "asignaturas": [
+            { "nombre": "Lectura", "preguntas": 2, "puntajePorPregunta": 1.258700000, "puntajeTotal": 2.517400 },
+            { "nombre": "Gramática", "preguntas": 2, "puntajePorPregunta": 1.241300000, "puntajeTotal": 2.482600 }
+          ],
+          "totalPreguntas": 4,
+          "puntajeTotal": 5.000000
+        }
+      ],
+      "totalPreguntas": 80,
+      "puntajeMaximo": 100.000000
+    }
+  ]
+}

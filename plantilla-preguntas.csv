@@ -1,0 +1,3 @@
+id,eje,curso,tema,dificultad,enunciado,alt1,alt2,alt3,alt4,alt5,correcta,explicacion
+q101,"Aptitud Académica","Razonamiento Matemático","Series numéricas",facil,"¿Qué número continúa la serie? 3, 6, 12, 24, …","36","40","44","48","52",3,"Cada término es el doble del anterior."
+q102,"Matemática","Aritmética","Divisibilidad en ℕ",media,"¿Cuál es el MCD de 48 y 60?","6","8","12","24","4",2,"48 = 2^4·3 y 60 = 2^2·3·5; el MCD es 2^2·3 = 12."

@@ -1,0 +1,122 @@
+{
+  "simulacros": [
+    {
+      "id": "sim-ing-01",
+      "nombre": "Simulacro UNSA 2027 · Ingenierías 01 (80 preguntas)",
+      "descripcion": "Simulacro completo elaborado por la academia con la matriz del área de Ingenierías: 80 preguntas de los 7 ejes en el orden del examen, puntaje ponderado sobre 100 puntos y revisión con la explicación de cada clave.",
+      "duracionMinutos": 180,
+      "cantidadPreguntas": 80,
+      "filtro": {
+        "simulacro": "sim-ing-01"
+      },
+      "ordenFijo": true,
+      "ponderado": true,
+      "area": "Ingenierías"
+    },
+    {
+      "id": "sim-general",
+      "nombre": "Simulacro General UNSA 2027 (muestra)",
+      "descripcion": "Simulacro de muestra con preguntas del banco de datos de todos los ejes temáticos. Temporizador, navegación entre preguntas, calificación automática y revisión con explicación.",
+      "duracionMinutos": 20,
+      "cantidadPreguntas": 12,
+      "filtro": {}
+    },
+    {
+      "id": "sim-aptitud",
+      "nombre": "Simulacro — Aptitud Académica",
+      "descripcion": "Simulacro corto centrado en el eje de Aptitud Académica (Razonamiento Lógico, Matemático, Verbal y Comprensión Lectora).",
+      "duracionMinutos": 12,
+      "cantidadPreguntas": 8,
+      "filtro": {
+        "eje": "Aptitud Académica"
+      }
+    }
+  ],
+  "examenes": [
+    {
+      "id": "exam-001",
+      "universidad": "UNSA",
+      "anio": 2026,
+      "proceso": "Ordinario I Fase",
+      "area": "Ingenierías",
+      "curso": "Todas",
+      "titulo": "Examen Ordinario I Fase 2026 — Ingenierías (muestra)",
+      "enlace": "",
+      "solucionario": "",
+      "clave": "",
+      "estado": "enlace por configurar",
+      "nota": "Coloca el PDF en assets/docs y registra el enlace desde el panel. Publica solo documentos propios, autorizados o de distribución permitida."
+    },
+    {
+      "id": "exam-002",
+      "universidad": "UNSA",
+      "anio": 2026,
+      "proceso": "Ordinario II Fase",
+      "area": "Biomédicas",
+      "curso": "Todas",
+      "titulo": "Examen Ordinario II Fase 2026 — Biomédicas (muestra)",
+      "enlace": "",
+      "solucionario": "",
+      "clave": "",
+      "estado": "enlace por configurar",
+      "nota": "Coloca el PDF en assets/docs y registra el enlace desde el panel."
+    },
+    {
+      "id": "exam-003",
+      "universidad": "UNSA",
+      "anio": 2026,
+      "proceso": "Ordinario II Fase",
+      "area": "Sociales",
+      "curso": "Todas",
+      "titulo": "Examen Ordinario II Fase 2026 — Sociales (muestra)",
+      "enlace": "",
+      "solucionario": "",
+      "clave": "",
+      "estado": "enlace por configurar",
+      "nota": "Coloca el PDF en assets/docs y registra el enlace desde el panel."
+    },
+    {
+      "id": "exam-004",
+      "universidad": "UNSA",
+      "anio": 2025,
+      "proceso": "CEPRUNSA",
+      "area": "Ingenierías",
+      "curso": "Todas",
+      "titulo": "Examen CEPRUNSA 2025 — Ingenierías (muestra)",
+      "enlace": "",
+      "solucionario": "",
+      "clave": "",
+      "estado": "enlace por configurar",
+      "nota": "Coloca el PDF en assets/docs y registra el enlace desde el panel."
+    },
+    {
+      "id": "exam-005",
+      "universidad": "UNSA",
+      "anio": 2025,
+      "proceso": "Ciclo Quintos",
+      "area": "Biomédicas",
+      "curso": "Todas",
+      "titulo": "Examen Ciclo Quintos 2025 — Biomédicas (muestra)",
+      "enlace": "",
+      "solucionario": "",
+      "clave": "",
+      "estado": "enlace por configurar",
+      "nota": "Coloca el PDF en assets/docs y registra el enlace desde el panel."
+    },
+    {
+      "id": "exam-006",
+      "universidad": "UNSA",
+      "anio": 2025,
+      "proceso": "Ordinario I Fase",
+      "area": "Sociales",
+      "curso": "Todas",
+      "titulo": "Examen Ordinario I Fase 2025 — Sociales (muestra)",
+      "enlace": "",
+      "solucionario": "",
+      "clave": "",
+      "estado": "enlace por configurar",
+      "nota": "Coloca el PDF en assets/docs y registra el enlace desde el panel."
+    }
+  ],
+  "nota": "Repositorio editable desde el panel de administración. Registra solo exámenes propios, autorizados o de distribución permitida por la universidad."
+}

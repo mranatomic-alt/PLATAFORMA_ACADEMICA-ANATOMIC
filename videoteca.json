@@ -1,0 +1,69 @@
+{
+  "videos": [
+    {
+      "id": "video-001",
+      "titulo": "Reproductor de demostración",
+      "curso": "General",
+      "tema": "Demostración",
+      "docente": "Equipo ANATOMIC",
+      "proveedor": "YouTube",
+      "idVideo": "aqz-KE-bpKQ",
+      "descripcion": "Video público de demostración para verificar el reproductor incrustado. Reemplázalo con tus clases desde el panel de administración.",
+      "permiso": "publico",
+      "material": "",
+      "fechaRegistro": "2026-11-02"
+    },
+    {
+      "id": "video-002",
+      "titulo": "Clase 01 — Series numéricas",
+      "curso": "Razonamiento Matemático",
+      "tema": "Razonamiento numérico",
+      "docente": "Prof. Demo Anatómico",
+      "proveedor": "YouTube",
+      "idVideo": "",
+      "descripcion": "Reglas de formación en series aritméticas, figurativas y mixtas con ejercicios del examen de admisión. Configura el ID de YouTube desde el panel.",
+      "permiso": "estudiante",
+      "material": "assets/docs/plantilla-biblioteca.csv",
+      "fechaRegistro": "2026-11-03"
+    },
+    {
+      "id": "video-003",
+      "titulo": "Clase 02 — Proposiciones y conectores lógicos",
+      "curso": "Razonamiento Lógico",
+      "tema": "Conectores lógicos",
+      "docente": "Prof. Demo Anatómico",
+      "proveedor": "YouTube",
+      "idVideo": "",
+      "descripcion": "Identificación de proposiciones y análisis de negación, conjunción, disyunción y condicional. Configura el ID de YouTube desde el panel.",
+      "permiso": "estudiante",
+      "material": "",
+      "fechaRegistro": "2026-11-04"
+    },
+    {
+      "id": "video-004",
+      "titulo": "Clase 03 — Divisibilidad, MCD y MCM",
+      "curso": "Aritmética",
+      "tema": "Divisibilidad en ℕ",
+      "docente": "Prof. Demo Anatómico",
+      "proveedor": "YouTube",
+      "idVideo": "",
+      "descripcion": "Criterios de divisibilidad, números primos, descomposición canónica, MCD por Euclides y MCM con aplicaciones. Configura el ID desde el panel.",
+      "permiso": "estudiante",
+      "material": "",
+      "fechaRegistro": "2026-11-05"
+    },
+    {
+      "id": "video-005",
+      "titulo": "Clase 04 — La célula y su metabolismo",
+      "curso": "Biología",
+      "tema": "La célula como unidad de la vida",
+      "docente": "Prof. Demo Anatómico",
+      "proveedor": "YouTube",
+      "idVideo": "",
+      "descripcion": "Estructura celular, organelas, fotosíntesis y respiración celular con esquemas de repaso rápido. Configura el ID desde el panel.",
+      "permiso": "estudiante",
+      "material": "",
+      "fechaRegistro": "2026-11-06"
+    }
+  ]
+}

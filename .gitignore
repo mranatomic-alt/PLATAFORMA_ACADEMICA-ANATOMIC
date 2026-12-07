@@ -1,0 +1,13 @@
+# Archivos generados por el sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+*.log
+.env
+.env.*
+
+# Editores
+.vscode/
+.idea/
+*.swp

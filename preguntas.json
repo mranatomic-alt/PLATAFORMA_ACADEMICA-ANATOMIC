@@ -1,0 +1,2148 @@
+{
+  "preguntas": [
+    {
+      "id": "q001",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Matemático",
+      "tema": "Series numéricas",
+      "dificultad": "facil",
+      "enunciado": "¿Qué número continúa la serie?  3, 6, 12, 24, …",
+      "alternativas": [
+        "36",
+        "40",
+        "44",
+        "48",
+        "52"
+      ],
+      "correcta": 3,
+      "explicacion": "Cada término es el doble del anterior (razón 2): 3, 6, 12, 24 y el siguiente es 48."
+    },
+    {
+      "id": "q002",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Matemático",
+      "tema": "Magnitudes y proporcionalidad",
+      "dificultad": "facil",
+      "enunciado": "Si 3 lápices cuestan S/ 12 en total, ¿cuánto costarán 7 lápices del mismo tipo?",
+      "alternativas": [
+        "S/ 21",
+        "S/ 24",
+        "S/ 28",
+        "S/ 32",
+        "S/ 36"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada lápiz cuesta 12 ÷ 3 = S/ 4; entonces 7 lápices cuestan 7 × 4 = S/ 28."
+    },
+    {
+      "id": "q003",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Matemático",
+      "tema": "Porcentajes",
+      "dificultad": "media",
+      "enunciado": "Un artículo de S/ 200 sube su precio en 10 % y luego el nuevo precio baja en 10 %. ¿Cuál es el precio final?",
+      "alternativas": [
+        "S/ 200",
+        "S/ 198",
+        "S/ 196",
+        "S/ 202",
+        "S/ 190"
+      ],
+      "correcta": 1,
+      "explicacion": "200 × 1.10 = 220; luego 220 × 0.90 = 198. El porcentaje se aplica sobre montos distintos, por eso el resultado no vuelve a S/ 200."
+    },
+    {
+      "id": "q004",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Lógico",
+      "tema": "Conectores lógicos",
+      "dificultad": "facil",
+      "enunciado": "En la oración «Si llueve, entonces la calle se moja», el conector principal es de tipo…",
+      "alternativas": [
+        "conjunción",
+        "disyunción",
+        "condicional",
+        "negación",
+        "bicondicional"
+      ],
+      "correcta": 2,
+      "explicacion": "La estructura «si… entonces…» corresponde al conector condicional (→)."
+    },
+    {
+      "id": "q005",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Lógico",
+      "tema": "Silogismos",
+      "dificultad": "facil",
+      "enunciado": "Todas las ballenas son mamíferos. Todos los mamíferos respiran. Por lo tanto, …",
+      "alternativas": [
+        "Algunas ballenas no respiran.",
+        "Todas las ballenas respiran.",
+        "Ningún mamífero es ballena.",
+        "Algunos mamíferos son ballenas y no respiran.",
+        "No se puede concluir nada."
+      ],
+      "correcta": 1,
+      "explicacion": "Es un silogismo válido: si el conjunto de las ballenas está incluido en los mamíferos y todos los mamíferos respiran, entonces todas las ballenas respiran."
+    },
+    {
+      "id": "q006",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Verbal",
+      "tema": "Analogías verbales",
+      "dificultad": "facil",
+      "enunciado": "MÉDICO es a HOSPITAL como PROFESOR es a…",
+      "alternativas": [
+        "libro",
+        "escuela",
+        "alumno",
+        "tiza",
+        "cuaderno"
+      ],
+      "correcta": 1,
+      "explicacion": "La relación es 'profesional — lugar de trabajo': el médico trabaja en el hospital y el profesor en la escuela."
+    },
+    {
+      "id": "q007",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Verbal",
+      "tema": "Antonimia",
+      "dificultad": "media",
+      "enunciado": "Señale el antónimo de EFÍMERO.",
+      "alternativas": [
+        "fugaz",
+        "pasajero",
+        "eterno",
+        "breve",
+        "transitorio"
+      ],
+      "correcta": 2,
+      "explicacion": "Efímero significa 'de corta duración'; su contrario es 'eterno'. Las demás alternativas son sinónimos."
+    },
+    {
+      "id": "q008",
+      "eje": "Aptitud Académica",
+      "curso": "Comprensión Lectora",
+      "tema": "Idea principal",
+      "dificultad": "media",
+      "enunciado": "Lea el texto: «El reciclaje permite convertir residuos en nuevos productos. Con ello se reduce la cantidad de desechos que llega a los rellenos sanitarios y se aprovechan materiales como papel, vidrio y plástico. Sin embargo, su éxito depende de que las personas separen correctamente sus residuos desde casa». ¿Cuál es la idea principal del texto?",
+      "alternativas": [
+        "Los rellenos sanitarios son la mejor forma de tratar los residuos.",
+        "El reciclaje reduce desechos y aprovecha materiales, pero exige una separación correcta en casa.",
+        "El papel, el vidrio y el plástico son los únicos materiales reciclables.",
+        "Las personas no se interesan por el reciclaje.",
+        "El reciclaje convierte residuos en rellenos sanitarios."
+      ],
+      "correcta": 1,
+      "explicacion": "El texto presenta el beneficio del reciclaje y una condición para que funcione; la alternativa B resume ambos aspectos, mientras que las demás son parciales o tergiversan la información."
+    },
+    {
+      "id": "q009",
+      "eje": "Matemática",
+      "curso": "Aritmética",
+      "tema": "Divisibilidad en ℕ",
+      "dificultad": "facil",
+      "enunciado": "¿Cuál es el mínimo común múltiplo (MCM) de 12 y 18?",
+      "alternativas": [
+        "6",
+        "12",
+        "36",
+        "72",
+        "216"
+      ],
+      "correcta": 2,
+      "explicacion": "12 = 2²·3 y 18 = 2·3². El MCM toma todos los factores con el mayor exponente: 2²·3² = 36."
+    },
+    {
+      "id": "q010",
+      "eje": "Matemática",
+      "curso": "Aritmética",
+      "tema": "Magnitudes y proporcionalidad",
+      "dificultad": "media",
+      "enunciado": "Un obrero construye una pared en 6 días trabajando 8 horas diarias. ¿En cuántos días la hará si trabaja 12 horas diarias?",
+      "alternativas": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "9"
+      ],
+      "correcta": 1,
+      "explicacion": "La obra requiere 6 × 8 = 48 horas. Si trabaja 12 horas diarias: 48 ÷ 12 = 4 días (magnitudes inversamente proporcionales)."
+    },
+    {
+      "id": "q011",
+      "eje": "Matemática",
+      "curso": "Álgebra",
+      "tema": "Productos notables",
+      "dificultad": "facil",
+      "enunciado": "Desarrolle (x + 3)².",
+      "alternativas": [
+        "x² + 9",
+        "x² + 3x + 9",
+        "x² + 6x + 9",
+        "x² − 6x + 9",
+        "x² + 6x + 6"
+      ],
+      "correcta": 2,
+      "explicacion": "(a + b)² = a² + 2ab + b²; entonces (x + 3)² = x² + 2·x·3 + 9 = x² + 6x + 9."
+    },
+    {
+      "id": "q012",
+      "eje": "Matemática",
+      "curso": "Álgebra",
+      "tema": "Ecuaciones de primer grado",
+      "dificultad": "facil",
+      "enunciado": "Si 2x + 5 = 17, entonces x es igual a…",
+      "alternativas": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correcta": 2,
+      "explicacion": "2x = 17 − 5 = 12; por lo tanto x = 6."
+    },
+    {
+      "id": "q013",
+      "eje": "Matemática",
+      "curso": "Geometría",
+      "tema": "Teorema de Pitágoras",
+      "dificultad": "facil",
+      "enunciado": "En un triángulo rectángulo los catetos miden 3 cm y 4 cm. ¿Cuánto mide la hipotenusa?",
+      "alternativas": [
+        "5 cm",
+        "6 cm",
+        "7 cm",
+        "12 cm",
+        "25 cm"
+      ],
+      "correcta": 0,
+      "explicacion": "h² = 3² + 4² = 9 + 16 = 25, entonces h = 5 cm (terna pitagórica 3–4–5)."
+    },
+    {
+      "id": "q014",
+      "eje": "Matemática",
+      "curso": "Geometría",
+      "tema": "Perímetros y áreas",
+      "dificultad": "facil",
+      "enunciado": "¿Cuál es el área de un triángulo cuya base mide 10 cm y su altura 6 cm?",
+      "alternativas": [
+        "16 cm²",
+        "15 cm²",
+        "30 cm²",
+        "60 cm²",
+        "40 cm²"
+      ],
+      "correcta": 2,
+      "explicacion": "A = (base × altura) / 2 = (10 × 6) / 2 = 30 cm²."
+    },
+    {
+      "id": "q015",
+      "eje": "Matemática",
+      "curso": "Trigonometría",
+      "tema": "Ángulos notables",
+      "dificultad": "facil",
+      "enunciado": "El valor de sen 30° es…",
+      "alternativas": [
+        "0",
+        "1/2",
+        "√3/2",
+        "1",
+        "√2/2"
+      ],
+      "correcta": 1,
+      "explicacion": "sen 30° = 1/2 es un valor notable que se deduce del triángulo equilátero dividido por su altura."
+    },
+    {
+      "id": "q016",
+      "eje": "Ciencias Sociales",
+      "curso": "Historia",
+      "tema": "La Edad Contemporánea",
+      "dificultad": "facil",
+      "enunciado": "La Revolución Francesa de 1789 proclamó principalmente…",
+      "alternativas": [
+        "la restauración del absolutismo.",
+        "los principios de libertad, igualdad y fraternidad.",
+        "la creación del feudalismo.",
+        "el fin del comercio colonial.",
+        "la unificación de Alemania e Italia."
+      ],
+      "correcta": 1,
+      "explicacion": "El lema de la Revolución Francesa fue «libertad, igualdad y fraternidad», y marcó el fin del Antiguo Régimen."
+    },
+    {
+      "id": "q017",
+      "eje": "Ciencias Sociales",
+      "curso": "Historia",
+      "tema": "El Perú prehispánico",
+      "dificultad": "media",
+      "enunciado": "La cultura Paracas se desarrolló principalmente en el departamento de…",
+      "alternativas": [
+        "Ica",
+        "Lima",
+        "Cusco",
+        "La Libertad",
+        "Ancash"
+      ],
+      "correcta": 0,
+      "explicacion": "Paracas floreció en la costa sur del Perú, en la actual región de Ica (península de Paracas), destacando por sus textiles y trepanaciones craneanas."
+    },
+    {
+      "id": "q018",
+      "eje": "Ciencias Sociales",
+      "curso": "Geografía",
+      "tema": "Regiones naturales del Perú",
+      "dificultad": "media",
+      "enunciado": "La división de las ocho regiones naturales del Perú fue propuesta por…",
+      "alternativas": [
+        "Alexander von Humboldt",
+        "Javier Pulgar Vidal",
+        "Antonio Raimondi",
+        "Josué Grosso",
+        "Carlos Peñaherrera"
+      ],
+      "correcta": 1,
+      "explicacion": "Javier Pulgar Vidal propuso en 1938 las ocho regiones naturales: Chala, Yunga, Quechua, Suni, Puna, Janca, Rupa-Rupa y Omagua."
+    },
+    {
+      "id": "q019",
+      "eje": "Ciencias Sociales",
+      "curso": "Geografía",
+      "tema": "Hidrografía",
+      "dificultad": "facil",
+      "enunciado": "La corriente peruana o de Humboldt que recorre nuestro litoral es de tipo…",
+      "alternativas": [
+        "cálida",
+        "fría",
+        "mixta",
+        "profunda ecuatorial",
+        "estacional"
+      ],
+      "correcta": 1,
+      "explicacion": "La corriente de Humboldt es fría: proviene del sur, genera afloramiento de nutrientes y define el clima árido de la costa peruana."
+    },
+    {
+      "id": "q020",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Química",
+      "tema": "Número de oxidación",
+      "dificultad": "media",
+      "enunciado": "¿Cuál es el número de oxidación del azufre en el H2SO4?",
+      "alternativas": [
+        "+2",
+        "+4",
+        "+6",
+        "−2",
+        "0"
+      ],
+      "correcta": 2,
+      "explicacion": "H aporta +1 × 2 = +2 y O aporta −2 × 4 = −8; la suma debe ser 0, por lo tanto S = +6."
+    },
+    {
+      "id": "q021",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "MRU",
+      "dificultad": "facil",
+      "enunciado": "Un móvil viaja a velocidad constante de 20 m/s durante 30 s. ¿Qué distancia recorre?",
+      "alternativas": [
+        "50 m",
+        "600 m",
+        "6 m",
+        "0.6 m",
+        "150 m"
+      ],
+      "correcta": 1,
+      "explicacion": "d = v × t = 20 m/s × 30 s = 600 m."
+    },
+    {
+      "id": "q022",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "Unidades del SI",
+      "dificultad": "facil",
+      "enunciado": "En el Sistema Internacional, la unidad de fuerza es…",
+      "alternativas": [
+        "el joule",
+        "el newton",
+        "el pascal",
+        "el watt",
+        "el kilogramo"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuerza se mide en newtons (N): 1 N = 1 kg·m/s²."
+    },
+    {
+      "id": "q023",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Biología",
+      "tema": "Metabolismo celular",
+      "dificultad": "facil",
+      "enunciado": "La fotosíntesis, que transforma energía luminosa en química, ocurre principalmente en…",
+      "alternativas": [
+        "las mitocondrias",
+        "los ribosomas",
+        "los cloroplastos",
+        "los lisosomas",
+        "el nucléolo"
+      ],
+      "correcta": 2,
+      "explicacion": "Los cloroplastos contienen clorofila y son el sitio de la fotosíntesis (fase luminosa y ciclo de Calvin)."
+    },
+    {
+      "id": "q024",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Biología",
+      "tema": "Genética",
+      "dificultad": "facil",
+      "enunciado": "Gregor Mendel formuló las leyes de la herencia trabajando experimentalmente con…",
+      "alternativas": [
+        "guisantes (Pisum sativum)",
+        "ratas blancas",
+        "maíz",
+        "moscas de la fruta",
+        "bacterias"
+      ],
+      "correcta": 0,
+      "explicacion": "Mendel trabajó con la planta del guisante (Pisum sativum) en el monasterio de Brno, hacia 1865."
+    },
+    {
+      "id": "q025",
+      "eje": "Persona y Familia",
+      "curso": "Psicología",
+      "tema": "Motivación",
+      "dificultad": "facil",
+      "enunciado": "La jerarquía de las necesidades humanas (pirámide) fue propuesta por…",
+      "alternativas": [
+        "Sigmund Freud",
+        "Abraham Maslow",
+        "Jean Piaget",
+        "B. F. Skinner",
+        "Carl Rogers"
+      ],
+      "correcta": 1,
+      "explicacion": "Abraham Maslow propuso la pirámide: fisiológicas, seguridad, pertenencia, estima y autorrealización."
+    },
+    {
+      "id": "q026",
+      "eje": "Persona y Familia",
+      "curso": "Filosofía",
+      "tema": "Filosofía moderna",
+      "dificultad": "facil",
+      "enunciado": "«Pienso, luego existo» es una frase de…",
+      "alternativas": [
+        "René Descartes",
+        "Immanuel Kant",
+        "Aristóteles",
+        "Sócrates",
+        "Friedrich Nietzsche"
+      ],
+      "correcta": 0,
+      "explicacion": "El «cogito, ergo sum» fue formulado por René Descartes en el Discurso del método (1637), punto de partida del racionalismo moderno."
+    },
+    {
+      "id": "q027",
+      "eje": "Persona y Familia",
+      "curso": "Cívica",
+      "tema": "Constitución",
+      "dificultad": "facil",
+      "enunciado": "La Constitución Política del Perú actualmente vigente fue aprobada en el año…",
+      "alternativas": [
+        "1979",
+        "1993",
+        "1821",
+        "1856",
+        "1920"
+      ],
+      "correcta": 1,
+      "explicacion": "La Constitución vigente fue aprobada en 1993 mediante referéndum; la anterior fue la de 1979."
+    },
+    {
+      "id": "q028",
+      "eje": "Comunicación",
+      "curso": "Lenguaje",
+      "tema": "Acentuación",
+      "dificultad": "media",
+      "enunciado": "¿Cuál de las siguientes palabras es esdrújula?",
+      "alternativas": [
+        "camión",
+        "árbol",
+        "teléfono",
+        "mesa",
+        "ratón"
+      ],
+      "correcta": 2,
+      "explicacion": "Teléfono lleva la sílaba tónica en la antepenúltima sílaba (te-LÉ-fo-no); las demás son agudas u llanas."
+    },
+    {
+      "id": "q029",
+      "eje": "Comunicación",
+      "curso": "Literatura",
+      "tema": "Literatura hispanoamericana",
+      "dificultad": "facil",
+      "enunciado": "Cien años de soledad, máxima obra del realismo mágico, fue escrita por…",
+      "alternativas": [
+        "Jorge Luis Borges",
+        "Alejo Carpentier",
+        "Gabriel García Márquez",
+        "Pablo Neruda",
+        "Rubén Darío"
+      ],
+      "correcta": 2,
+      "explicacion": "Gabriel García Márquez publicó Cien años de soledad en 1967 y obtuvo el Nobel de Literatura en 1982."
+    },
+    {
+      "id": "q030",
+      "eje": "Comunicación",
+      "curso": "Literatura",
+      "tema": "Literatura peruana",
+      "dificultad": "facil",
+      "enunciado": "Las Tradiciones peruanas fueron escritas por…",
+      "alternativas": [
+        "Ricardo Palma",
+        "Manuel González Prada",
+        "Abraham Valdelomar",
+        "Ciro Alegría",
+        "José María Arguedas"
+      ],
+      "correcta": 0,
+      "explicacion": "Ricardo Palma recopiló relatos de la época colonial y republicana en sus Tradiciones peruanas."
+    },
+    {
+      "id": "q031",
+      "eje": "Idioma Extranjero",
+      "curso": "Lectura",
+      "tema": "Comprensión de textos escritos",
+      "dificultad": "facil",
+      "enunciado": "Read the text: «Mary gets up at seven o'clock every day. She has breakfast and then she goes to school by bus.» What time does Mary get up?",
+      "alternativas": [
+        "At six o'clock.",
+        "At seven o'clock.",
+        "At eight o'clock.",
+        "After school.",
+        "On Sunday."
+      ],
+      "correcta": 1,
+      "explicacion": "El texto dice literalmente 'gets up at seven o'clock'; la respuesta es información explícita."
+    },
+    {
+      "id": "q032",
+      "eje": "Idioma Extranjero",
+      "curso": "Gramática",
+      "tema": "Present Simple",
+      "dificultad": "facil",
+      "enunciado": "Choose the correct option: «She ___ to school every day.»",
+      "alternativas": [
+        "go",
+        "goes",
+        "going",
+        "gone",
+        "went"
+      ],
+      "correcta": 1,
+      "explicacion": "En Present Simple, la tercera persona del singular (she) añade -s: goes."
+    },
+    {
+      "id": "ing01-p01",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Lógico",
+      "tema": "Conectores lógicos y formalización (tablas de verdad)",
+      "dificultad": "media",
+      "enunciado": "Se sabe que la proposición (p ∧ ~q) → r es falsa y que la proposición (r ∨ s) ↔ q es verdadera. Determine los valores de verdad de p, q, r y s, en ese orden.",
+      "alternativas": [
+        "VFFF",
+        "VFFV",
+        "VVFF",
+        "FFFF",
+        "VFVF"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. Un condicional es falso solo si el antecedente es V y el consecuente F: p = V, q = F, r = F. Con q = F, el bicondicional exige r ∨ s = F, luego s = F. Quien marca VFFV trata el bicondicional como condicional y deja s libre.",
+      "valor": 1.12415,
+      "simulacro": "sim-ing-01",
+      "orden": 1
+    },
+    {
+      "id": "ing01-p02",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Lógico",
+      "tema": "Silogismos categóricos: modo, figura y reglas",
+      "dificultad": "media",
+      "enunciado": "Premisas: «Ningún metal es aislante» y «Algunos conductores son metales». Señale la conclusión que se deriva válidamente de ambas premisas.",
+      "alternativas": [
+        "Ningún conductor es aislante.",
+        "Algunos conductores no son aislantes.",
+        "Algunos aislantes no son conductores.",
+        "Algunos conductores son aislantes.",
+        "Todo aislante es no metal."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. Es un silogismo EIO (modo Ferio): de una universal negativa y una particular afirmativa se concluye una particular negativa. «Ningún conductor es aislante» comete ilícito menor (distribuye «conductores», que en la premisa no está distribuido); la alternativa E se obtiene de una sola premisa.",
+      "valor": 1.12415,
+      "simulacro": "sim-ing-01",
+      "orden": 2
+    },
+    {
+      "id": "ing01-p03",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Lógico",
+      "tema": "Relaciones lógicas entre proposiciones (contradicción, equivalencia, De Morgan)",
+      "dificultad": "media",
+      "enunciado": "Uno de tres estudiantes rompió una ventana. Ana: «Fue Beto». Beto: «Ana miente». Carla: «Yo no fui». Si solo uno de ellos dice la verdad, señale quién rompió la ventana y quién dice la verdad, en ese orden.",
+      "alternativas": [
+        "Beto; Ana",
+        "Ana; Beto",
+        "Beto; Carla",
+        "Carla; Ana",
+        "Carla; Beto"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. Las afirmaciones de Ana y Beto son contradictorias: una es verdadera y la otra falsa. Como solo hay una verdad, Carla miente y ella rompió la ventana; Ana miente y Beto dice la verdad. Elegir «Beto; Ana» ignora la falsedad obligada de Carla.",
+      "valor": 1.12415,
+      "simulacro": "sim-ing-01",
+      "orden": 3
+    },
+    {
+      "id": "ing01-p04",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Lógico",
+      "tema": "Inferencias lógicas: inmediata y mediata; deducción, inducción y abducción",
+      "dificultad": "media",
+      "enunciado": "Seis personas llegaron a una reunión, una tras otra. Pedro llegó antes que Rosa; Rosa, antes que Tito; Vilma llegó inmediatamente después de Rosa; Úrsula, después de Tito, y Quique, después de Úrsula. ¿Quién llegó en cuarto lugar?",
+      "alternativas": [
+        "Rosa",
+        "Vilma",
+        "Tito",
+        "Úrsula",
+        "Quique"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. Por inferencia mediata el orden es Pedro, Rosa, Vilma, Tito, Úrsula, Quique. Quien omite el «inmediatamente» puede ubicar a Vilma después de Tito y elegirla.",
+      "valor": 1.12415,
+      "simulacro": "sim-ing-01",
+      "orden": 4
+    },
+    {
+      "id": "ing01-p05",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Matemático",
+      "tema": "Planteo de ecuaciones",
+      "dificultad": "media",
+      "enunciado": "Se compran entradas generales a S/ 12 y preferenciales a S/ 20, y se gasta exactamente S/ 200. Si se compra al menos una entrada de cada tipo, ¿cuál es el máximo número de entradas que se puede adquirir?",
+      "alternativas": [
+        "12",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. 12x + 20y = 200 → 3x + 5y = 50. Con y ≥ 1 y x ≥ 1: (15; 1), (10; 4), (5; 7). El máximo x + y es 16. Quien divide 200 entre 12 y redondea hacia arriba obtiene 17, que no cumple la igualdad.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 5
+    },
+    {
+      "id": "ing01-p06",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Matemático",
+      "tema": "Tanto por ciento: descuentos y aumentos sucesivos",
+      "dificultad": "media",
+      "enunciado": "Un artículo se rebaja primero 20 % y luego 25 % sobre el nuevo precio. ¿En qué porcentaje debe aumentarse el precio final para volver al precio original?",
+      "alternativas": [
+        "40 %",
+        "45 %",
+        "66 2/3 %",
+        "75 %",
+        "80 %"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. Precio final: 0,80 × 0,75 = 0,60 del original. Para volver a 1 se multiplica por 1/0,60 = 5/3, es decir, un aumento de 66 2/3 %. El 40 % es el descuento único equivalente, no el aumento necesario; 45 % suma los descuentos.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 6
+    },
+    {
+      "id": "ing01-p07",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Matemático",
+      "tema": "Magnitudes proporcionales y regla de tres",
+      "dificultad": "media",
+      "enunciado": "Quince obreros, trabajando 8 h diarias, terminan una obra en 12 días. ¿En cuántos días terminarán la misma obra 10 obreros que trabajen 9 h diarias?",
+      "alternativas": [
+        "9",
+        "12",
+        "14",
+        "15",
+        "16"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. Obreros y horas son inversamente proporcionales a los días: d = 12 × (15/10) × (8/9) = 16. Quien toma las relaciones como directas obtiene 9.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 7
+    },
+    {
+      "id": "ing01-p08",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Matemático",
+      "tema": "Análisis combinatorio: permutaciones y combinaciones",
+      "dificultad": "media",
+      "enunciado": "Señale la afirmación incorrecta.",
+      "alternativas": [
+        "Cinco libros distintos pueden ordenarse en un estante de 120 maneras.",
+        "Seis personas pueden ubicarse alrededor de una mesa circular de 720 maneras.",
+        "Con 7 alumnos se pueden formar 35 comisiones distintas de 3 integrantes.",
+        "Con los dígitos 1, 2, 3 y 4, sin repetir, se forman 24 numerales de cuatro cifras.",
+        "Las letras de la palabra AMAR admiten 12 ordenamientos distintos."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. En la permutación circular se fija un elemento: (6 − 1)! = 120, no 6! = 720. Las demás son correctas: 5! = 120, C(7; 3) = 35, 4! = 24 y 4!/2! = 12.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 8
+    },
+    {
+      "id": "ing01-p09",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Matemático",
+      "tema": "Probabilidad simple y condicional",
+      "dificultad": "media",
+      "enunciado": "Se lanzan dos dados normales. Sean P₁ la probabilidad de que la suma sea 7, P₂ la probabilidad de que la suma sea 8 y P₃ la probabilidad de obtener al menos un seis. ¿Qué relación se cumple?",
+      "alternativas": [
+        "P₃ > P₁ > P₂",
+        "P₁ > P₃ > P₂",
+        "P₁ = P₂ < P₃",
+        "P₃ > P₂ > P₁",
+        "P₁ > P₂ > P₃"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. P₁ = 6/36, P₂ = 5/36 y P₃ = 1 − 25/36 = 11/36. La alternativa C supone que las sumas 7 y 8 son igual de probables, pero la suma 8 tiene un caso menos (no admite el 1 en ningún dado).",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 9
+    },
+    {
+      "id": "ing01-p10",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Verbal",
+      "tema": "Sinonimia y antonimia contextual",
+      "dificultad": "media",
+      "enunciado": "«El informe técnico soslayó los riesgos estructurales de la obra». El sinónimo contextual de SOSLAYÓ es",
+      "alternativas": [
+        "eludió",
+        "atenuó",
+        "objetó",
+        "ponderó",
+        "detalló"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. Soslayar es esquivar una dificultad o evitar tratarla. «Atenuó» es el distractor más cercano, pero supone que los riesgos sí se trataron, solo que minimizándolos.",
+      "valor": 1.12415,
+      "simulacro": "sim-ing-01",
+      "orden": 10
+    },
+    {
+      "id": "ing01-p11",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Verbal",
+      "tema": "Enunciados incompletos y conectores lógicos",
+      "dificultad": "media",
+      "enunciado": "La reforma redujo el número de trámites; ______, los plazos de atención no mejoraron, ______ el personal no recibió capacitación. Señale los conectores que completan el enunciado.",
+      "alternativas": [
+        "por ende – aunque",
+        "además – si bien",
+        "es decir – porque",
+        "sin embargo – puesto que",
+        "en cambio – por lo tanto"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. Entre la reducción de trámites y la falta de mejora hay contraste (sin embargo); la falta de capacitación es la causa (puesto que). «En cambio – por lo tanto» acierta el contraste pero convierte la causa en consecuencia.",
+      "valor": 1.12415,
+      "simulacro": "sim-ing-01",
+      "orden": 11
+    },
+    {
+      "id": "ing01-p12",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Verbal",
+      "tema": "Analogías verbales",
+      "dificultad": "media",
+      "enunciado": "ESCALPELO : CIRUJANO ::",
+      "alternativas": [
+        "pincel : lienzo",
+        "buril : grabador",
+        "balanza : peso",
+        "aguja : hilo",
+        "tiza : pizarra"
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. Relación instrumento – agente que lo emplea en su oficio. «Pincel : lienzo» es instrumento – superficie sobre la que se trabaja.",
+      "valor": 1.12415,
+      "simulacro": "sim-ing-01",
+      "orden": 12
+    },
+    {
+      "id": "ing01-p13",
+      "eje": "Aptitud Académica",
+      "curso": "Razonamiento Verbal",
+      "tema": "Reordenamiento textual (plan de redacción)",
+      "dificultad": "media",
+      "enunciado": "EL CEMENTO PORTLAND\nI. El nombre que eligió Aspdin alude a su parecido con la piedra de la isla de Portland.\nII. El inglés Joseph Aspdin lo patentó en 1824.\nIII. Hoy es el aglomerante más empleado en la construcción.\nIV. Desde entonces, su fabricación consiste en calcinar caliza y arcilla hasta obtener clínker.\nV. El cemento Portland es un conglomerante hidráulico que fragua al mezclarse con agua.",
+      "alternativas": [
+        "V – IV – II – I – III",
+        "II – I – V – IV – III",
+        "V – II – I – IV – III",
+        "V – II – IV – I – III",
+        "II – V – I – IV – III"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. Definición (V), patente (II), nombre que eligió Aspdin (I, que necesita a II como antecedente), «desde entonces» la fabricación (IV) y situación actual (III). Colocar IV antes de II deja sin referente el «desde entonces».",
+      "valor": 1.12415,
+      "simulacro": "sim-ing-01",
+      "orden": 13
+    },
+    {
+      "id": "ing01-p14",
+      "eje": "Aptitud Académica",
+      "curso": "Comprensión Lectora",
+      "tema": "Comprensión global (idea central)",
+      "dificultad": "media",
+      "enunciado": "Texto 1\nEn las ciudades grandes, la temperatura del aire suele ser entre uno y tres grados más alta que en las zonas rurales cercanas, y por la noche la diferencia puede llegar a siete grados. Este fenómeno, llamado isla de calor urbana, no tiene una sola causa. El asfalto y el concreto absorben la radiación solar durante el día y la liberan lentamente después del atardecer; los edificios altos dificultan la circulación del viento, y los motores y equipos de aire acondicionado añaden calor directamente al ambiente. La escasez de vegetación agrava el problema, pues los árboles enfrían el entorno al evaporar agua por sus hojas. Por ello, los urbanistas proponen techos claros, más áreas verdes y pavimentos permeables. Ninguna de estas medidas basta por sí sola, pero combinadas pueden reducir de manera apreciable el calor nocturno, que es el que más afecta la salud de los ancianos.\n\n¿Cuál es la idea central del texto?",
+      "alternativas": [
+        "La isla de calor urbana resulta de varios factores propios de la ciudad y puede atenuarse con medidas combinadas.",
+        "El asfalto y el concreto son la causa principal del aumento de la temperatura en las ciudades.",
+        "Los techos claros constituyen la solución más eficaz contra el calor urbano.",
+        "El calor nocturno de las ciudades afecta sobre todo la salud de los ancianos.",
+        "Las ciudades deberían reemplazar sus edificios altos por áreas verdes."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. El texto explica un fenómeno con causas múltiples y propone medidas que solo funcionan combinadas. La alternativa B toma una causa como principal, cuando el autor afirma que no hay una sola.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 14
+    },
+    {
+      "id": "ing01-p15",
+      "eje": "Aptitud Académica",
+      "curso": "Comprensión Lectora",
+      "tema": "Comprensión literal",
+      "dificultad": "media",
+      "enunciado": "Texto 1\nEn las ciudades grandes, la temperatura del aire suele ser entre uno y tres grados más alta que en las zonas rurales cercanas, y por la noche la diferencia puede llegar a siete grados. Este fenómeno, llamado isla de calor urbana, no tiene una sola causa. El asfalto y el concreto absorben la radiación solar durante el día y la liberan lentamente después del atardecer; los edificios altos dificultan la circulación del viento, y los motores y equipos de aire acondicionado añaden calor directamente al ambiente. La escasez de vegetación agrava el problema, pues los árboles enfrían el entorno al evaporar agua por sus hojas. Por ello, los urbanistas proponen techos claros, más áreas verdes y pavimentos permeables. Ninguna de estas medidas basta por sí sola, pero combinadas pueden reducir de manera apreciable el calor nocturno, que es el que más afecta la salud de los ancianos.\n\nSegún el texto, la vegetación contribuye a enfriar el entorno porque",
+      "alternativas": [
+        "proyecta sombra sobre los pavimentos.",
+        "evapora agua a través de sus hojas.",
+        "absorbe la radiación que libera el asfalto.",
+        "favorece la circulación del viento.",
+        "reduce el uso de aire acondicionado."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. Lo dice el texto: «los árboles enfrían el entorno al evaporar agua por sus hojas». La sombra es una idea razonable, pero el texto no la menciona.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 15
+    },
+    {
+      "id": "ing01-p16",
+      "eje": "Aptitud Académica",
+      "curso": "Comprensión Lectora",
+      "tema": "Comprensión inferencial",
+      "dificultad": "media",
+      "enunciado": "Texto 2\nMucho antes de que existieran los congeladores, los pueblos altoandinos ya conservaban alimentos durante años. El chuño se obtiene exponiendo papas a las heladas nocturnas de la puna y al sol intenso del día durante varias jornadas. El hielo rompe las paredes celulares; luego, al pisar los tubérculos, se expulsa el agua que queda. El resultado es un producto liviano, que puede almacenarse sin refrigeración y transportarse con facilidad por caminos de altura. La industria llama liofilización a un proceso semejante: congelar un alimento y retirarle el agua sin que esta pase por estado líquido, aunque para ello emplea cámaras de vacío. La diferencia de medios no debería ocultar la coincidencia de principios. Quienes inventaron el chuño no conocían la física de los cambios de estado, pero observaron con paciencia su entorno y convirtieron un clima extremo, que para otros era solo un obstáculo, en un recurso.\n\nDel texto se infiere que",
+      "alternativas": [
+        "el chuño es nutricionalmente superior a la papa fresca.",
+        "la liofilización industrial se copió del método andino.",
+        "la elaboración tradicional del chuño depende de condiciones climáticas que no se dan en cualquier lugar.",
+        "los pueblos altoandinos dominaban la física de los cambios de estado.",
+        "el pisado de las papas busca principalmente reducir su tamaño."
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. El proceso exige heladas nocturnas y sol intenso de la puna, de modo que no es reproducible en cualquier clima. La alternativa B extrapola: el texto habla de coincidencia de principios, no de copia.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 16
+    },
+    {
+      "id": "ing01-p17",
+      "eje": "Aptitud Académica",
+      "curso": "Comprensión Lectora",
+      "tema": "Intención y propósito del texto",
+      "dificultad": "media",
+      "enunciado": "Texto 2\nMucho antes de que existieran los congeladores, los pueblos altoandinos ya conservaban alimentos durante años. El chuño se obtiene exponiendo papas a las heladas nocturnas de la puna y al sol intenso del día durante varias jornadas. El hielo rompe las paredes celulares; luego, al pisar los tubérculos, se expulsa el agua que queda. El resultado es un producto liviano, que puede almacenarse sin refrigeración y transportarse con facilidad por caminos de altura. La industria llama liofilización a un proceso semejante: congelar un alimento y retirarle el agua sin que esta pase por estado líquido, aunque para ello emplea cámaras de vacío. La diferencia de medios no debería ocultar la coincidencia de principios. Quienes inventaron el chuño no conocían la física de los cambios de estado, pero observaron con paciencia su entorno y convirtieron un clima extremo, que para otros era solo un obstáculo, en un recurso.\n\nEl propósito principal del autor es",
+      "alternativas": [
+        "describir las etapas de la liofilización industrial.",
+        "demostrar que la técnica andina es más eficiente que la industrial.",
+        "explicar por qué el chuño puede almacenarse sin refrigeración.",
+        "criticar el desconocimiento científico de los pueblos andinos.",
+        "destacar que un saber tradicional andino coincide en sus principios con una técnica moderna."
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. El cierre del texto revela la intención: valorar la coincidencia de principios entre el chuño y la liofilización. La alternativa C es un dato verdadero del texto, pero no su finalidad.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 17
+    },
+    {
+      "id": "ing01-p18",
+      "eje": "Aptitud Académica",
+      "curso": "Comprensión Lectora",
+      "tema": "Evaluación de la información (compatibilidad e incompatibilidad)",
+      "dificultad": "media",
+      "enunciado": "Texto 3\nDurante años se pensó que dormir era un estado pasivo en el que el cerebro simplemente descansaba. Los registros de actividad eléctrica mostraron lo contrario: mientras dormimos, ciertas regiones cerebrales reproducen patrones de actividad registrados durante el aprendizaje del día. Este «repaso» nocturno parece fortalecer las conexiones neuronales que sostienen los recuerdos recientes. En un experimento, dos grupos estudiaron la misma lista de palabras; uno durmió ocho horas y el otro permaneció despierto. Al día siguiente, el primer grupo recordó notablemente más. Los investigadores advierten, sin embargo, que el sueño no crea recuerdos de la nada: solo consolida lo que fue atendido y procesado previamente. Quien estudia distraído no compensará esa falta durmiendo más.\n\nEs incompatible con el texto afirmar que",
+      "alternativas": [
+        "el cerebro mantiene actividad durante el sueño.",
+        "el sueño favorece la consolidación de recuerdos recientes.",
+        "la atención durante el estudio condiciona lo que el sueño puede consolidar.",
+        "dormir más horas permite recuperar lo que no se atendió al estudiar.",
+        "en el experimento ambos grupos estudiaron el mismo material."
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. El texto sostiene lo contrario: el sueño no crea recuerdos y quien estudia distraído no lo compensará durmiendo más. Las demás alternativas se apoyan en el texto.",
+      "valor": 1.10068,
+      "simulacro": "sim-ing-01",
+      "orden": 18
+    },
+    {
+      "id": "ing01-p19",
+      "eje": "Matemática",
+      "curso": "Álgebra",
+      "tema": "Ecuaciones de segundo grado y propiedades de las raíces",
+      "dificultad": "media",
+      "enunciado": "Sean r y s las raíces de x² − 6x + 4 = 0. Si M = r² + s² y N = (r + s)² − rs, ¿qué relación se cumple?",
+      "alternativas": [
+        "M = N = 32",
+        "M − N = 4",
+        "M = 28 y N = 40",
+        "M + N = 64",
+        "N − M = 4"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. r + s = 6 y rs = 4. M = 36 − 2(4) = 28 y N = 36 − 4 = 32, luego N − M = 4. Quien escribe r² + s² = (r + s)² − rs cree que M = N = 32.",
+      "valor": 1.65834,
+      "simulacro": "sim-ing-01",
+      "orden": 19
+    },
+    {
+      "id": "ing01-p20",
+      "eje": "Matemática",
+      "curso": "Álgebra",
+      "tema": "Factorización de polinomios",
+      "dificultad": "media",
+      "enunciado": "Al factorizar P(x) = x⁴ − 13x² + 36 en el conjunto de los polinomios con coeficientes enteros, ¿cuál es la suma de sus factores primos?",
+      "alternativas": [
+        "2x² − 13",
+        "4x − 10",
+        "4x",
+        "4x + 10",
+        "2x"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. P(x) = (x² − 4)(x² − 9) = (x − 2)(x + 2)(x − 3)(x + 3); la suma es 4x. Detenerse en los factores cuadráticos lleva a 2x² − 13, que no son primos.",
+      "valor": 1.65834,
+      "simulacro": "sim-ing-01",
+      "orden": 20
+    },
+    {
+      "id": "ing01-p21",
+      "eje": "Matemática",
+      "curso": "Álgebra",
+      "tema": "Funciones: dominio, rango, lineal, afín y cuadrática",
+      "dificultad": "media",
+      "enunciado": "Respecto de la función f(x) = x² − 4x + 3, indique el valor de verdad de las proposiciones:\nI. Su vértice es el punto (2; −1).\nII. Su rango es [−1; +∞⟩.\nIII. Sus ceros son −1 y −3.\nIV. Es creciente en el intervalo ⟨−∞; 2].",
+      "alternativas": [
+        "VVFF",
+        "VFVF",
+        "VVVF",
+        "FVFF",
+        "VVFV"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. f(x) = (x − 2)² − 1: vértice (2; −1) y rango [−1; +∞⟩. Los ceros son 1 y 3 (III es falsa por el signo) y la función decrece a la izquierda del vértice (IV es falsa).",
+      "valor": 1.65834,
+      "simulacro": "sim-ing-01",
+      "orden": 21
+    },
+    {
+      "id": "ing01-p22",
+      "eje": "Matemática",
+      "curso": "Álgebra",
+      "tema": "Logaritmos y ecuación logarítmica",
+      "dificultad": "media",
+      "enunciado": "Halle la suma de las soluciones de la ecuación log₂ x + log₂ (x − 2) = 3.",
+      "alternativas": [
+        "2",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. x(x − 2) = 8 → x = 4 o x = −2; la condición de existencia (x > 2) descarta −2. La suma es 4. Quien no verifica el dominio suma 4 + (−2) = 2.",
+      "valor": 1.65834,
+      "simulacro": "sim-ing-01",
+      "orden": 22
+    },
+    {
+      "id": "ing01-p23",
+      "eje": "Matemática",
+      "curso": "Aritmética",
+      "tema": "Números primos y descomposición canónica (estudio de divisores)",
+      "dificultad": "media",
+      "enunciado": "Respecto del número 360, señale la afirmación incorrecta.",
+      "alternativas": [
+        "Tiene 24 divisores.",
+        "Tiene 18 divisores pares.",
+        "La suma de sus divisores es 1080.",
+        "Tiene 6 divisores impares.",
+        "Tiene 3 divisores primos."
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. 360 = 2³·3²·5: CD = 4·3·2 = 24; pares 3·3·2 = 18; impares 3·2 = 6. La suma es 15·13·6 = 1170, no 1080 (que es el triple de 360, un valor tentador).",
+      "valor": 1.65827,
+      "simulacro": "sim-ing-01",
+      "orden": 23
+    },
+    {
+      "id": "ing01-p24",
+      "eje": "Matemática",
+      "curso": "Aritmética",
+      "tema": "Divisibilidad y criterios de divisibilidad",
+      "dificultad": "media",
+      "enunciado": "El numeral 4a7b es divisible por 4 y por 9. ¿Cuál es el mayor valor que puede tomar a·b?",
+      "alternativas": [
+        "5",
+        "6",
+        "7",
+        "10",
+        "12"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. Por 4, 7b ∈ {72; 76}: b = 2 o b = 6. Por 9, 11 + a + b es múltiplo de 9: a + b = 7. Casos: (a; b) = (5; 2) o (1; 6); el mayor producto es 10. El 7 es la suma a + b, no el producto.",
+      "valor": 1.65827,
+      "simulacro": "sim-ing-01",
+      "orden": 24
+    },
+    {
+      "id": "ing01-p25",
+      "eje": "Matemática",
+      "curso": "Aritmética",
+      "tema": "Números racionales: fracciones y operaciones",
+      "dificultad": "media",
+      "enunciado": "Un tanque está lleno hasta sus 3/5. Si se extraen 24 litros, el nivel baja hasta 1/3 de su capacidad. ¿Cuál es la capacidad del tanque?",
+      "alternativas": [
+        "72 L",
+        "90 L",
+        "96 L",
+        "108 L",
+        "120 L"
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. (3/5 − 1/3)C = 24 → (4/15)C = 24 → C = 90 L. Quien relaciona los 24 L solo con 1/5 obtiene 120 L.",
+      "valor": 1.65827,
+      "simulacro": "sim-ing-01",
+      "orden": 25
+    },
+    {
+      "id": "ing01-p26",
+      "eje": "Matemática",
+      "curso": "Aritmética",
+      "tema": "Fracción generatriz",
+      "dificultad": "media",
+      "enunciado": "Sean P = 0,4̂ + 0,5̂, Q = 0,83̂ (solo el 3 es periódico) y R = 0,2̂7̂ (periodo 27). Indique qué valores corresponden a P, Q y R, respectivamente.",
+      "alternativas": [
+        "1; 5/6; 3/11",
+        "1; 83/90; 3/11",
+        "9/10; 5/6; 27/100",
+        "1; 5/6; 27/90",
+        "0,99; 75/99; 3/11"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. P = 4/9 + 5/9 = 1; Q es periódico mixto: (83 − 8)/90 = 75/90 = 5/6; R = 27/99 = 3/11. Tomar 83/90 olvida restar la parte no periódica.",
+      "valor": 1.65827,
+      "simulacro": "sim-ing-01",
+      "orden": 26
+    },
+    {
+      "id": "ing01-p27",
+      "eje": "Matemática",
+      "curso": "Geometría",
+      "tema": "Proporcionalidad, teorema de Thales y semejanza de triángulos",
+      "dificultad": "media",
+      "enunciado": "En un triángulo ABC se traza DE paralelo a BC, con D en AB y E en AC. Si AD = 6 cm, DB = 4 cm y DE = 9 cm, calcule BC.",
+      "alternativas": [
+        "6 cm",
+        "12 cm",
+        "13,5 cm",
+        "15 cm",
+        "22,5 cm"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. Los triángulos ADE y ABC son semejantes: AD/AB = DE/BC → 6/10 = 9/BC → BC = 15 cm. Usar DB en lugar de AB (6/4 = 9/BC) da 13,5 cm.",
+      "valor": 1.65879,
+      "simulacro": "sim-ing-01",
+      "orden": 27
+    },
+    {
+      "id": "ing01-p28",
+      "eje": "Matemática",
+      "curso": "Geometría",
+      "tema": "Triángulos: clasificación y teoremas fundamentales",
+      "dificultad": "media",
+      "enunciado": "Señale la afirmación incorrecta respecto de un triángulo cualquiera.",
+      "alternativas": [
+        "La suma de sus ángulos interiores es 180°.",
+        "Un ángulo exterior mide lo mismo que la suma de los dos interiores no adyacentes.",
+        "Al lado de mayor longitud se opone el ángulo de mayor medida.",
+        "Cada lado es menor que la suma de los otros dos y mayor que su diferencia.",
+        "La suma de sus ángulos exteriores, uno por vértice, es 180°."
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. La suma de los ángulos exteriores, uno por vértice, es 360°. Se confunde con la suma de los interiores.",
+      "valor": 1.65879,
+      "simulacro": "sim-ing-01",
+      "orden": 28
+    },
+    {
+      "id": "ing01-p29",
+      "eje": "Matemática",
+      "curso": "Geometría",
+      "tema": "Relaciones métricas en el triángulo rectángulo",
+      "dificultad": "media",
+      "enunciado": "En un triángulo rectángulo, la altura relativa a la hipotenusa determina sobre ella segmentos de 4 cm y 9 cm. Calcule el área de la región triangular.",
+      "alternativas": [
+        "36 cm²",
+        "39 cm²",
+        "54 cm²",
+        "78 cm²",
+        "117 cm²"
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. h² = 4 · 9 → h = 6 cm; hipotenusa 13 cm; área = 13 · 6 / 2 = 39 cm². Quien olvida dividir entre 2 marca 78 cm².",
+      "valor": 1.65879,
+      "simulacro": "sim-ing-01",
+      "orden": 29
+    },
+    {
+      "id": "ing01-p30",
+      "eje": "Matemática",
+      "curso": "Geometría",
+      "tema": "Geometría analítica: la recta",
+      "dificultad": "media",
+      "enunciado": "Dada la recta L: 3x − 4y + 12 = 0, indique el valor de verdad de las proposiciones:\nI. Su pendiente es 3/4.\nII. Corta al eje X en el punto (−4; 0).\nIII. La distancia del origen a L es 12/5.\nIV. Toda recta perpendicular a L tiene pendiente 4/3.",
+      "alternativas": [
+        "VFVF",
+        "VVFF",
+        "VVVF",
+        "FVVF",
+        "VVFV"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. m = 3/4; con y = 0, x = −4; d = |12|/√(9 + 16) = 12/5. La perpendicular tiene pendiente −4/3 (el inverso con signo cambiado), por eso IV es falsa.",
+      "valor": 1.65879,
+      "simulacro": "sim-ing-01",
+      "orden": 30
+    },
+    {
+      "id": "ing01-p31",
+      "eje": "Matemática",
+      "curso": "Trigonometría",
+      "tema": "Razones trigonométricas en el triángulo rectángulo y triángulos notables",
+      "dificultad": "media",
+      "enunciado": "En un triángulo ABC, recto en B, se cumple que tan A = 5/12. Calcule E = 13(sen A + cos A).",
+      "alternativas": [
+        "7",
+        "12",
+        "13",
+        "15",
+        "17"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. Catetos 5 y 12, hipotenusa 13: sen A = 5/13 y cos A = 12/13, luego E = 17. Restar las razones en lugar de sumarlas da 7.",
+      "valor": 1.69948,
+      "simulacro": "sim-ing-01",
+      "orden": 31
+    },
+    {
+      "id": "ing01-p32",
+      "eje": "Matemática",
+      "curso": "Trigonometría",
+      "tema": "Identidades trigonométricas fundamentales",
+      "dificultad": "media",
+      "enunciado": "Indique el valor de verdad de las siguientes proposiciones, válidas para los valores de x en que están definidas:\nI. sen²x + cos²x = 1\nII. sec²x − tan²x = 1\nIII. 1 + cot²x = sec²x\nIV. (sen x + cos x)² = 1 + 2 sen x cos x",
+      "alternativas": [
+        "VFFV",
+        "VVFV",
+        "VVVF",
+        "FVFV",
+        "VFVV"
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. I y II son pitagóricas; IV se obtiene al desarrollar el binomio. III es falsa: 1 + cot²x = csc²x. La confusión entre sec y csc es la trampa.",
+      "valor": 1.69948,
+      "simulacro": "sim-ing-01",
+      "orden": 32
+    },
+    {
+      "id": "ing01-p33",
+      "eje": "Matemática",
+      "curso": "Trigonometría",
+      "tema": "Reducción al primer cuadrante",
+      "dificultad": "media",
+      "enunciado": "Sean a = sen 150°, b = cos 240° y c = tan 315°. ¿Qué relación se cumple?",
+      "alternativas": [
+        "a = b > c",
+        "a > c > b",
+        "c > a > b",
+        "a > b > c",
+        "b > a > c"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. a = sen 30° = 1/2; b = −cos 60° = −1/2 (III cuadrante); c = −tan 45° = −1 (IV cuadrante). Quien olvida el signo de b en el III cuadrante obtiene a = b.",
+      "valor": 1.69948,
+      "simulacro": "sim-ing-01",
+      "orden": 33
+    },
+    {
+      "id": "ing01-p34",
+      "eje": "Ciencias Sociales",
+      "curso": "Historia",
+      "tema": "El Tahuantinsuyo: economía y organización social",
+      "dificultad": "media",
+      "enunciado": "Relacione cada institución del Tahuantinsuyo con su descripción.\nI. Ayni\nII. Minka\nIII. Mita\nIV. Mitimaes\na. Trabajo colectivo con que se cultivaban las tierras del Sol y del Inca.\nb. Población trasladada de su lugar de origen para cumplir funciones económicas, políticas o militares.\nc. Préstamo de trabajo con que los hatunrunas cultivaban las parcelas del ayllu.\nd. Trabajo obligatorio en favor del Estado, equivalente al tributo.",
+      "alternativas": [
+        "Ic, IIa, IIIb, IVd",
+        "Ia, IIc, IIId, IVb",
+        "Ic, IId, IIIa, IVb",
+        "Id, IIa, IIIc, IVb",
+        "Ic, IIa, IIId, IVb"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. El ayni es reciprocidad entre familias y se usaba en las tierras del ayllu; la minka, trabajo en beneficio colectivo, en las tierras del Sol y del Inca; la mita era el tributo en trabajo. Intercambiar minka y ayni es el error más frecuente.",
+      "valor": 1.28986,
+      "simulacro": "sim-ing-01",
+      "orden": 34
+    },
+    {
+      "id": "ing01-p35",
+      "eje": "Ciencias Sociales",
+      "curso": "Historia",
+      "tema": "La emancipación peruana (rebeliones, corrientes libertadoras y consolidación)",
+      "dificultad": "media",
+      "enunciado": "Indique el valor de verdad de las siguientes proposiciones sobre la emancipación peruana:\nI. La rebelión de Túpac Amaru II se inició en 1780 en Tinta, con la captura del corregidor Antonio de Arriaga.\nII. La Expedición Libertadora de San Martín desembarcó en la bahía de Paracas en 1821.\nIII. La batalla de Junín, librada en 1824, concluyó con la firma de la capitulación que puso fin al dominio español.\nIV. Simón Bolívar llegó al Perú en 1823, convocado por el Congreso.",
+      "alternativas": [
+        "VVFV",
+        "FVFV",
+        "VFFV",
+        "VFVF",
+        "FFFV"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. El desembarco en Paracas fue en setiembre de 1820, no en 1821. La capitulación se firmó tras la batalla de Ayacucho (9 de diciembre de 1824), no tras Junín. I y IV son correctas.",
+      "valor": 1.28986,
+      "simulacro": "sim-ing-01",
+      "orden": 35
+    },
+    {
+      "id": "ing01-p36",
+      "eje": "Ciencias Sociales",
+      "curso": "Historia",
+      "tema": "La República del siglo XIX y la Guerra del Pacífico",
+      "dificultad": "media",
+      "enunciado": "La Guerra del Pacífico se desarrolló en las campañas marítima, del sur, de Lima y de la Breña. Identifique el hecho que corresponde a la campaña del sur.",
+      "alternativas": [
+        "El combate de Angamos, en el que se perdió el Huáscar y murió Miguel Grau.",
+        "La batalla del Alto de la Alianza, en Tacna, tras la cual se retiraron las fuerzas aliadas.",
+        "Las batallas de San Juan y Miraflores, que precedieron a la ocupación de Lima.",
+        "La batalla de Huamachuco, en la que fueron derrotadas las fuerzas de Andrés A. Cáceres.",
+        "La ocupación chilena del puerto de Antofagasta en febrero de 1879."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. El Alto de la Alianza (mayo de 1880) pertenece a la campaña terrestre del sur. Angamos cierra la campaña marítima; la ocupación de Antofagasta es el detonante del conflicto, no una campaña peruana.",
+      "valor": 1.28986,
+      "simulacro": "sim-ing-01",
+      "orden": 36
+    },
+    {
+      "id": "ing01-p37",
+      "eje": "Ciencias Sociales",
+      "curso": "Historia",
+      "tema": "Horizonte Temprano y Horizonte Medio (Chavín, Wari, Tiwanaku)",
+      "dificultad": "media",
+      "enunciado": "La cultura Wari se caracteriza porque",
+      "alternativas": [
+        "fue síntesis de las culturas Huarpa, Nasca y Tiwanaku, y desarrolló planificación urbana y una red de caminos.",
+        "tuvo como centro un templo con galerías subterráneas donde se veneraba el Lanzón monolítico.",
+        "construyó su centro ceremonial junto al lago Titicaca, con la Puerta del Sol como monumento principal.",
+        "trazó geoglifos en la pampa y construyó acueductos subterráneos para el riego.",
+        "elaboró ceramios escultóricos y retratos, y sus gobernantes fueron sepultados con ricos ajuares, como en Sipán."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. Según el banco, Wari sintetizó las culturas Huarpa, Nasca y Tiwanaku y tuvo planificación urbana y caminos. Las otras alternativas describen correctamente a Chavín, Tiwanaku, Nasca y Moche.",
+      "valor": 1.28986,
+      "simulacro": "sim-ing-01",
+      "orden": 37
+    },
+    {
+      "id": "ing01-p38",
+      "eje": "Ciencias Sociales",
+      "curso": "Geografía",
+      "tema": "Las ocho regiones naturales del Perú",
+      "dificultad": "media",
+      "enunciado": "Relacione cada región natural con su descripción.\nI. Yunga\nII. Suni\nIII. Puna\nIV. Janca\na. De 4000 a 4800 m s. n. m.; predominan el ichu y los camélidos sudamericanos.\nb. De 500 a 2300 m s. n. m.; cultivo de frutales; abundan el molle y la cabuya.\nc. De 4800 a 6768 m s. n. m.; clima gélido y glaciares; crecen musgos y líquenes.\nd. De 3500 a 4000 m s. n. m.; región de heladas y límite de la agricultura.",
+      "alternativas": [
+        "Ib, IIa, IIId, IVc",
+        "Id, IIb, IIIa, IVc",
+        "Ib, IId, IIIa, IVc",
+        "Ib, IId, IIIc, IVa",
+        "Ia, IId, IIIb, IVc"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. Rangos según el banco: Yunga 500–2300, Suni 3500–4000, Puna 4000–4800 y Janca 4800–6768 m s. n. m. Suni y Puna, contiguas, son las que más se confunden.",
+      "valor": 1.21014,
+      "simulacro": "sim-ing-01",
+      "orden": 38
+    },
+    {
+      "id": "ing01-p39",
+      "eje": "Ciencias Sociales",
+      "curso": "Geografía",
+      "tema": "Factores del clima en el Perú",
+      "dificultad": "media",
+      "enunciado": "Indique el valor de verdad de las proposiciones sobre los factores del clima en el Perú:\nI. La corriente peruana o de Humboldt, de aguas frías, limita la evaporación y contribuye a la escasez de lluvias en la costa central y sur.\nII. El Anticiclón del Atlántico Sur es el responsable de la inversión térmica y de las nubes estratos de la costa peruana.\nIII. La Cordillera de los Andes actúa como barrera para las nubes que provienen del Atlántico hacia el flanco occidental.\nIV. La corriente del Niño es fría y se desplaza de sur a norte frente a la costa norte.",
+      "alternativas": [
+        "VVFF",
+        "VFFV",
+        "FVVF",
+        "VVVF",
+        "VFVF"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. La inversión térmica costera se debe al Anticiclón del Pacífico Sur (II es falsa por cambio de término vecino). La corriente del Niño es cálida y avanza de norte a sur (IV es falsa).",
+      "valor": 1.21014,
+      "simulacro": "sim-ing-01",
+      "orden": 39
+    },
+    {
+      "id": "ing01-p40",
+      "eje": "Ciencias Sociales",
+      "curso": "Geografía",
+      "tema": "Fenómenos El Niño y La Niña",
+      "dificultad": "media",
+      "enunciado": "Según la dinámica oceánico-atmosférica descrita en el banco, el fenómeno El Niño se desarrolla en cuatro fases sucesivas. Señale lo que ocurre en la segunda fase.",
+      "alternativas": [
+        "Los vientos alisios se debilitan y dejan de desplazar las aguas cálidas hacia el oeste.",
+        "Las aguas tibias se acumulan frente a la costa sudamericana y elevan la temperatura del mar.",
+        "Disminuye el ascenso de aguas frías y ricas en nutrientes, lo que afecta la vida marina.",
+        "La mayor evaporación aumenta la humedad del aire y provoca lluvias intensas en zonas áridas.",
+        "Los alisios soplan de este a oeste y concentran las aguas cálidas en el Pacífico occidental."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. La secuencia es: debilitamiento de los alisios, acumulación de aguas tibias frente a Sudamérica, menor afloramiento y lluvias intensas. La alternativa E describe las condiciones normales, no una fase de El Niño.",
+      "valor": 1.21014,
+      "simulacro": "sim-ing-01",
+      "orden": 40
+    },
+    {
+      "id": "ing01-p41",
+      "eje": "Ciencias Sociales",
+      "curso": "Geografía",
+      "tema": "Coordenadas geográficas: latitud, longitud y altitud",
+      "dificultad": "media",
+      "enunciado": "Señale el enunciado incorrecto sobre las coordenadas geográficas.",
+      "alternativas": [
+        "La latitud es la distancia angular entre un punto y el Ecuador, y varía de 0° a 90°.",
+        "Todos los lugares situados en un mismo paralelo tienen la misma latitud.",
+        "La longitud se mide de 0° a 180° al este y al oeste del meridiano de Greenwich.",
+        "Todos los lugares ubicados en un mismo meridiano tienen la misma latitud.",
+        "La altitud completa la información posicional junto con la latitud y la longitud."
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. Los lugares de un mismo meridiano comparten la longitud, no la latitud. El error intercambia paralelo y meridiano.",
+      "valor": 1.21014,
+      "simulacro": "sim-ing-01",
+      "orden": 41
+    },
+    {
+      "id": "ing01-p42",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Química",
+      "tema": "Configuración electrónica y números cuánticos",
+      "dificultad": "media",
+      "enunciado": "Indique el valor de verdad de las proposiciones:\nI. El número cuántico magnético (mℓ) define la forma del orbital y toma valores de 0 a n − 1.\nII. Según el principio de exclusión de Pauli, un orbital contiene como máximo dos electrones con espines opuestos.\nIII. La regla de Hund establece que los subniveles se llenan en orden creciente de energía relativa (n + ℓ).\nIV. El número máximo de electrones en el nivel n = 3 es 18.",
+      "alternativas": [
+        "VVFV",
+        "FVVF",
+        "FFFV",
+        "FVFV",
+        "VFFV"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. La forma del orbital la define ℓ, no mℓ (I es falsa). El llenado por n + ℓ corresponde al principio de Aufbau; Hund se refiere a la máxima multiplicidad en orbitales degenerados (III es falsa). 2n² = 18 confirma IV.",
+      "valor": 1.42541,
+      "simulacro": "sim-ing-01",
+      "orden": 42
+    },
+    {
+      "id": "ing01-p43",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Química",
+      "tema": "Estequiometría: reactivo limitante y rendimiento",
+      "dificultad": "media",
+      "enunciado": "Se hacen reaccionar 8 g de H₂ con 32 g de O₂ según 2H₂ + O₂ → 2H₂O. Calcule la masa de agua que se obtiene. (Masas molares: H₂ = 2 g/mol; O₂ = 32 g/mol; H₂O = 18 g/mol)",
+      "alternativas": [
+        "18 g",
+        "32 g",
+        "36 g",
+        "40 g",
+        "72 g"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. Hay 4 mol de H₂ y 1 mol de O₂; el O₂ es limitante (necesitaría 0,5 mol por mol de H₂). Se forman 2 mol de agua = 36 g. Quien toma el H₂ como limitante obtiene 72 g; sumar masas (40 g) ignora el exceso.",
+      "valor": 1.42541,
+      "simulacro": "sim-ing-01",
+      "orden": 43
+    },
+    {
+      "id": "ing01-p44",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Química",
+      "tema": "Tabla periódica y propiedades periódicas",
+      "dificultad": "media",
+      "enunciado": "Señale el enunciado incorrecto sobre las propiedades periódicas.",
+      "alternativas": [
+        "En un mismo periodo, la energía de ionización disminuye de izquierda a derecha.",
+        "En un mismo grupo, el radio atómico aumenta al descender.",
+        "En un periodo, la electronegatividad aumenta de izquierda a derecha.",
+        "El carácter metálico aumenta al descender en un grupo.",
+        "Un catión tiene menor radio que el átomo neutro del que proviene."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. En un periodo la energía de ionización aumenta de izquierda a derecha, porque crece la carga nuclear efectiva y disminuye el radio. El enunciado invierte la tendencia.",
+      "valor": 1.42541,
+      "simulacro": "sim-ing-01",
+      "orden": 44
+    },
+    {
+      "id": "ing01-p45",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Química",
+      "tema": "Soluciones: molaridad, normalidad y diluciones",
+      "dificultad": "media",
+      "enunciado": "Se disuelven 20 g de NaOH (masa molar 40 g/mol) en agua hasta completar 250 mL de solución. Calcule la molaridad.",
+      "alternativas": [
+        "0,002 M",
+        "0,08 M",
+        "0,5 M",
+        "1 M",
+        "2 M"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. n = 20/40 = 0,5 mol; V = 0,250 L; M = 0,5/0,250 = 2 M. Dividir entre 250 sin convertir a litros da 0,002 M; quedarse en los moles da 0,5.",
+      "valor": 1.42541,
+      "simulacro": "sim-ing-01",
+      "orden": 45
+    },
+    {
+      "id": "ing01-p46",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Química",
+      "tema": "Enlace químico y fuerzas intermoleculares",
+      "dificultad": "media",
+      "enunciado": "Las fuerzas de dispersión de London son las únicas fuerzas intermoleculares presentes en las sustancias formadas por moléculas apolares, como es el caso del",
+      "alternativas": [
+        "H₂O",
+        "NH₃",
+        "CH₄",
+        "NaCl",
+        "HCl"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. El CH₄ es apolar por su geometría tetraédrica simétrica. H₂O y NH₃ también presentan London, pero además forman puentes de hidrógeno; el HCl es polar (dipolo-dipolo) y el NaCl es iónico.",
+      "valor": 1.42541,
+      "simulacro": "sim-ing-01",
+      "orden": 46
+    },
+    {
+      "id": "ing01-p47",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Química",
+      "tema": "Reacciones redox y balanceo",
+      "dificultad": "media",
+      "enunciado": "Para la reacción Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O, indique el valor de verdad de las proposiciones:\nI. El ácido nítrico actúa como agente reductor.\nII. El nitrógeno cambia su estado de oxidación de +5 a +2.\nIII. En la ecuación balanceada con coeficientes enteros mínimos, el coeficiente del HNO₃ es 8.\nIV. Cada átomo de cobre transfiere 3 electrones.",
+      "alternativas": [
+        "VVVF",
+        "FVFV",
+        "FFVF",
+        "FVVF",
+        "VVFF"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O. El HNO₃ se reduce, luego es agente oxidante (I es falsa); el Cu pasa de 0 a +2 y transfiere 2 electrones (IV es falsa). El 3 de IV proviene de confundir con el cambio del nitrógeno.",
+      "valor": 1.42541,
+      "simulacro": "sim-ing-01",
+      "orden": 47
+    },
+    {
+      "id": "ing01-p48",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Biología",
+      "tema": "Genética mendeliana y tipos de herencia",
+      "dificultad": "media",
+      "enunciado": "Señale el enunciado incorrecto.",
+      "alternativas": [
+        "En el cruce Aa × Aa con dominancia completa, la proporción fenotípica esperada es 3 : 1.",
+        "En la codominancia ambos alelos se expresan en el heterocigoto, como en el grupo sanguíneo AB.",
+        "El cruce de prueba consiste en cruzar un individuo de fenotipo dominante con un homocigoto recesivo.",
+        "En la dominancia incompleta, el heterocigoto presenta el fenotipo de uno de los progenitores homocigotos.",
+        "En el cruce dihíbrido AaBb × AaBb, la proporción fenotípica es 9 : 3 : 3 : 1."
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. En la dominancia incompleta el heterocigoto muestra un fenotipo intermedio (por ejemplo, flores rosadas). Se confunde con la dominancia completa.",
+      "valor": 1.15475,
+      "simulacro": "sim-ing-01",
+      "orden": 48
+    },
+    {
+      "id": "ing01-p49",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Biología",
+      "tema": "La célula: membrana, citoplasma y organelos",
+      "dificultad": "media",
+      "enunciado": "El retículo endoplasmático liso se caracteriza porque",
+      "alternativas": [
+        "posee ribosomas adheridos y sintetiza proteínas de exportación.",
+        "sintetiza lípidos y participa en la detoxificación de sustancias.",
+        "modifica, empaqueta y distribuye proteínas mediante vesículas.",
+        "contiene enzimas hidrolíticas para la digestión intracelular.",
+        "oxida ácidos grasos y produce peróxido de hidrógeno."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. El REL carece de ribosomas, sintetiza lípidos y detoxifica. Las demás alternativas describen al RER, al aparato de Golgi, a los lisosomas y a los peroxisomas.",
+      "valor": 1.15475,
+      "simulacro": "sim-ing-01",
+      "orden": 49
+    },
+    {
+      "id": "ing01-p50",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Biología",
+      "tema": "Ciclo celular: mitosis y meiosis",
+      "dificultad": "media",
+      "enunciado": "En el ciclo celular se distinguen la interfase y las fases de la mitosis: profase, metafase, anafase y telofase. Identifique el evento que corresponde a la anafase.",
+      "alternativas": [
+        "Las cromátidas hermanas se separan y migran hacia polos opuestos.",
+        "Los cromosomas se alinean en el plano ecuatorial y forman la placa metafásica.",
+        "La cromatina se condensa y comienza a desorganizarse la envoltura nuclear.",
+        "Se reorganiza la envoltura nuclear alrededor de cada juego de cromosomas.",
+        "El ADN se replica y cada cromosoma pasa a tener dos cromátidas."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. La separación de cromátidas hermanas define la anafase. La alineación ecuatorial (metafase) es la fase inmediata anterior y la que más se confunde.",
+      "valor": 1.15475,
+      "simulacro": "sim-ing-01",
+      "orden": 50
+    },
+    {
+      "id": "ing01-p51",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Biología",
+      "tema": "Ácidos nucleicos y dogma central de la biología",
+      "dificultad": "media",
+      "enunciado": "Relacione cada proceso con su descripción.\nI. Replicación\nII. Transcripción\nIII. Traducción\nIV. Retrotranscripción\na. Síntesis de ARN a partir de una cadena molde de ADN.\nb. Síntesis de ADN a partir de ARN, propia de los retrovirus.\nc. Síntesis de polipéptidos en el ribosoma según los codones del ARNm.\nd. Duplicación semiconservativa del ADN.",
+      "alternativas": [
+        "Id, IIb, IIIc, IVa",
+        "Ia, IId, IIIc, IVb",
+        "Id, IIa, IIIb, IVc",
+        "Ic, IIa, IIId, IVb",
+        "Id, IIa, IIIc, IVb"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. Replicación: ADN → ADN; transcripción: ADN → ARN; traducción: ARNm → proteína; retrotranscripción: ARN → ADN. Transcripción y retrotranscripción se confunden por tener ambas ADN y ARN.",
+      "valor": 1.15475,
+      "simulacro": "sim-ing-01",
+      "orden": 51
+    },
+    {
+      "id": "ing01-p52",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Biología",
+      "tema": "Sistema inmunitario: tipos de inmunidad y respuesta",
+      "dificultad": "media",
+      "enunciado": "La inmunidad artificial pasiva se obtiene mediante la administración de anticuerpos preformados, como ocurre con",
+      "alternativas": [
+        "la vacuna contra la hepatitis B.",
+        "el paso de IgG de la madre al feto a través de la placenta.",
+        "la aplicación de suero antiofídico.",
+        "la recuperación tras una infección de sarampión.",
+        "la acción de las células NK sobre células infectadas."
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. El suero aporta anticuerpos ya formados por intervención médica. El paso de IgG por la placenta también es pasivo, pero natural; la vacuna produce inmunidad artificial activa.",
+      "valor": 1.15475,
+      "simulacro": "sim-ing-01",
+      "orden": 52
+    },
+    {
+      "id": "ing01-p53",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "Cinemática: MRU, MRUV y caída libre",
+      "dificultad": "media",
+      "enunciado": "Un móvil parte del reposo con aceleración constante de 2 m/s². Sean d₁ la distancia recorrida en los primeros 3 s y d₂ la distancia recorrida durante el tercer segundo. ¿Qué valores corresponden a d₁ y d₂?",
+      "alternativas": [
+        "d₁ = 9 m; d₂ = 9 m",
+        "d₁ = 9 m; d₂ = 6 m",
+        "d₁ = 9 m; d₂ = 5 m",
+        "d₁ = 18 m; d₂ = 5 m",
+        "d₁ = 18 m; d₂ = 10 m"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. d₁ = ½·2·3² = 9 m; d₂ = d(3) − d(2) = 9 − 4 = 5 m (o a(2n − 1)/2 = 5 m). El 6 m sale de multiplicar la velocidad a los 3 s por 1 s; omitir el ½ duplica d₁.",
+      "valor": 1.52483,
+      "simulacro": "sim-ing-01",
+      "orden": 53
+    },
+    {
+      "id": "ing01-p54",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "Dinámica lineal: leyes de Newton",
+      "dificultad": "media",
+      "enunciado": "Dos bloques de 3 kg y 2 kg están en contacto sobre una superficie horizontal lisa. Una fuerza horizontal de 20 N empuja al bloque de 2 kg contra el de 3 kg. Calcule la fuerza de contacto entre los bloques.",
+      "alternativas": [
+        "4 N",
+        "8 N",
+        "10 N",
+        "12 N",
+        "20 N"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. a = 20/5 = 4 m/s². La fuerza de contacto es la única que acelera al bloque de 3 kg: R = 3·4 = 12 N. Aplicar la segunda ley al bloque empujado da 8 N.",
+      "valor": 1.52483,
+      "simulacro": "sim-ing-01",
+      "orden": 54
+    },
+    {
+      "id": "ing01-p55",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "Estática: condiciones de equilibrio y teorema de Lamy",
+      "dificultad": "media",
+      "enunciado": "Un bloque de 60 N cuelga en equilibrio de dos cuerdas que forman ángulos de 37° y 53° con la horizontal. Calcule la tensión en la cuerda que forma 53° con la horizontal.",
+      "alternativas": [
+        "30 N",
+        "36 N",
+        "48 N",
+        "50 N",
+        "60 N"
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. Horizontal: T₁ cos 37° = T₂ cos 53° → T₂ = (4/3)T₁. Vertical: 0,6T₁ + 0,8T₂ = 60 → T₁ = 36 N y T₂ = 48 N. Intercambiar los ángulos lleva a 36 N.",
+      "valor": 1.52483,
+      "simulacro": "sim-ing-01",
+      "orden": 55
+    },
+    {
+      "id": "ing01-p56",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "Trabajo, energía y conservación de la energía mecánica",
+      "dificultad": "media",
+      "enunciado": "Un bloque de 2 kg se suelta desde 5 m de altura por una rampa lisa y luego recorre un tramo horizontal rugoso con coeficiente de rozamiento cinético 0,5. ¿Qué distancia máxima recorre en el tramo horizontal antes de detenerse? (g = 10 m/s²)",
+      "alternativas": [
+        "2,5 m",
+        "5 m",
+        "6 m",
+        "8 m",
+        "10 m"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. Toda la energía potencial se disipa por fricción: mgh = μmgd → d = h/μ = 10 m. Multiplicar h por μ en lugar de dividir da 2,5 m.",
+      "valor": 1.52483,
+      "simulacro": "sim-ing-01",
+      "orden": 56
+    },
+    {
+      "id": "ing01-p57",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "Hidrostática: presión, Pascal y Arquímedes",
+      "dificultad": "media",
+      "enunciado": "El principio de Pascal se caracteriza porque",
+      "alternativas": [
+        "la presión aplicada a un fluido incompresible en equilibrio se transmite íntegramente a todos sus puntos y a las paredes del recipiente.",
+        "todo cuerpo sumergido experimenta un empuje vertical igual al peso del fluido desalojado.",
+        "dos puntos de un mismo líquido situados a igual profundidad soportan la misma presión.",
+        "la presión hidrostática es directamente proporcional a la densidad del líquido y a la profundidad.",
+        "un líquido alcanza el mismo nivel en todos los ramales de un sistema de vasos comunicantes."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. Pascal trata la transmisión de una presión externa (base de la prensa hidráulica). B es el principio de Arquímedes y C el principio fundamental de la hidrostática, los más cercanos.",
+      "valor": 1.52483,
+      "simulacro": "sim-ing-01",
+      "orden": 57
+    },
+    {
+      "id": "ing01-p58",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "Electrostática: carga, ley de Coulomb y campo eléctrico",
+      "dificultad": "media",
+      "enunciado": "Indique el valor de verdad de las proposiciones:\nI. La carga eléctrica está cuantizada: toda carga es múltiplo entero de la carga elemental.\nII. En un sistema aislado, la carga eléctrica total se conserva.\nIII. La fuerza eléctrica entre dos cargas puntuales es inversamente proporcional a la distancia que las separa.\nIV. Las líneas de campo eléctrico salen de las cargas positivas y llegan a las negativas.\nV. El campo eléctrico en un punto es una magnitud escalar.",
+      "alternativas": [
+        "VVFVV",
+        "VVFVF",
+        "VFFVF",
+        "VVVVF",
+        "FVFVF"
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. Según la ley de Coulomb, la fuerza es inversamente proporcional al cuadrado de la distancia (III es falsa). El campo eléctrico es vectorial; el potencial es el escalar (V es falsa).",
+      "valor": 1.52483,
+      "simulacro": "sim-ing-01",
+      "orden": 58
+    },
+    {
+      "id": "ing01-p59",
+      "eje": "Ciencia y Tecnología",
+      "curso": "Física",
+      "tema": "Electrodinámica: ley de Ohm y circuitos",
+      "dificultad": "media",
+      "enunciado": "Señale la afirmación incorrecta sobre los circuitos eléctricos.",
+      "alternativas": [
+        "En una asociación en serie, la intensidad de corriente es distinta en cada resistencia.",
+        "En una asociación en paralelo, todas las resistencias soportan la misma diferencia de potencial.",
+        "La resistencia equivalente de una asociación en paralelo es menor que la menor de las resistencias.",
+        "Dos resistencias de 6 Ω asociadas en paralelo equivalen a 3 Ω.",
+        "Según la regla de los nudos, la suma de corrientes que llegan a un nudo es igual a la suma de las que salen."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. En serie la corriente es la misma en todas las resistencias; lo que se reparte es el voltaje. El enunciado traslada a la serie una propiedad del paralelo.",
+      "valor": 1.52483,
+      "simulacro": "sim-ing-01",
+      "orden": 59
+    },
+    {
+      "id": "ing01-p60",
+      "eje": "Persona y Familia",
+      "curso": "Filosofía",
+      "tema": "Disciplinas filosóficas",
+      "dificultad": "media",
+      "enunciado": "La axiología, como disciplina filosófica, se caracteriza porque",
+      "alternativas": [
+        "estudia el ser en cuanto ser y sus propiedades más generales.",
+        "reflexiona sobre la validez del conocimiento científico y sus métodos.",
+        "estudia la naturaleza, la clasificación y la jerarquía de los valores.",
+        "analiza la moralidad de los actos humanos y el fundamento del deber.",
+        "investiga la belleza y la experiencia que suscita el arte."
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. La axiología es la teoría de los valores. Las demás alternativas definen la ontología, la epistemología, la ética y la estética; la ética es la más cercana porque también trata valores morales.",
+      "valor": 0.79874,
+      "simulacro": "sim-ing-01",
+      "orden": 60
+    },
+    {
+      "id": "ing01-p61",
+      "eje": "Persona y Familia",
+      "curso": "Filosofía",
+      "tema": "Gnoseología: problemas y posiciones del conocimiento",
+      "dificultad": "media",
+      "enunciado": "Señale el enunciado incorrecto sobre los problemas gnoseológicos.",
+      "alternativas": [
+        "El dogmatismo sostiene que el conocimiento es posible sin cuestionar la capacidad del sujeto para aprehender la realidad.",
+        "El escepticismo duda o niega que el sujeto pueda alcanzar verdades seguras.",
+        "El empirismo afirma que todo conocimiento procede de la experiencia sensible y es a posteriori.",
+        "El racionalismo, representado por David Hume, sostiene que el conocimiento se origina en la razón y en ideas a priori.",
+        "El criticismo admite que el conocimiento es posible, pero solo tras examinar sus condiciones y límites."
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. La tesis atribuida al racionalismo es correcta, pero su representante no es Hume, filósofo empirista; corresponde a Descartes. El error está en el autor.",
+      "valor": 0.79874,
+      "simulacro": "sim-ing-01",
+      "orden": 61
+    },
+    {
+      "id": "ing01-p62",
+      "eje": "Persona y Familia",
+      "curso": "Filosofía",
+      "tema": "Filosofía antigua: problema cosmológico y antropológico",
+      "dificultad": "media",
+      "enunciado": "Relacione cada filósofo presocrático con el principio (arjé) que propuso.\nI. Tales de Mileto\nII. Anaxímenes\nIII. Heráclito\nIV. Anaximandro\na. El ápeiron\nb. El fuego\nc. El agua\nd. El aire",
+      "alternativas": [
+        "Ic, IIa, IIIb, IVd",
+        "Id, IIc, IIIb, IVa",
+        "Ic, IId, IIIa, IVb",
+        "Ib, IId, IIIc, IVa",
+        "Ic, IId, IIIb, IVa"
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. Tales: agua; Anaxímenes: aire; Heráclito: fuego; Anaximandro: ápeiron, lo indefinido. Los dos milesios posteriores a Tales son los que más se intercambian.",
+      "valor": 0.79874,
+      "simulacro": "sim-ing-01",
+      "orden": 62
+    },
+    {
+      "id": "ing01-p63",
+      "eje": "Persona y Familia",
+      "curso": "Psicología",
+      "tema": "Procesos psicológicos básicos: sensación y percepción",
+      "dificultad": "media",
+      "enunciado": "El procesamiento de un estímulo comprende la recepción y la transducción (sensación), y la selección, organización e interpretación (percepción). Identifique lo que ocurre en la organización.",
+      "alternativas": [
+        "Los receptores sensoriales detectan los estímulos del entorno.",
+        "Los estímulos se transforman en impulsos nerviosos.",
+        "Los estímulos se eligen y procesan según la atención y los intereses del individuo.",
+        "Los estímulos seleccionados se agrupan en patrones coherentes, como formas, figuras y objetos.",
+        "Se otorga significado a lo percibido a partir de la experiencia previa."
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. Según el banco, la organización agrupa los estímulos ya seleccionados en patrones y estructuras perceptuales. La selección es la fase anterior y la que más se confunde.",
+      "valor": 0.80189,
+      "simulacro": "sim-ing-01",
+      "orden": 63
+    },
+    {
+      "id": "ing01-p64",
+      "eje": "Persona y Familia",
+      "curso": "Psicología",
+      "tema": "Memoria: fases y tipos",
+      "dificultad": "media",
+      "enunciado": "Señale el enunciado incorrecto sobre la memoria.",
+      "alternativas": [
+        "La codificación es la fase inicial, en la que la información se transforma en una forma que puede almacenarse.",
+        "La memoria sensorial incluye la memoria icónica (visual) y la ecoica (auditiva).",
+        "La memoria a corto plazo almacena información de manera relativamente permanente y se divide en explícita e implícita.",
+        "La recuperación puede facilitarse con pistas y contextos específicos.",
+        "La memoria a corto plazo también se conoce como memoria de trabajo."
+      ],
+      "correcta": 2,
+      "explicacion": "Respuesta correcta: C. El almacenamiento relativamente permanente y la división en explícita e implícita corresponden a la memoria a largo plazo. La memoria a corto plazo retiene durante segundos o minutos.",
+      "valor": 0.80189,
+      "simulacro": "sim-ing-01",
+      "orden": 64
+    },
+    {
+      "id": "ing01-p65",
+      "eje": "Persona y Familia",
+      "curso": "Psicología",
+      "tema": "Teorías del aprendizaje (Piaget, Vygotsky, Ausubel)",
+      "dificultad": "media",
+      "enunciado": "El aprendizaje significativo, según David Ausubel, se caracteriza porque",
+      "alternativas": [
+        "el conocimiento se construye en interacción social, con un mediador que actúa en la zona de desarrollo próximo.",
+        "el sujeto reorganiza sus esquemas mediante asimilación y acomodación hasta alcanzar el equilibrio.",
+        "la información se retiene por repetición, sin vincularse con lo que el sujeto ya sabe.",
+        "el aprendiz recorre un ciclo de experiencia concreta, observación reflexiva, conceptualización y experimentación.",
+        "la nueva información se relaciona de modo sustancial y no arbitrario con los conocimientos previos del aprendiz."
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. Ausubel exige anclar lo nuevo en conocimientos previos. A corresponde a Vygotsky, B a Piaget, D al ciclo de Kolb, y C describe el aprendizaje memorístico que Ausubel contrapone al significativo.",
+      "valor": 0.80189,
+      "simulacro": "sim-ing-01",
+      "orden": 65
+    },
+    {
+      "id": "ing01-p66",
+      "eje": "Persona y Familia",
+      "curso": "Psicología",
+      "tema": "Personalidad: temperamento y carácter",
+      "dificultad": "media",
+      "enunciado": "El carácter es el conjunto de rasgos de la personalidad adquiridos a lo largo del desarrollo y moldeados por el aprendizaje social, como es el caso de",
+      "alternativas": [
+        "la tendencia innata a reaccionar con rapidez e intensidad emocional.",
+        "la responsabilidad desarrollada por la influencia del hogar y la escuela.",
+        "la sensibilidad propia del sistema nervioso de cada persona.",
+        "la memoria de trabajo que se emplea al resolver problemas.",
+        "la introversión de base biológica observada desde la infancia."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. La responsabilidad es un rasgo aprendido. La reactividad, la sensibilidad y la introversión innatas son características del temperamento según el banco; la memoria de trabajo es un proceso cognitivo.",
+      "valor": 0.80189,
+      "simulacro": "sim-ing-01",
+      "orden": 66
+    },
+    {
+      "id": "ing01-p67",
+      "eje": "Persona y Familia",
+      "curso": "Cívica",
+      "tema": "Poderes del Estado (Legislativo bicameral, Ejecutivo, Judicial)",
+      "dificultad": "media",
+      "enunciado": "El Reglamento del Congreso de la República establece un periodo anual con dos legislaturas ordinarias, además de las extraordinarias. Identifique lo que corresponde a la segunda legislatura ordinaria.",
+      "alternativas": [
+        "Se inicia el 27 de julio y termina el 15 de diciembre.",
+        "Se inicia el 1 de marzo y termina el 15 de junio.",
+        "Es convocada por el presidente de la República mediante decreto supremo para temas específicos.",
+        "Es la prolongación de una legislatura dispuesta por el presidente del Congreso con agenda fija.",
+        "Es el periodo en que solo el Senado sigue en funciones tras la disolución de la Cámara de Diputados."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. La segunda legislatura va del 1 de marzo al 15 de junio. La primera (27 de julio al 15 de diciembre) es la que más se confunde; C describe la legislatura extraordinaria.",
+      "valor": 0.79874,
+      "simulacro": "sim-ing-01",
+      "orden": 67
+    },
+    {
+      "id": "ing01-p68",
+      "eje": "Persona y Familia",
+      "curso": "Cívica",
+      "tema": "Organismos constitucionalmente autónomos",
+      "dificultad": "media",
+      "enunciado": "Relacione cada organismo con la característica de su designación o mandato.\nI. Tribunal Constitucional\nII. Defensoría del Pueblo\nIII. Contraloría General de la República\nIV. Ministerio Público\na. Su titular es designado por el Senado, a propuesta del Poder Ejecutivo, por siete años.\nb. Siete magistrados designados por el Senado por cinco años, sin reelección inmediata.\nc. Su titular es elegido por tres años y puede ser reelegido por dos años más.\nd. Su titular, elegido por cinco años, debe ser abogado y haber cumplido treinta y cinco años.",
+      "alternativas": [
+        "Ib, IIa, IIId, IVc",
+        "Id, IIb, IIIa, IVc",
+        "Ib, IId, IIIc, IVa",
+        "Ib, IId, IIIa, IVc",
+        "Ia, IId, IIIb, IVc"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. Datos del banco: TC, siete magistrados por cinco años; defensor del pueblo, abogado de 35 años como mínimo, por cinco años; contralor, siete años a propuesta del Ejecutivo; fiscal de la Nación, tres años más dos de reelección. TC y Defensoría comparten los cinco años y se intercambian.",
+      "valor": 0.79874,
+      "simulacro": "sim-ing-01",
+      "orden": 68
+    },
+    {
+      "id": "ing01-p69",
+      "eje": "Persona y Familia",
+      "curso": "Cívica",
+      "tema": "Garantías constitucionales",
+      "dificultad": "media",
+      "enunciado": "Los procesos de control normativo protegen la supremacía de la Constitución y el orden jerárquico de las normas, como es el caso de",
+      "alternativas": [
+        "la acción popular, que controla la validez de los reglamentos ante el Poder Judicial.",
+        "el hábeas corpus, que protege la libertad individual.",
+        "el proceso competencial, que resuelve conflictos de atribuciones entre órganos del Estado.",
+        "la acción de amparo, que protege derechos distintos de la libertad individual.",
+        "el hábeas data, que protege frente al mal uso de la información personal."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. La acción popular es un proceso de control normativo junto con la acción de inconstitucionalidad. Hábeas corpus, amparo y hábeas data son procesos de tutela de derechos; el competencial resuelve conflictos de competencia.",
+      "valor": 0.79874,
+      "simulacro": "sim-ing-01",
+      "orden": 69
+    },
+    {
+      "id": "ing01-p70",
+      "eje": "Comunicación",
+      "curso": "Lenguaje",
+      "tema": "Acentuación y tildación",
+      "dificultad": "media",
+      "enunciado": "Indique el valor de verdad de las proposiciones sobre tildación:\nI. «Réquiem» lleva tilde por ser palabra llana terminada en consonante distinta de n o s.\nII. «Guion» se escribe sin tilde porque es monosílaba a efectos ortográficos.\nIII. «Examen» lleva tilde por ser palabra llana terminada en n.\nIV. En «Tú decides», la tilde diferencia el pronombre personal del determinante posesivo.\nV. «Período» y «periodo» son formas válidas.",
+      "alternativas": [
+        "VVFVV",
+        "VFFVV",
+        "VVFVF",
+        "FVFVV",
+        "VVVVF"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. «Examen» es llana terminada en n y por eso no se tilda (su plural «exámenes» sí, por esdrújula). «Guion» contiene diptongo y es monosílaba ortográfica. Las demás son correctas.",
+      "valor": 1.02141,
+      "simulacro": "sim-ing-01",
+      "orden": 70
+    },
+    {
+      "id": "ing01-p71",
+      "eje": "Comunicación",
+      "curso": "Lenguaje",
+      "tema": "La sílaba: diptongo, triptongo e hiato",
+      "dificultad": "media",
+      "enunciado": "Se produce hiato acentual cuando una vocal cerrada tónica se encuentra junto a una vocal abierta, como en la palabra",
+      "alternativas": [
+        "aéreo",
+        "ciudad",
+        "buey",
+        "baúl",
+        "cuidado"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. En «baúl» la u tónica rompe el diptongo y lleva tilde. «Aéreo» también tiene hiato, pero entre vocales abiertas (hiato simple); «ciudad» y «cuidado» presentan diptongo homogéneo y «buey», triptongo.",
+      "valor": 1.02141,
+      "simulacro": "sim-ing-01",
+      "orden": 71
+    },
+    {
+      "id": "ing01-p72",
+      "eje": "Comunicación",
+      "curso": "Lenguaje",
+      "tema": "Signos de puntuación",
+      "dificultad": "media",
+      "enunciado": "El punto y coma se caracteriza porque",
+      "alternativas": [
+        "separa los elementos de una enumeración simple.",
+        "anuncia una cita textual o una enumeración.",
+        "marca el final de un enunciado y exige mayúscula a continuación.",
+        "indica una interrupción o un final impreciso.",
+        "separa los elementos de una enumeración cuando estos ya contienen comas."
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. Ese es el uso propio del punto y coma. La enumeración simple se separa con coma, que es el distractor más cercano; los dos puntos anuncian citas y enumeraciones.",
+      "valor": 1.02141,
+      "simulacro": "sim-ing-01",
+      "orden": 72
+    },
+    {
+      "id": "ing01-p73",
+      "eje": "Comunicación",
+      "curso": "Lenguaje",
+      "tema": "Funciones del lenguaje (Jakobson)",
+      "dificultad": "media",
+      "enunciado": "Relacione cada enunciado con la función del lenguaje que predomina en él.\nI. «¡Qué frío hace esta mañana!»\nII. «Cierra la ventana, por favor.»\nIII. «¿Aló? ¿Me escuchas bien?»\nIV. «“Lápiz” es una palabra llana.»\na. Apelativa\nb. Metalingüística\nc. Expresiva\nd. Fática",
+      "alternativas": [
+        "Ic, IId, IIIa, IVb",
+        "Ic, IIa, IIId, IVb",
+        "Ia, IIc, IIId, IVb",
+        "Ic, IIa, IIIb, IVd",
+        "Id, IIa, IIIc, IVb"
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. I exterioriza el estado de ánimo (expresiva); II busca influir en el receptor (apelativa); III verifica el canal (fática); IV habla del propio código (metalingüística). La pregunta de III suele tomarse como apelativa.",
+      "valor": 1.02141,
+      "simulacro": "sim-ing-01",
+      "orden": 73
+    },
+    {
+      "id": "ing01-p74",
+      "eje": "Comunicación",
+      "curso": "Literatura",
+      "tema": "Los ríos profundos (José María Arguedas)",
+      "dificultad": "media",
+      "enunciado": "En Los ríos profundos, la conexión de Ernesto con lo ancestral andino se simboliza mediante un objeto, como es el caso de",
+      "alternativas": [
+        "las dos monedas de oro que le deja Palacitos.",
+        "la sal que reclaman las chicheras sublevadas.",
+        "el colegio de Abancay donde está internado.",
+        "la hacienda de Patibamba que recorre los domingos.",
+        "el zumbayllu que le regala Ántero."
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. El banco señala que el zumbayllu es «símbolo de la conexión con lo ancestral». Las monedas de Palacitos también son un símbolo, pero de la amistad.",
+      "valor": 0.97145,
+      "simulacro": "sim-ing-01",
+      "orden": 74
+    },
+    {
+      "id": "ing01-p75",
+      "eje": "Comunicación",
+      "curso": "Literatura",
+      "tema": "Los heraldos negros (César Vallejo)",
+      "dificultad": "media",
+      "enunciado": "Sobre el poema «Ágape», de Los heraldos negros, señale el enunciado incorrecto.",
+      "alternativas": [
+        "Su rima es consonante y sigue un esquema fijo a lo largo del poema.",
+        "En «Perdóname, Señor: qué poco he muerto!» se emplea el apóstrofe.",
+        "El verso «mal en mis manos, como cosa ajena» contiene un símil.",
+        "La muerte simboliza la entrega total al otro, que el hablante no logra concretar.",
+        "El hablante interpela a Dios sin obtener respuestas claras, lo que expresa una crisis de la trascendencia."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. Según el análisis del banco, la rima es asonante e irregular, sin esquema fijo. Las figuras y los temas mencionados en las demás alternativas sí corresponden al poema.",
+      "valor": 0.97145,
+      "simulacro": "sim-ing-01",
+      "orden": 75
+    },
+    {
+      "id": "ing01-p76",
+      "eje": "Comunicación",
+      "curso": "Literatura",
+      "tema": "Edipo rey (Sófocles) y la tragedia griega",
+      "dificultad": "media",
+      "enunciado": "La estructura externa de Edipo rey comprende prólogo, párodos, episodios, estásimos y éxodo. Identifique lo que corresponde al párodos.",
+      "alternativas": [
+        "Edipo se presenta como rey preocupado por la peste que azota Tebas.",
+        "Ingresa el coro, con lo que se da inicio al desarrollo de la acción.",
+        "La acción avanza mediante los diálogos entre los personajes.",
+        "El coro canta y reflexiona sobre los hechos ocurridos.",
+        "Se produce el desenlace trágico con la caída de Edipo."
+      ],
+      "correcta": 1,
+      "explicacion": "Respuesta correcta: B. El párodos es la entrada del coro. Los estásimos, también a cargo del coro, son cantos de reflexión y se confunden con él.",
+      "valor": 0.97145,
+      "simulacro": "sim-ing-01",
+      "orden": 76
+    },
+    {
+      "id": "ing01-p77",
+      "eje": "Idioma Extranjero",
+      "curso": "Lectura",
+      "tema": "Lectura",
+      "dificultad": "media",
+      "enunciado": "Reading 1\nThe vicuña is a wild relative of the llama. It lives in the Andes, at more than 3,500 metres above sea level. Vicuñas eat grass and need to drink water every day, so they usually stay near rivers and lakes. Their wool is very fine and very warm, and it is one of the most expensive in the world. In the past, hunters killed thousands of vicuñas, but today the animals are protected by law. Every year, local communities catch them, cut their wool and then let them go free.\n\nAccording to the text, why do vicuñas usually stay near rivers and lakes?",
+      "alternativas": [
+        "Because their wool is very warm.",
+        "Because hunters cannot find them there.",
+        "Because communities catch them there.",
+        "Because they live above 3,500 metres.",
+        "Because they need to drink water every day."
+      ],
+      "correcta": 4,
+      "explicacion": "Respuesta correcta: E. El texto une ambas ideas con «so»: necesitan beber agua todos los días, por eso permanecen cerca de ríos y lagos. Las demás opciones son datos del texto sin relación causal.",
+      "valor": 1.2587,
+      "simulacro": "sim-ing-01",
+      "orden": 77
+    },
+    {
+      "id": "ing01-p78",
+      "eje": "Idioma Extranjero",
+      "curso": "Lectura",
+      "tema": "Lectura",
+      "dificultad": "media",
+      "enunciado": "Reading 2\nA new cable car is going to connect two districts of the city next year. The project will reduce travel time from forty minutes to twelve. Engineers are going to build six stations, and each cabin will carry ten passengers. The city government says that a ticket will cost the same as a bus ticket. However, some neighbours are worried because the construction is going to close two streets for several months.\n\nWhat is the main idea of the text?",
+      "alternativas": [
+        "A cable car project will change transport in the city, but it also worries some neighbours.",
+        "Cable car tickets will be more expensive than bus tickets.",
+        "Engineers have already finished six stations.",
+        "The construction is going to close the whole city for several months.",
+        "Each cabin will carry forty passengers."
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. La opción A recoge el proyecto y la objeción final. B contradice el texto (el pasaje costará lo mismo) y C cambia el futuro por un hecho ya realizado.",
+      "valor": 1.2587,
+      "simulacro": "sim-ing-01",
+      "orden": 78
+    },
+    {
+      "id": "ing01-p79",
+      "eje": "Idioma Extranjero",
+      "curso": "Gramática",
+      "tema": "Gramática",
+      "dificultad": "media",
+      "enunciado": "Choose the correct option: Last year, my brother ______ to Cusco and ______ Machu Picchu.",
+      "alternativas": [
+        "goes / visits",
+        "went / visit",
+        "has gone / visited",
+        "went / visited",
+        "was go / visited"
+      ],
+      "correcta": 3,
+      "explicacion": "Respuesta correcta: D. «Last year» exige past simple en ambos verbos: went (irregular) y visited (regular). «went / visit» deja el segundo verbo sin marca de pasado.",
+      "valor": 1.2413,
+      "simulacro": "sim-ing-01",
+      "orden": 79
+    },
+    {
+      "id": "ing01-p80",
+      "eje": "Idioma Extranjero",
+      "curso": "Gramática",
+      "tema": "Gramática",
+      "dificultad": "media",
+      "enunciado": "Choose the correct option: Mount Everest is ______ mountain in the world, but in Peru, Huascarán is ______ than Misti.",
+      "alternativas": [
+        "the highest / higher",
+        "the higher / highest",
+        "the most high / more high",
+        "higher / the highest",
+        "the highest / more higher"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuesta correcta: A. «In the world» pide superlativo (the highest) y «than» pide comparativo (higher). «more higher» es un doble comparativo incorrecto.",
+      "valor": 1.2413,
+      "simulacro": "sim-ing-01",
+      "orden": 80
+    }
+  ]
+}

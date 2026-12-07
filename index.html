@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANATOMIC — Academia Preuniversitaria de Arequipa | Admisión UNSA</title>
+  <meta name="description" content="Plataforma educativa de ACADEMIA ANATOMIC (Arequipa, Perú): preparación para los procesos CEPRUNSA, Ordinario y CEPREQUINTOS de la UNSA. Temarios, simulacros, biblioteca, videoteca, PVP y calculadora de puntaje.">
+  <meta name="theme-color" content="#041227">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+
+  <!-- Tipografías: Montserrat (títulos) y Open Sans (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,800;1,800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Aviso de modo demostración (se muestra solo la primera vez) -->
+  <div id="avisoDemo" class="aviso-provisional" hidden style="margin:10px auto;max-width:1180px">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 2 20h20L12 3z"/><path d="M12 9v5M12 17h.01"/></svg>
+    <span><strong>Modo demostración:</strong> los datos se guardan en tu navegador (localStorage) y la seguridad es solo demostrativa. Configura Supabase en <code>js/config.js</code> para producción.</span>
+    <button id="btnCerrarAviso" class="btn-icono" style="margin-left:auto" aria-label="Cerrar aviso">✕</button>
+  </div>
+
+  <!-- ================= 1. ENCABEZADO FIJO ================= -->
+  <header class="cabecera">
+    <div class="cabecera__contenedor">
+      <a href="#/inicio" class="cabecera__marca" aria-label="ANATOMIC — ir al inicio">
+        <span class="placa-logo">
+          <img src="assets/logo/anatomic-logo.png" alt="Logotipo de ANATOMIC: búho con lentes y sudadera sosteniendo un libro" width="44" height="44" onerror="this.style.display='none'">
+        </span>
+        <span class="marca-texto">
+          <span class="nombre">ANATOMIC</span>
+          <span class="lema">Academia preuniversitaria</span>
+        </span>
+      </a>
+
+      <nav class="nav-principal" id="navPrincipal" aria-label="Navegación principal">
+        <ul class="nav-principal__lista">
+          <li><a href="#/inicio">Inicio</a></li>
+          <li><a href="#/procesos">Procesos</a></li>
+          <li><a href="#/temarios">Temarios</a></li>
+          <li><a href="#/biblioteca">Biblioteca</a></li>
+          <li><a href="#/videoteca">Videoteca</a></li>
+          <li><a href="#/pvp">PVP</a></li>
+          <li><a href="#/simulacros">Simulacros</a></li>
+          <li><a href="#/estadisticas">Estadísticas</a></li>
+          <li><a href="#/calculadora">Calculadora</a></li>
+          <li><a href="#/imagen">Imagen institucional</a></li>
+          <li><a href="#/comunidad">Comunidad</a></li>
+        </ul>
+      </nav>
+
+      <div class="cabecera__acciones">
+        <button id="btnTema" class="btn-icono" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema"></button>
+        <button id="btnIngreso" class="btn btn--primario">Ingresar / Registrarme</button>
+        <span id="zonaUsuario" class="fila-flex"></span>
+        <button id="btnMenu" class="btn-icono" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div id="fondoMenu" class="fondo-menu" hidden></div>
+
+  <main id="contenido">
+
+    <!-- ================= PORTADA (vista inicio) ================= -->
+    <section id="vista-inicio" class="vista">
+
+      <!-- 2. PRESENTACIÓN (hero) -->
+      <div class="hero">
+        <img class="hero__fondo" src="assets/img/banner-principal.png" alt="" aria-hidden="true">
+        <div class="contenedor hero__contenedor">
+          <div>
+            <span class="hero__kicker">Arequipa · Admisión UNSA 2027</span>
+            <h1 class="hero__titulo">Tu preparación universitaria <span class="resaltado">comienza aquí</span></h1>
+            <p class="hero__subtitulo">Preparación para CEPRUNSA, el Examen Ordinario y CEPREQUINTOS de la UNSA: temario oficial 2027, simulacros cronometrados, prácticas PVP, biblioteca y seguimiento de tu avance.</p>
+            <div class="hero__acciones">
+              <a href="#/procesos" class="btn btn--primario">Ver los procesos de admisión</a>
+              <button class="btn btn--fantasma" onclick="A.auth.abrirModal('registrarme')">Crear mi cuenta gratuita</button>
+            </div>
+            <div class="hero__stats" aria-label="Cifras de la academia">
+              <div class="hero-stat"><span class="valor">3</span><span class="rotulo">procesos UNSA</span></div>
+              <div class="hero-stat"><span class="valor">80</span><span class="rotulo">preguntas por examen</span></div>
+              <div class="hero-stat"><span class="valor">675+</span><span class="rotulo">temas del temario 2027</span></div>
+            </div>
+          </div>
+          <div class="hero__mascota">
+            <div class="mascota">
+              <img src="assets/logo/anatomic-logo.png" alt="Búho mascota de ANATOMIC con lentes y sudadera" width="190" height="190">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. BUSCADOR INTELIGENTE -->
+      <div class="seccion">
+        <div class="contenedor">
+          <div class="buscador">
+            <div class="buscador__campo">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5 21 21"/></svg>
+              <input class="buscador__input" id="buscadorInput" type="search" placeholder="Busca universidad, proceso, carrera, curso o material…" aria-label="Buscador inteligente" autocomplete="off">
+              <button class="buscador__boton">Buscar</button>
+            </div>
+            <div class="buscador__resultados" id="buscadorResultados" role="listbox" aria-label="Resultados de la búsqueda"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. PROCESOS DESTACADOS -->
+      <div class="seccion seccion--marino">
+        <div class="contenedor">
+          <header class="cabecera-seccion">
+            <h2>Procesos de admisión destacados</h2>
+            <p class="subtitulo">CEPRUNSA, Examen Ordinario y CEPREQUINTOS: información por año, requisitos, cronogramas y enlaces oficiales.</p>
+          </header>
+          <div class="malla malla--ancha" id="inicioProcesos"></div>
+        </div>
+      </div>
+
+      <!-- 5. ACCESO RÁPIDO -->
+      <div class="seccion">
+        <div class="contenedor">
+          <header class="cabecera-seccion">
+            <h2>Acceso rápido</h2>
+            <p class="subtitulo">Temarios, matrices, biblioteca y exámenes anteriores a un clic.</p>
+          </header>
+          <div class="mosaico">
+            <a href="#/temarios"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5M2 17l10 5 10-5"/></svg>Temarios y matrices</a>
+            <a href="#/calculadora"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8"/></svg>Calculadora de puntaje</a>
+            <a href="#/biblioteca"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Biblioteca virtual</a>
+            <a href="#/simulacros"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18.5" r="3"/><circle cx="18" cy="16.5" r="3"/></svg>Simulacros y exámenes</a>
+            <a href="#/mapa"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Mapa de avance</a>
+            <a href="#/pvp"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Prácticas PVP</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. BIBLIOTECA DESTACADA -->
+      <div class="seccion seccion--marino">
+        <div class="contenedor">
+          <header class="cabecera-seccion fila-flex">
+            <div>
+              <h2>Biblioteca destacada</h2>
+              <p class="subtitulo">Novedades y materiales recientes para tu preparación.</p>
+            </div>
+            <a class="btn btn--fantasma btn--compacto" href="#/biblioteca">Ver toda la biblioteca</a>
+          </header>
+          <div class="malla malla--ancha" id="inicioBiblioteca"></div>
+        </div>
+      </div>
+
+      <!-- 7. SIMULACROS -->
+      <div class="seccion">
+        <div class="contenedor">
+          <div class="tarjeta fila-flex" style="border-color:rgba(0,225,253,.4)">
+            <div class="tarjeta__icono">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            </div>
+            <div style="flex:1 1 320px">
+              <h2 style="margin:0 0 6px">Simulacros cronometrados</h2>
+              <p class="subtitulo" style="margin:0">Evalúate como en el examen real: temporizador, navegación entre preguntas, calificación automática y revisión con explicación.</p>
+            </div>
+            <a class="btn btn--primario" href="#/simulacros">Comenzar una evaluación</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. ÁREA DE ESTUDIANTES -->
+      <div class="seccion seccion--marino">
+        <div class="contenedor rejilla-2">
+          <div class="tarjeta">
+            <h2 style="font-size:1.4rem">Área de estudiantes</h2>
+            <p class="subtitulo">Ingresa a «Mi cuenta» para ver tu perfil, tu mapa de avance con temas dominados, favoritos, historial y estadísticas de rendimiento.</p>
+            <div class="fila-flex">
+              <a class="btn btn--primario" href="#/cuenta">Ingresar a Mi cuenta</a>
+              <a class="btn btn--fantasma" href="#/estadisticas">Ver mis estadísticas</a>
+            </div>
+          </div>
+          <div class="tarjeta">
+            <h2 style="font-size:1.4rem">¿Primera vez aquí?</h2>
+            <p class="subtitulo">Crea tu cuenta gratuita: elige tu proceso (CEPRUNSA u Ordinario), tu área y tu carrera de interés; después marca tu avance tema por tema.</p>
+            <button class="btn btn--secundario" onclick="A.auth.abrirModal('registrarme')">Registrarme gratis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. COMUNIDAD -->
+      <div class="seccion">
+        <div class="contenedor">
+          <header class="cabecera-seccion">
+            <h2>Comunidad ANATOMIC</h2>
+            <p class="subtitulo">Únete al grupo y al canal de WhatsApp de la academia.</p>
+          </header>
+          <div class="rejilla-2">
+            <article class="tarjeta tarjeta--hover tarjeta-whatsapp">
+              <h3 class="tarjeta__titulo">GRUPO de WhatsApp</h3>
+              <p class="tarjeta__texto">Conversación, resolución de dudas y acompañamiento entre postulantes.</p>
+              <a class="btn btn--primario" href="#" data-enlace="grupo" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.5 5.9L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4z" opacity=".9"/><path d="M7.5 7.8c.2-.5.4-.5.7-.5h.6c.2 0 .5 0 .7.5l1 2.3c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3-.1.5.2.3.8 1.3 1.7 2.1a7.7 7.7 0 0 0 2.4 1.5c.2.1.4.1.6-.1l.7-.9c.2-.2.3-.2.6-.1l2 1c.3.1.3.4.3.6 0 .8-.6 1.4-1.2 1.6-.6.2-1.4.3-3-.6a11 11 0 0 1-5.4-4.7c-.6-1.2-.9-2.1-.6-2.8z" fill="#041227"/></svg>
+                Unirme al grupo
+              </a>
+            </article>
+            <article class="tarjeta tarjeta--hover tarjeta-whatsapp">
+              <h3 class="tarjeta__titulo">CANAL de WhatsApp</h3>
+              <p class="tarjeta__texto">Avisos oficiales: cronogramas, material nuevo y fechas de simulacros.</p>
+              <a class="btn btn--primario" href="#" data-enlace="canal" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.5 5.9L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4z" opacity=".9"/></svg>
+                Seguir el canal
+              </a>
+            </article>
+          </div>
+          <div class="seccion" style="padding-bottom:0">
+            <div class="premium-zona">
+              <div class="mascota mascota--mediana" style="margin:0 auto 12px">
+                <img src="assets/logo/anatomic-logo.png" alt="Búho mascota de ANATOMIC" width="120" height="120">
+              </div>
+              <div id="inicioPremium"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OTRAS VISTAS ================= -->
+    <section id="vista-procesos" class="vista seccion" hidden></section>
+    <section id="vista-temarios" class="vista seccion" hidden></section>
+    <section id="vista-biblioteca" class="vista seccion" hidden></section>
+    <section id="vista-videoteca" class="vista seccion" hidden></section>
+    <section id="vista-pvp" class="vista seccion" hidden></section>
+    <section id="vista-simulacros" class="vista seccion" hidden></section>
+    <section id="vista-calculadora" class="vista seccion" hidden></section>
+    <section id="vista-estadisticas" class="vista seccion" hidden></section>
+    <section id="vista-imagen" class="vista seccion" hidden></section>
+    <section id="vista-comunidad" class="vista seccion" hidden></section>
+    <section id="vista-premium" class="vista seccion" hidden></section>
+    <section id="vista-mapa" class="vista seccion" hidden></section>
+    <section id="vista-cuenta" class="vista seccion" hidden></section>
+    <section id="vista-admin" class="vista seccion" hidden></section>
+  </main>
+
+  <!-- ================= 10. PIE DE PÁGINA ================= -->
+  <footer class="pie">
+    <div class="pie__contenedor">
+      <div class="pie__marca">
+        <span class="placa-logo"><img src="assets/logo/anatomic-logo.png" alt="Logotipo ANATOMIC" width="44" height="44"></span>
+        <div>
+          <p class="pie__titulo" style="margin:0">ACADEMIA ANATOMIC</p>
+          <p class="texto-secundario" style="margin:0">Arequipa — Preparación para la UNSA</p>
+        </div>
+      </div>
+      <nav aria-label="Enlaces del pie">
+        <p class="pie__titulo">Plataforma</p>
+        <ul class="pie__lista">
+          <li><a href="#/procesos">Procesos de admisión</a></li>
+          <li><a href="#/temarios">Temarios y matrices</a></li>
+          <li><a href="#/biblioteca">Biblioteca</a></li>
+          <li><a href="#/videoteca">Videoteca</a></li>
+          <li><a href="#/pvp">Prácticas PVP</a></li>
+          <li><a href="#/simulacros">Simulacros</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="pie__titulo">Comunidad</p>
+        <ul class="pie__lista">
+          <li><a href="#" data-enlace="grupo" target="_blank" rel="noopener">Grupo de WhatsApp</a></li>
+          <li><a href="#" data-enlace="canal" target="_blank" rel="noopener">Canal de WhatsApp</a></li>
+          <li><a href="#/comunidad">Redes sociales</a></li>
+          <li><a href="#/premium">Unión Premium</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="pie__titulo">Contacto</p>
+        <ul class="pie__lista">
+          <li><a href="#" data-enlace="whatsapp" target="_blank" rel="noopener">WhatsApp: <span data-telefono></span></a></li>
+          <li><a href="#" data-enlace="correo">Correo: <span data-correo></span></a></li>
+          <li><button onclick="A.avisoPrivacidad()">Política de privacidad</button></li>
+          <li><a href="#/imagen">Imagen institucional</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="pie__aviso">© 2026 ACADEMIA ANATOMIC — Arequipa, Perú. Plataforma educativa de preparación preuniversitaria. El repositorio debe contener solo documentos propios, autorizados o de distribución permitida.</p>
+  </footer>
+
+  <!-- Modal genérico y toasts -->
+  <div id="modalFondo" class="modal-fondo" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+    <div id="modalCaja" class="modal"></div>
+  </div>
+
+  <!-- Scripts (orden de carga) -->
+  <script src="js/config.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/mapa.js" defer></script>
+  <script src="js/biblioteca.js" defer></script>
+  <script src="js/videoteca.js" defer></script>
+  <script src="js/pvp.js" defer></script>
+  <script src="js/simulacros.js" defer></script>
+  <script src="js/calculadora.js" defer></script>
+  <script src="js/estadisticas.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>
